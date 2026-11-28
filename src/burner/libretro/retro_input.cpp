@@ -1023,80 +1023,6 @@ static INT32 GameInpSpecialOne(struct GameInp* pgi, INT32 nPlayer, char* szb, ch
 		}
 	}
 
-	// Out Run
-	// Super Hang-On
-	// Turbo Out Run
-	// Power Drift
-	// A.B. Cop
-	// Super Monaco GP
-	// GP Rider
-	// Racing Hero
-	// Hang-On
-	// Enduro Racer
-	// Hang-On Jr.
-	// Sega System32 racing games
-	if ((parentrom && strcmp(parentrom, "outrun") == 0) ||
-		(drvname && strcmp(drvname, "outrun") == 0) ||
-		(parentrom && strcmp(parentrom, "shangon") == 0) ||
-		(drvname && strcmp(drvname, "shangon") == 0) ||
-		(parentrom && strcmp(parentrom, "toutrun") == 0) ||
-		(drvname && strcmp(drvname, "toutrun") == 0) ||
-		(parentrom && strcmp(parentrom, "pdrift") == 0) ||
-		(drvname && strcmp(drvname, "pdrift") == 0) ||
-		(parentrom && strcmp(parentrom, "abcop") == 0) ||
-		(drvname && strcmp(drvname, "abcop") == 0) ||
-		(parentrom && strcmp(parentrom, "smgp") == 0) ||
-		(drvname && strcmp(drvname, "smgp") == 0) ||
-		(parentrom && strcmp(parentrom, "gprider") == 0) ||
-		(drvname && strcmp(drvname, "gprider") == 0) ||
-		(parentrom && strcmp(parentrom, "rachero") == 0) ||
-		(drvname && strcmp(drvname, "rachero") == 0) ||
-		(parentrom && strcmp(parentrom, "hangon") == 0) ||
-		(drvname && strcmp(drvname, "hangon") == 0) ||
-		(parentrom && strcmp(parentrom, "enduror") == 0) ||
-		(drvname && strcmp(drvname, "enduror") == 0) ||
-		(parentrom && strcmp(parentrom, "hangonjr") == 0) ||
-		(drvname && strcmp(drvname, "hangonjr") == 0) ||
-		(parentrom && strcmp(parentrom, "f1en") == 0) ||
-		(drvname && strcmp(drvname, "f1en") == 0) ||
-		(parentrom && strcmp(parentrom, "f1lap") == 0) ||
-		(drvname && strcmp(drvname, "f1lap") == 0) ||
-		(parentrom && strcmp(parentrom, "radm") == 0) ||
-		(drvname && strcmp(drvname, "radm") == 0) ||
-		(parentrom && strcmp(parentrom, "radr") == 0) ||
-		(drvname && strcmp(drvname, "radr") == 0) ||
-		(parentrom && strcmp(parentrom, "slipstrm") == 0) ||
-		(drvname && strcmp(drvname, "slipstrm") == 0) ||
-		(parentrom && strcmp(parentrom, "orunners") == 0) ||
-		(drvname && strcmp(drvname, "orunners") == 0) ||
-		(parentrom && strcmp(parentrom, "gforce2") == 0) ||
-		(drvname && strcmp(drvname, "gforce2") == 0) ||
-		(parentrom && strcmp(parentrom, "scross") == 0) ||
-		(drvname && strcmp(drvname, "scross") == 0)
-	) {
-		if (strcmp("Super Charger", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_B, description);
-		}
-		if (strcmp("Jump", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_B, description);
-		}
-		if (strcmp("Move to centre", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_B, description);
-		}
-		if (strcmp("Nitro", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_A, description);
-		}
-		if (strcmp("Suicide", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_A, description);
-		}
-		if (strcmp("Shift Down", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_L, description);
-		}
-		if (strcmp("Shift Up", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_R, description);
-		}
-	}
-
 	// Golden Axe
 	// Use same layout as megadrive cores
 	if ((parentrom && strcmp(parentrom, "goldnaxe") == 0) ||
@@ -1531,46 +1457,6 @@ static INT32 GameInpSpecialOne(struct GameInp* pgi, INT32 nPlayer, char* szb, ch
 		}
 	}
 
-	// Dirt Fox
-	// Final Lap 1/2/3
-	// Four Trax
-	// Suzuka 8 Hours 2
-	// Suzuka 8 Hours
-	if ((parentrom && strcmp(parentrom, "finallap") == 0) ||
-		(drvname && strcmp(drvname, "finallap") == 0) ||
-		(parentrom && strcmp(parentrom, "finalap2") == 0) ||
-		(drvname && strcmp(drvname, "finalap2") == 0) ||
-		(parentrom && strcmp(parentrom, "finalap3") == 0) ||
-		(drvname && strcmp(drvname, "finalap3") == 0) ||
-		(parentrom && strcmp(parentrom, "fourtrax") == 0) ||
-		(drvname && strcmp(drvname, "fourtrax") == 0) ||
-		(parentrom && strcmp(parentrom, "suzuk8h2") == 0) ||
-		(drvname && strcmp(drvname, "suzuk8h2") == 0) ||
-		(parentrom && strcmp(parentrom, "suzuka8h") == 0) ||
-		(drvname && strcmp(drvname, "suzuka8h") == 0) ||
-		(parentrom && strcmp(parentrom, "dirtfoxj") == 0) ||
-		(drvname && strcmp(drvname, "dirtfoxj") == 0)
-	) {
-		if (strcmp("Gear Up", description) == 0 || strcmp("Gear", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_R, description);
-		}
-		if (strcmp("Gear Down", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_L, description);
-		}
-	}
-
-	// Ground Effects / Super Ground Effects
-	if ((parentrom && strcmp(parentrom, "groundfx") == 0) ||
-		(drvname && strcmp(drvname, "groundfx") == 0)
-	) {
-		if (strcmp("Shift Hi", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_R, description);
-		}
-		if (strcmp("Shift Lo", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_L, description);
-		}
-	}
-
 	// Heavyweight Champ
 	if ((parentrom && strcmp(parentrom, "hwchamp") == 0) ||
 		(drvname && strcmp(drvname, "hwchamp") == 0)
@@ -1984,30 +1870,6 @@ static INT32 GameInpSpecialOne(struct GameInp* pgi, INT32 nPlayer, char* szb, ch
 		}
 	}
 
-	// Virtua Racing
-	if ((parentrom && strcmp(parentrom, "vr") == 0) ||
-		(drvname && strcmp(drvname, "vr") == 0)
-	) {
-		if (strcmp("VR1 (Red)", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, 0, RETRO_DEVICE_ID_JOYPAD_B, description);
-		}
-		if (strcmp("VR2 (Blue)", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, 0, RETRO_DEVICE_ID_JOYPAD_A, description);
-		}
-		if (strcmp("VR3 (Yellow)", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, 0, RETRO_DEVICE_ID_JOYPAD_Y, description);
-		}
-		if (strcmp("VR4 (Green)", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, 0, RETRO_DEVICE_ID_JOYPAD_X, description);
-		}
-		if (strcmp("Shift Up", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, 0, RETRO_DEVICE_ID_JOYPAD_R, description);
-		}
-		if (strcmp("Shift Down", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, 0, RETRO_DEVICE_ID_JOYPAD_L, description);
-		}
-	}
-
 	// Sega NetMerc
 	if ((parentrom && strcmp(parentrom, "netmerc") == 0) ||
 		(drvname && strcmp(drvname, "netmerc") == 0)
@@ -2306,6 +2168,14 @@ static INT32 GameInpSpecialOne(struct GameInp* pgi, INT32 nPlayer, char* szb, ch
 	if (strcmp("Gear Shift", description) == 0) {
 		GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_R, description);
 	}
+	// Also map Shift Up & Shift Down
+	// Hopefully there is no game using Gear Shift AND Shift Up (they should be mutually exclusive)
+	if (strcmp("Shift Up", description) == 0) {
+		GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_R, description);
+	}
+	if (strcmp("Shift Down", description) == 0) {
+		GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_L, description);
+	}
 
 	// Don't map neogeo select button anywhere
 	// See https://neo-source.com/index.php?topic=3490.0
@@ -2394,41 +2264,18 @@ static INT32 GameInpStandardOne(struct GameInp* pgi, INT32 nPlayer, char* szb, c
 				}
 			// Handle generic mapping of everything else
 			} else {
-				switch (nButton) {
-					case 1:
-						GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_FIRE01, description);
+				// Map sequentially whatever hasn't been mapped
+				int list[10] = {RETRO_DEVICE_ID_FIRE01, RETRO_DEVICE_ID_FIRE02, RETRO_DEVICE_ID_FIRE03, RETRO_DEVICE_ID_FIRE04, RETRO_DEVICE_ID_FIRE05, RETRO_DEVICE_ID_FIRE06, RETRO_DEVICE_ID_FIRE07, RETRO_DEVICE_ID_FIRE08, RETRO_DEVICE_ID_FIRE09, RETRO_DEVICE_ID_FIRE10};
+				bool bMappingFull = false;
+				for (int i = 0; i < 10; i++) {
+					if (!bDigitalMappingDone[nPlayer][list[i]]) {
+						GameInpDigital2RetroInpKey(pgi, nPlayer, list[i], description);
 						break;
-					case 2:
-						GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_FIRE02, description);
-						break;
-					case 3:
-						GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_FIRE03, description);
-						break;
-					case 4:
-						GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_FIRE04, description);
-						break;
-					case 5:
-						GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_FIRE05, description);
-						break;
-					case 6:
-						GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_FIRE06, description);
-						break;
-					case 7:
-						GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_FIRE07, description);
-						break;
-					case 8:
-						GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_FIRE08, description);
-						break;
-					case 9:
-						GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_FIRE09, description);
-						break;
-					case 10:
-						GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_FIRE10, description);
-						break;
-					default:
-						log_cb(RETRO_LOG_ERROR, "We don't know where to map \"%s\" for player %d, every button seems to be already in use, but maybe the analog sticks aren't : the game will probably be unplayable, but maybe you can submit a good mapping using also the analog sticks at https://github.com/libretro/FBNeo/issues.\n", description, nPlayer+1);
-						break;
+					}
+					if (i == 9) bMappingFull = true;
 				}
+				if (bMappingFull)
+					log_cb(RETRO_LOG_ERROR, "We don't know where to map \"%s\" for player %d, every button seems to be already in use, but maybe the analog sticks aren't : the game will probably be unplayable, but maybe you can submit a good mapping using also the analog sticks at https://github.com/libretro/FBNeo/issues.\n", description, nPlayer+1);
 			}
 		}
 	}
