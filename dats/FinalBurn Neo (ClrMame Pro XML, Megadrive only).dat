@@ -4095,9 +4095,9 @@
 	<game name="comixpt" cloneof="comix" romof="comix" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Hack</comment>
 		<description>Comix Zone (Hack, Portuguese)</description>
-		<year>2001</year>
-		<manufacturer>Titulus</manufacturer>
-		<rom name="Comix Zone PT-BR (2001)(Titulus).bin" size="2097152" crc="cb152165"/>
+		<year>2026</year>
+		<manufacturer>Magall</manufacturer>
+		<rom name="Comix Zone PT-BR (2026)(Magall).bin" size="4194304" crc="aeeca4e8"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -9977,6 +9977,15 @@
 		<year>1991</year>
 		<manufacturer>Sega</manufacturer>
 		<rom name="Jewel Master (Euro, USA, Rev A)(1991)(Sega).bin" size="524288" crc="cee98813"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="jewelmspt" cloneof="jewelms" romof="jewelms" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Hack</comment>
+		<description>Jewel Master (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Charles Jr</manufacturer>
+		<rom name="Jewel Master PT-BR (2026)(Charles Jr).bin" size="1048576" crc="5f2011a3"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -18520,20 +18529,20 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="shinobi3pt" cloneof="shinobi3" romof="shinobi3" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Hack</comment>
+		<description>Shinobi III: O Retorno do Mestre Ninja (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Magall</manufacturer>
+		<rom name="Shinobi III - O Retorno do Mestre Ninja PT-BR (2026)(Magall).bin" size="2097152" crc="6bd16304"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="shinobi3" sourcefile="megadrive/d_megadrive.cpp">
 		<description>Shinobi III: Return of the Ninja Master (Euro)</description>
 		<year>1993</year>
 		<manufacturer>Sega</manufacturer>
 		<rom name="Shinobi III - Return of the Ninja Master (Euro)(1993)(Sega).bin" size="1048576" crc="0b6d3eb5"/>
-		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
-	<game name="shinobi3pt" cloneof="shinobi3" romof="shinobi3" sourcefile="megadrive/d_megadrive.cpp">
-		<comment>Hack</comment>
-		<description>Shinobi III: Return of the Ninja Master (Hack, Portuguese)</description>
-		<year>1999</year>
-		<manufacturer>CBT</manufacturer>
-		<rom name="Shinobi III - Return of the Ninja Master PT-BR (1999)(CBT).bin" size="1048576" crc="0df26c36"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>

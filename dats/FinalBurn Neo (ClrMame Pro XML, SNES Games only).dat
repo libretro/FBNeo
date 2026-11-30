@@ -1312,6 +1312,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="advhouraitp" cloneof="advhouraite" romof="advhouraite" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Aventuras do Colegio Hourai, As (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Nightsy</manufacturer>
+		<rom name="Aventuras do Colegio Hourai, As PT-BR (2026)(Nightsy).sfc" size="4194304" crc="c6ec7585"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="axelaye" cloneof="axelay" romof="axelay" sourcefile="snes/d_snes.cpp">
 		<description>Axelay (Euro)</description>
 		<year>1992</year>
@@ -1567,6 +1576,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="batmanforevertp" cloneof="batmanforever" romof="batmanforever" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Batman Forever (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>ByFTR, Taihen, Mumm-Ra</manufacturer>
+		<rom name="Batman Forever PT-BR (2026)(ByFTR, Taihen, Mumm-Ra).sfc" size="4194304" crc="dfffac86"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="batmanforeverj" cloneof="batmanforever" romof="batmanforever" sourcefile="snes/d_snes.cpp">
 		<description>Batman Forever (Japan)</description>
 		<year>1995</year>
@@ -1580,6 +1598,15 @@
 		<year>1995</year>
 		<manufacturer>Acclaim Entertainment</manufacturer>
 		<rom name="Batman Forever (U, Rev 1)(1995)(Acclaim Entertainment).sfc" size="3145728" crc="b9770c4d"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="batmanreturnstp" cloneof="batmanreturns" romof="batmanreturns" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Batman O Retorno (Hack, Portuguese v1.1)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Batman O Retorno PT-BR v1.1 (2026)(Diegoshark).sfc" size="1048576" crc="d17743ee"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1702,6 +1729,15 @@
 		<year>1993</year>
 		<manufacturer>Toshiba EMI</manufacturer>
 		<rom name="Battle Master - Kyuukyoku no Senshi-tachi (J)(1993)(Toshiba EMI).sfc" size="2097152" crc="dbf76bfd"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="battlemasttp" cloneof="battlemast" romof="battlemast" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Battle Master - Os Guerreiros Supremos (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>ByFTR</manufacturer>
+		<rom name="Battle Master - Os Guerreiros Supremos PT-BR (2026)(ByFTR).sfc" size="2097152" crc="298b21da"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -3129,10 +3165,10 @@
 	</game>
 	<game name="chaosseedtp" cloneof="chaosseedte" romof="chaosseedte" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
-		<description>Chaos Seed: Cronicas do Feng Shui (Hack, Portuguese)</description>
-		<year>2025</year>
+		<description>Chaos Seed: Cronicas do Feng Shui (Hack, Portuguese v1.01)</description>
+		<year>2025-26</year>
 		<manufacturer>Dindo</manufacturer>
-		<rom name="Chaos Seed - Cronicas do Feng Shui PT-BR (2025)(Dindo).sfc" size="3145728" crc="357e7441"/>
+		<rom name="Chaos Seed - Cronicas do Feng Shui PT-BR v1.01 (2025-26)(Dindo).sfc" size="3145728" crc="665673d7"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -3612,9 +3648,9 @@
 	<game name="contraiiitp" cloneof="contraiii" romof="contraiii" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Contra III: The Alien Wars (Hack, Portuguese)</description>
-		<year>2018</year>
-		<manufacturer>Ripman</manufacturer>
-		<rom name="Contra III - The Alien Wars PT-BR (2018)(Ripman).sfc" size="1048576" crc="adbb4688"/>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Contra III - The Alien Wars PT-BR (2026)(Diegoshark).sfc" size="1048576" crc="09af38bf"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -4606,6 +4642,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="beautytp" cloneof="beauty" romof="beauty" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Disney's Beauty and the Beast ~ Bela e a Fera, A (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Bela e a Fera, A PT-BR (2026)(Diegoshark).sfc" size="2097152" crc="556e95cc"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="bonkerstp" cloneof="bonkers" romof="bonkers" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Disney's Bonkers (Hack, Portuguese v.Beta 1.0)</description>
@@ -4732,15 +4777,6 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="junglebooktp" cloneof="junglebook" romof="junglebook" sourcefile="snes/d_snes.cpp">
-		<comment>Hack</comment>
-		<description>Disney's The Jungle Book (Hack, Portuguese)</description>
-		<year>2019</year>
-		<manufacturer>Ripman</manufacturer>
-		<rom name="Disney's The Jungle Book T-Por (2019)(Ripman).sfc" size="2097152" crc="894760b1"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
 	<game name="junglebookts" cloneof="junglebook" romof="junglebook" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Disney's The Jungle Book (Hack, Spanish)</description>
@@ -4766,6 +4802,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="junglebooktp" cloneof="junglebook" romof="junglebook" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Disney's The Jungle Book ~ Mogli: O Menino Lobo (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Mogli - O Menino Lobo (2026)(Diegoshark).sfc" size="4194304" crc="f071108a"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="lionkinge" cloneof="lionking" romof="lionking" sourcefile="snes/d_snes.cpp">
 		<description>Disney's The Lion King (Euro)</description>
 		<year>1994</year>
@@ -4779,6 +4824,24 @@
 		<year>1994</year>
 		<manufacturer>Virgin Int. - Disney Int.</manufacturer>
 		<rom name="Lion King, The (U)(1994)(Virgin Interactive).sfc" size="3145728" crc="c8fbfaa8"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="lionkingtp" cloneof="lionking" romof="lionking" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Disney's The Lion King ~ Rei Leao, O (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Rei Leao, O PT-BR (2026)(Diegoshark).sfc" size="4194304" crc="ad223ece"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="toystorytp" cloneof="toystory" romof="toystory" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Disney's Toy Story (Hack, Portuguese v1.1)</description>
+		<year>2026</year>
+		<manufacturer>eki2008</manufacturer>
+		<rom name="Toy Story PT-BR v1.1 (2026)(eki2008).sfc" size="4194304" crc="8e817f4b"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -5280,6 +5343,15 @@
 		<year>1998</year>
 		<manufacturer>Nintendo</manufacturer>
 		<rom name="Dr. Mario (J)(1998)(Nintendo).sfc" size="524288" crc="63ce5132"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="bsdraculatp" cloneof="bsdracula" romof="bsdracula" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Dracula de Bram Stoker (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Dracula de Bram Stoker PT-BR (2026)(Diegoshark).sfc" size="2097152" crc="c76aeaa4"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -6654,6 +6726,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="ffight2tp" cloneof="ffight2" romof="ffight2" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Final Fight 2 (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Retroman_X</manufacturer>
+		<rom name="Final Fight 2 PT-BR (2026)(Retroman_X).sfc" size="1428591" crc="ef67e8ef"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="ffight2j" cloneof="ffight2" romof="ffight2" sourcefile="snes/d_snes.cpp">
 		<description>Final Fight 2 (Japan)</description>
 		<year>1993</year>
@@ -6884,6 +6965,15 @@
 		<year>2024</year>
 		<manufacturer>EnDavio</manufacturer>
 		<rom name="Fire Emblem - Thracia 776 T-Ita v1.0.0 (2024)(EnDavio).sfc" size="6291456" crc="3f2a7a82"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="fireemblem776tp" cloneof="fireemblem776te" romof="fireemblem776te" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Fire Emblem: Thracia 776 (Hack, Portuguese v1.1.1)</description>
+		<year>2026</year>
+		<manufacturer>Famitino, Setor 16</manufacturer>
+		<rom name="Fire Emblem - Thracia 776 PT-BR v1.1.1 (2026)(Famitino, Setor 16).sfc" size="6291456" crc="e7774b28"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -8819,6 +8909,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="indianajonestp" cloneof="indianajones" romof="indianajones" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Indiana Jones: Os Cacadores da Arca Perdida (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Indiana Jones - Os Cacadores da Arca Perdida PT-BR (2026)(Diegoshark).sfc" size="4194304" crc="8a81cb51"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="inindo" sourcefile="snes/d_snes.cpp">
 		<description>Inindo - Way of the Ninja (USA)</description>
 		<year>1993</year>
@@ -9453,6 +9552,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="jpark2tp" cloneof="jpark2" romof="jpark2" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Jurassic Park II: O Caos Continua (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Jurassic Park II - O Caos Continua (2026)(Diegoshark).sfc" size="4194304" crc="92126bb2"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="jpark2e" cloneof="jpark2" romof="jpark2" sourcefile="snes/d_snes.cpp">
 		<description>Jurassic Park II: The Chaos Continues (Euro)</description>
 		<year>1994</year>
@@ -9594,6 +9702,15 @@
 		<year>2026</year>
 		<manufacturer>kamencoder</manufacturer>
 		<rom name="Kamen Rider T-Eng (2026)(kamencoder).sfc" size="2097152" crc="7602d9b2"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="kamenridertp" cloneof="kamenriderte" romof="kamenriderte" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Kamen Rider (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Starman</manufacturer>
+		<rom name="Kamen Rider PT-BR (2026)(Starman).sfc" size="2097152" crc="5537b115"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -10096,6 +10213,15 @@
 		<year>2026</year>
 		<manufacturer>Retch</manufacturer>
 		<rom name="Lady Stalker - The Apocalypse Engine T-Eng (2026)(Retch).sfc" size="4194304" crc="3a59468a"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="ladystalkertp" cloneof="ladystalkerte" romof="ladystalkerte" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Lady Stalker - The Apocalypse Engine (Hack, Portuguese Beta v0.42)</description>
+		<year>2026</year>
+		<manufacturer>Fabri</manufacturer>
+		<rom name="Lady Stalker - The Apocalypse Engine PT-BR Beta v0.42 (2026)(Fabri).sfc" size="4194304" crc="7278167f"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -11012,6 +11138,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="magicswordtp" cloneof="magicsword" romof="magicsword" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Magic Sword (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Elizomar</manufacturer>
+		<rom name="Magic Sword PT-BR (2026)(Elizomar).sfc" size="1048576" crc="d67c7401"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="magicswordj" cloneof="magicsword" romof="magicsword" sourcefile="snes/d_snes.cpp">
 		<description>Magic Sword (Japan)</description>
 		<year>1992</year>
@@ -11435,6 +11570,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="mauimallardtp" cloneof="mauimallard" romof="mauimallard" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Maui Mallard in Cold Shadow (Hack, Portuguese v1.1)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Maui Mallard in Cold Shadow PT-BR v1.1 (2026)(Diegoshark).sfc" size="4194304" crc="3e56efce"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="mauimallard" sourcefile="snes/d_snes.cpp">
 		<description>Maui Mallard in Cold Shadow (USA)</description>
 		<year>1996</year>
@@ -11818,6 +11962,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="metalmaxrtp" cloneof="metalmaxrte" romof="metalmaxrte" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Metal Max Returns (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Fabri</manufacturer>
+		<rom name="Metal Max Returns PT-BR (2026)(Fabri).sfc" size="4194304" crc="14837535"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="metalmaxrts" cloneof="metalmaxrte" romof="metalmaxrte" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Metal Max Returns (Hack, Spanish)</description>
@@ -12119,6 +12272,15 @@
 		<year>1991</year>
 		<manufacturer>Software Toolworks</manufacturer>
 		<rom name="Miracle Piano Teaching System, The (U)(1991)(Software Toolworks).sfc" size="524288" crc="99331ecb"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="acromissiontp" cloneof="acromission" romof="acromission" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Missao Acrobatica (Hack, Portuguese v1.1)</description>
+		<year>2026</year>
+		<manufacturer>PO.B.R.E.</manufacturer>
+		<rom name="Missao Acrobatica PT-BR v1.1 (2026)(PO.B.R.E.).sfc" size="2097152" crc="bf1733a7"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -12489,6 +12651,15 @@
 		<year>1995</year>
 		<manufacturer>Enix</manufacturer>
 		<rom name="Mystic Ark (J)(1995)(Enix).sfc" size="4194304" crc="feb80589"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="nangokutp" cloneof="nangokuj" romof="nangokuj" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Nangoku Shounen Papuwa-kun (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Nangoku Shounen Papuwa-kun PT-BR (2026)(Diegoshark).sfc" size="2097152" crc="dae19c0c"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -13066,6 +13237,15 @@
 		<year>1991</year>
 		<manufacturer>Romstar</manufacturer>
 		<rom name="Nolan Ryan's Baseball (U)(1991)(Romstar).sfc" size="524288" crc="1919baff"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="nosferatutp" cloneof="nosferatu" romof="nosferatu" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Nosferatu (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Nosferatu PT-BR (2026)(Diegoshark).sfc" size="4194304" crc="c142cd86"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -13929,6 +14109,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="pockyrockytp" cloneof="pockyrocky" romof="pockyrocky" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Pocky &amp; Rocky (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Pocky &amp; Rocky PT-BR (2026)(Diegoshark).sfc" size="2097152" crc="461c49a6"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="pockyrocky" sourcefile="snes/d_snes.cpp">
 		<description>Pocky &amp; Rocky (USA)</description>
 		<year>1993</year>
@@ -14020,10 +14209,10 @@
 	</game>
 	<game name="popeyetp" cloneof="popeyete" romof="popeyete" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
-		<description>Popeye - Tale of Teasing Witch Sea Hag (Hack, Portuguese v.Beta 1)</description>
-		<year>2018</year>
-		<manufacturer>Ripman</manufacturer>
-		<rom name="Popeye - Tale of Teasing Witch Sea Hag PT-BR v.Beta 1 (2018)(Ripman).sfc" size="1572864" crc="1602e6c2"/>
+		<description>Popeye: A Historia da Bruxa do Mar (Hack, Portuguese v.Alfa 17)</description>
+		<year>2026</year>
+		<manufacturer>Starman</manufacturer>
+		<rom name="Popeye - A Historia da Bruxa do Mar PT-BR v.Alfa 17 (2026)(Starman).sfc" size="2097152" crc="a192402a"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -14115,6 +14304,15 @@
 		<year>1994</year>
 		<manufacturer>Atlus Co.</manufacturer>
 		<rom name="Power Instinct (U)(1994)(Atlus).sfc" size="2621440" crc="cb8a4f8e"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="powermovestp" cloneof="powermoves" romof="powermoves" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Power Moves (Hack, Portuguese v36)</description>
+		<year>2026</year>
+		<manufacturer>Mummrabr</manufacturer>
+		<rom name="Power Moves PT-BR v36 (2026)(Mummrabr).sfc" size="1048576" crc="0c34db4f"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -15351,6 +15549,15 @@
 		<year>1993</year>
 		<manufacturer>Jaleco</manufacturer>
 		<rom name="Rushing Beat Shura (J)(1993)(Jaleco).sfc" size="2097152" crc="0a2e4c2f"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="rushbeatshuratp" cloneof="peacekeepers" romof="peacekeepers" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Rushing Beat Shura: O Conflito Eterno (Hack, Portuguese v1.1)</description>
+		<year>2026</year>
+		<manufacturer>Hawksd</manufacturer>
+		<rom name="Rushing Beat Shura - O Conflito Eterno PT-BR v1.1 (2026)(Hawksd).sfc" size="4194304" crc="ce07abb5"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -16748,6 +16955,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="sprigganpowtp" cloneof="sprigganpow" romof="sprigganpow" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Spriggan Powered (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>ByFTR</manufacturer>
+		<rom name="Spriggan Powered PT-BR (2026)(ByFTR).sfc" size="2097152" crc="6ffd2802"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="sprigganpow" sourcefile="snes/d_snes.cpp">
 		<description>Spriggan Powered (Japan)</description>
 		<year>1996</year>
@@ -17281,6 +17497,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="sunsetriderstp" cloneof="sunsetriders" romof="sunsetriders" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Sunset Riders (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Sunset Riders PT-BR (2026)(Diegoshark).sfc" size="2097152" crc="85277ba6"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="sunsetriders" sourcefile="snes/d_snes.cpp">
 		<description>Sunset Riders (USA)</description>
 		<year>1993</year>
@@ -17657,6 +17882,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="supbombtp" cloneof="supbomb" romof="supbomb" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Super Bomberman (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Hudson Soft</manufacturer>
+		<rom name="Super Bomberman PT-BR (2026)(Diegoshark).sfc" size="1048576" crc="b85f5734"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="supbombj" cloneof="supbomb" romof="supbomb" sourcefile="snes/d_snes.cpp">
 		<description>Super Bomberman (Japan)</description>
 		<year>1993</year>
@@ -17699,6 +17933,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="supbomb2tp" cloneof="supbomb2" romof="supbomb2" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Super Bomberman 2 (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Super Bomberman 2 PT-BR (2026)(Diegoshark).sfc" size="2097152" crc="df4c239d"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="supbomb2j" cloneof="supbomb2" romof="supbomb2" sourcefile="snes/d_snes.cpp">
 		<description>Super Bomberman 2 (Japan)</description>
 		<year>1994</year>
@@ -17720,6 +17963,15 @@
 		<year>1995</year>
 		<manufacturer>Hudson Soft</manufacturer>
 		<rom name="Super Bomberman 3 (E)(1995)(Hudson Soft).sfc" size="1572864" crc="a096a6e5"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="supbomb3tp" cloneof="supbomb3" romof="supbomb3" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Super Bomberman 3 (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Super Bomberman 3 PT-BR (2026)(Diegoshark).sfc" size="2097152" crc="33875013"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -17748,6 +18000,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="supbomb4tp" cloneof="supbomb4" romof="supbomb4" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Super Bomberman 4 (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Super Bomberman 4 PT-BR (2026)(Diegoshark).sfc" size="4194304" crc="c9056fe1"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="supbomb4j" cloneof="supbomb4" romof="supbomb4" sourcefile="snes/d_snes.cpp">
 		<description>Super Bomberman 4 (Japan)</description>
 		<year>1996</year>
@@ -17762,6 +18023,15 @@
 		<year>1996</year>
 		<manufacturer>Hudson Soft</manufacturer>
 		<rom name="Super Bomberman 4 (U)(2026)(Hudson Soft).sfc" size="4194304" crc="4dc7d0d3"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="supbomb5tp" cloneof="supbomb5" romof="supbomb5" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Super Bomberman 5 (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Super Bomberman 5 PT-BR (2026)(Diegoshark).sfc" size="4194304" crc="69b9edc6"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -17870,6 +18140,15 @@
 		<year>1992</year>
 		<manufacturer>Konami</manufacturer>
 		<rom name="Super Castlevania IV (E)(1992)(Konami).sfc" size="1048576" crc="5d40cb37"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="supercastlevania4tp" cloneof="supercastlevania4" romof="supercastlevania4" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Super Castlevania IV (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Konami</manufacturer>
+		<rom name="Super Castlevania IV PT-BR (2026)(Diegoshark).sfc" size="3145728" crc="e44d2aaa"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -19000,6 +19279,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="supninjakuntp" cloneof="supninjakid" romof="supninjakid" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Super Ninja-kun (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Super Ninja-kun PT-BR (2026)(Diegoshark).sfc" size="1048576" crc="671dd02d"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="supninjakun" cloneof="supninjakid" romof="supninjakid" sourcefile="snes/d_snes.cpp">
 		<description>Super Ninja-kun (Japan)</description>
 		<year>1994</year>
@@ -19815,11 +20103,29 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="supervalisivtp" cloneof="supervalisiv" romof="supervalisiv" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Super Valis IV (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Super Valis IV PT-BR (2026)(Diegoshark).sfc" size="2097152" crc="76f4a2c0"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="supervalisiv" sourcefile="snes/d_snes.cpp">
 		<description>Super Valis IV (USA)</description>
 		<year>1992</year>
 		<manufacturer>Atlus Co.</manufacturer>
 		<rom name="Super Valis IV (U)(1992)(Atlus).sfc" size="1048576" crc="29e8ac9f"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="svgeotp" cloneof="svgeo" romof="svgeo" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Super Variable Geo (Hack, Portuguese v1.1)</description>
+		<year>2026</year>
+		<manufacturer>FL_LOKO</manufacturer>
+		<rom name="Super Variable Geo PT-BR v1.1 (2026)(FL_LOKO).sfc" size="3145728" crc="5f21cbae"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -19998,6 +20304,15 @@
 		<year>1993</year>
 		<manufacturer>Ljn</manufacturer>
 		<rom name="T2 - The Arcade Game (U)(1993)(Ljn).sfc" size="1048576" crc="5dc6b9fe"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="taekwondotp" cloneof="taekwondote" romof="taekwondote" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Taekwon-Do (Hack, English &amp; Portuguese v1.1)</description>
+		<year>2026</year>
+		<manufacturer>Patch Clan</manufacturer>
+		<rom name="Taekwon-Do T-Eng T-Por v1.1 (2026)(Patch Clan).sfc" size="2097152" crc="9a1afca0"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -21270,6 +21585,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="ultimavitp" cloneof="ultimavi" romof="ultimavi" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Ultima VI: The False Prophet (Hack, Portuguese v.Piloto 0.52)</description>
+		<year>2026</year>
+		<manufacturer>Arlesson Urameshy</manufacturer>
+		<rom name="Ultima VI - The False Prophet PT-BR v.Piloto 0.52 (2026)(Arlesson Urameshy).sfc" size="1048576" crc="d07ac969"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="ultimavi" sourcefile="snes/d_snes.cpp">
 		<description>Ultima VI: The False Prophet (USA)</description>
 		<year>1993</year>
@@ -21374,6 +21698,15 @@
 		<year>2007</year>
 		<manufacturer>satsu</manufacturer>
 		<rom name="Umihara Kawase T-Eng v0.90 (2007)(satsu).sfc" size="1048576" crc="a72905c4"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="umikawatp" cloneof="umikawate" romof="umikawate" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Umihara Kawase (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Hawksd</manufacturer>
+		<rom name="Umihara Kawase PT-BR (2026)(Hawksd).sfc" size="1048576" crc="952303c5"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -22449,6 +22782,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="yogibeartp" cloneof="yogibear" romof="yogibear" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Yogi Bear ~ Ze Colmeia (Hack, Portuguese)</description>
+		<year>2026</year>
+		<manufacturer>Diegoshark</manufacturer>
+		<rom name="Ze Colmeia PT-BR (2026)(Diegoshark).sfc" size="2097152" crc="cf993734"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="yoshicookiej" cloneof="yoshicookie" romof="yoshicookie" sourcefile="snes/d_snes.cpp">
 		<description>Yoshi no Cookie (Japan)</description>
 		<year>1993</year>
@@ -22533,6 +22875,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="ys3tp" cloneof="ys3" romof="ys3" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Ys III - Wanderers from Ys (Hack, Portuguese v1.4)</description>
+		<year>2026</year>
+		<manufacturer>Hawksd</manufacturer>
+		<rom name="Ys III - Wanderers from Ys PT-BR v1.4 (2026)(Hawksd).sfc" size="1048576" crc="412df6ae"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="ys3j" cloneof="ys3" romof="ys3" sourcefile="snes/d_snes.cpp">
 		<description>Ys III - Wanderers from Ys (Japan)</description>
 		<year>1991</year>
@@ -22558,6 +22909,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="ys4tp" cloneof="ys4te" romof="ys4te" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Ys IV - Mask of the Sun (Hack, Portuguese v1.1)</description>
+		<year>2026</year>
+		<manufacturer>Hawksd</manufacturer>
+		<rom name="Ys IV - Mask of the Sun PT-BR v1.1 (2026)(Hawksd).sfc" size="2097152" crc="90399682"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="ys4j" cloneof="ys4te" romof="ys4te" sourcefile="snes/d_snes.cpp">
 		<description>Ys IV - Mask of the Sun</description>
 		<year>1993</year>
@@ -22572,6 +22932,15 @@
 		<year>2024-26</year>
 		<manufacturer>Hextinkers</manufacturer>
 		<rom name="Yu Yu Hakusho 2 - The Fighting Chapter PT-BR v1.2 (2024-26)(Hextinkers).sfc" size="2097152" crc="38769d36"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="yuuyuutokutp" cloneof="yuuyuutoku" romof="yuuyuutoku" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Yu Yu Hakusho: Edicao Especial (Hack, Portuguese v2.2)</description>
+		<year>2026</year>
+		<manufacturer>anondaniel</manufacturer>
+		<rom name="Yu Yu Hakusho - Edicao Especial PT-BR v2.2 (2026)(anondaniel).sfc" size="4194304" crc="26cd3e45"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
