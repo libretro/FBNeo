@@ -1953,11 +1953,11 @@
 		<driver status="good"/>
 	</game>
 	<game name="antyjones" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
-		<comment>Homebrew</comment>
+		<comment>Homebrew, Set 'Sinclair Joystick' to use controller</comment>
 		<description>Antiquity Jones (48K) (HB)</description>
 		<year>2012</year>
 		<manufacturer>Paul Jenkinson</manufacturer>
-		<rom name="Antiquity Jones 48K (2012)(Paul Jenkinson).tap" size="37612" crc="74f2526d"/>
+		<rom name="Antiquity Jones 48K (2012)(Paul Jenkinson).tzx" size="37652" crc="7d584612"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -1967,6 +1967,17 @@
 		<year>1989</year>
 		<manufacturer>Domark</manufacturer>
 		<rom name="APB - All Points Bulletin 128K (1989)(Domark).tap" size="75630" crc="1d6e4ca9"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="apozombie" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Apocalipsis Zombie (Spanish) (128K) (HB, v29)</description>
+		<year>2026</year>
+		<manufacturer>Michel Songs</manufacturer>
+		<rom name="Apocalipsis Zombie ES v29 128K (2026)(Michel Songs).tap" size="298421" crc="31b38408"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -5288,6 +5299,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="bubbles" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Bubbles ZX (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>doggoSoft</manufacturer>
+		<rom name="Bubbles ZX 128K (2026)(doggoSoft).tzx" size="16510" crc="4f36ed18"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="banteater" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew, 1: start - 5: insert coins</comment>
 		<description>Bubu's Anteater (48K) (HB)</description>
@@ -7733,6 +7755,16 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="criptakrael" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew, AY Sound supported</comment>
+		<description>Criptas de Krael, Las (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Bugram Software</manufacturer>
+		<rom name="Criptas de Krael, Las 48K-AY (2026)(Bugram Software).tap" size="27499" crc="75c76f85"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="criticmass" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<description>Critical Mass (48K)</description>
 		<year>1985</year>
@@ -8640,6 +8672,16 @@
 		<rom name="Dark Knight, The - Shadow of Madness - Reward Edition 128K (2024)(Mananuk).tap" size="66255" crc="9ed707e7"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="darkmaze" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew, AY Sound supported</comment>
+		<description>Dark Maze (English/Spanish) (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Quatro Games</manufacturer>
+		<rom name="Dark Maze EN-ES 48K-AY (2026)(Quatro Games).tap" size="29897" crc="13db7686"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -10156,11 +10198,11 @@
 		<driver status="good"/>
 	</game>
 	<game name="doompit" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
-		<comment>Homebrew, Press SPACE to choose and ENTER to set options</comment>
+		<comment>Homebrew, Use SPACE and ENTER to choose and set options</comment>
 		<description>Doom Pit (128K) (HB)</description>
 		<year>2017</year>
 		<manufacturer>Monument Microgames</manufacturer>
-		<rom name="Doom Pit 128K (2017)(Monument Microgames).tap" size="63208" crc="ed3fc3ca"/>
+		<rom name="Doom Pit 128K (2017)(Monument Microgames).tzx" size="63512" crc="37f48e71"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -14142,10 +14184,10 @@
 	</game>
 	<game name="giana128de" cloneof="giana128uk" romof="giana128uk" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
-		<description>Great Giana Sisters, The - German loading screen (128K) (HB, v1.0.4)</description>
+		<description>Great Giana Sisters, The - German loading screen (128K) (HB, v1.0.6)</description>
 		<year>2026</year>
 		<manufacturer>Kirby2000</manufacturer>
-		<rom name="Great Giana Sisters, The - German loading screen v1.0.4 128K (2026)(Kirby2000).tzx" size="130975" crc="9431ddcd"/>
+		<rom name="Great Giana Sisters, The - German loading screen v1.0.6 128K (2026)(Kirby2000).tzx" size="130975" crc="b256c3f2"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -14153,10 +14195,10 @@
 	</game>
 	<game name="giana128uk" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
-		<description>Great Giana Sisters, The - UK loading screen (128K) (HB, v1.0.4)</description>
+		<description>Great Giana Sisters, The - UK loading screen (128K) (HB, v1.0.6)</description>
 		<year>2026</year>
 		<manufacturer>Kirby2000</manufacturer>
-		<rom name="Great Giana Sisters, The - UK loading screen v1.0.4 128K (2026)(Kirby2000).tzx" size="130975" crc="74e6b192"/>
+		<rom name="Great Giana Sisters, The - UK loading screen v1.0.6 128K (2026)(Kirby2000).tzx" size="130975" crc="5281afad"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -14233,6 +14275,26 @@
 		<year>1984</year>
 		<manufacturer>Silversoft</manufacturer>
 		<rom name="Grid Gate 48K (1984)(Silversoft).tzx" size="47913" crc="523132f6"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="gridsoccen" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Grid Soccer (English) (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>AlColella</manufacturer>
+		<rom name="Grid Soccer EN 48K (2026)(AlColella).tap" size="36855" crc="f4454bf6"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="gridsoccpt" cloneof="gridsoccen" romof="gridsoccen" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Grid Soccer (Portuguese) (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>AlColella</manufacturer>
+		<rom name="Grid Soccer PT 48K (2026)(AlColella).tap" size="37030" crc="38fefd27"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -29934,6 +29996,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="snakeratnrol" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Snake Rattle n Roll (128K) (HB, v1.0.1)</description>
+		<year>2026</year>
+		<manufacturer>Kirby2000</manufacturer>
+		<rom name="Snake Rattle n Roll v1.0.1 128K (2026)(Kirby2000).tap" size="212700" crc="21a080dd"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="snakeshazards" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<description>Snakes and Hazards (48K)</description>
 		<year>1987</year>
@@ -29985,7 +30058,7 @@
 	</game>
 	<game name="snowund128" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
-		<description>Snowed Under  (128K) (HB)</description>
+		<description>Snowed Under (128K) (HB)</description>
 		<year>2021</year>
 		<manufacturer>Highrise, Gabriele Amore</manufacturer>
 		<rom name="Snowed Under 128K (2021)(Highrise).tap" size="56461" crc="f90c37b5"/>
@@ -31257,6 +31330,16 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="starwarsesb" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew, AY Sound supported</comment>
+		<description>Star Wars: The Empire Strikes Back ZX (48K) (HB, v24e)</description>
+		<year>2026</year>
+		<manufacturer>FG&amp;AI</manufacturer>
+		<rom name="Star Wars - The Empire Strikes Back ZX v24e 48K-AY (2026)(FG&amp;AI).tap" size="37826" crc="7ec9b32c"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="starball" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
 		<description>Starball (48K-128K) (HB)</description>
@@ -31598,10 +31681,10 @@
 	</game>
 	<game name="stormfinch" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
-		<description>Stormfinch (128K) (HB)</description>
+		<description>Stormfinch (48K-128K) (HB)</description>
 		<year>2015</year>
 		<manufacturer>Stonechat Productions</manufacturer>
-		<rom name="Stormfinch 128K (2015)(Stonechat Productions).tap" size="47695" crc="cc53ba30"/>
+		<rom name="Stormfinch 48K-128K (2015)(Stonechat Productions).tap" size="47695" crc="cc53ba30"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -31755,10 +31838,10 @@
 	</game>
 	<game name="stripenelope" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
-		<description>Stripping Penelope (128K) (HB)</description>
+		<description>Stripping Penelope (48K-128K) (HB)</description>
 		<year>2021</year>
 		<manufacturer> Jaime Grilo</manufacturer>
-		<rom name="Stripping Penelope 128K (2021)(Jaime Grilo).tap" size="44551" crc="578a4f32"/>
+		<rom name="Stripping Penelope 48K-128K (2021)(Jaime Grilo).tap" size="44551" crc="578a4f32"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -31791,6 +31874,16 @@
 		<rom name="Stunt Car Racer 48K-128K (1989)(Micro Style).tap" size="55835" crc="fdd995ec"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="stuntcycle" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew, AY Sound supported</comment>
+		<description>Stunt Cycle (48K) (HB, v1.1)</description>
+		<year>2026</year>
+		<manufacturer>Gentlemen's Pixel Club</manufacturer>
+		<rom name="Stunt Cycle v1.1 48K-AY (2026)(Gentlemen's Pixel Club).tap" size="44492" crc="f1e2488f"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -34863,6 +34956,27 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="valkyr128" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Valkyr ZX (128K) (HB, v1.3)</description>
+		<year>2026</year>
+		<manufacturer>Guardi Rock</manufacturer>
+		<rom name="Valkyr ZX v1.3 128K (2026)(Guardi Rock).tzx" size="34600" crc="897cb056"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="valkyr48" cloneof="valkyr128" romof="valkyr128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Valkyr ZX (48K) (HB, v1.3)</description>
+		<year>2026</year>
+		<manufacturer>Guardi Rock</manufacturer>
+		<rom name="Valkyr ZX v1.3 48K (2026)(Guardi Rock).tzx" size="35337" crc="18696025"/>
+		<rom name="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="vallation" cloneof="vallation128" romof="vallation128" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
 		<description>Vallation (48K) (HB, v1.1)</description>
@@ -34907,10 +35021,10 @@
 	</game>
 	<game name="vampveng" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
-		<description>Vampire Vengeance (128K) (HB, v1.1)</description>
+		<description>Vampire Vengeance (48K-128K) (HB, v1.1)</description>
 		<year>2020</year>
 		<manufacturer>Poe Games</manufacturer>
-		<rom name="Vampire Vengeance v1.1 128K (2020)(Poe Games).tap" size="58059" crc="2796871d"/>
+		<rom name="Vampire Vengeance v1.1 48K-128K (2020)(Poe Games).tap" size="58059" crc="2796871d"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -34927,10 +35041,10 @@
 	</game>
 	<game name="vectornauts" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
-		<description>Vectornauts, The (128K) (HB)</description>
+		<description>Vectornauts, The (48K-128K) (HB)</description>
 		<year>2018</year>
 		<manufacturer>Dom Reardon</manufacturer>
-		<rom name="Vectornauts, The 128K (2018)(Dom Reardon).tap" size="43878" crc="79bd68c7"/>
+		<rom name="Vectornauts, The 48K-128K (2018)(Dom Reardon).tap" size="43878" crc="79bd68c7"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -36562,6 +36676,17 @@
 		<manufacturer>Activision</manufacturer>
 		<rom name="Zenji 48K (1984)(Activision).tzx" size="23290" crc="1b605673"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="zerodegk" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Zero Degrees Kelvin (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Guardi Rock</manufacturer>
+		<rom name="Zero Degrees Kelvin 128K (2026)(Guardi Rock).tzx" size="109577" crc="262107f6"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
