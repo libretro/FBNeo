@@ -24779,6 +24779,7 @@ DRV		BurnDrvsnes_Sf2j;
 DRV		BurnDrvsnes_Sf2;
 DRV		BurnDrvnes_streefigiihac;
 DRV		BurnDrvCpsSf2mix;
+DRV		BurnDrvCpsSf2me;
 DRV		BurnDrvCpsSf2pp;
 DRV		BurnDrvsnes_Sf2turboe;
 DRV		BurnDrvsnes_Sf2turboj;
@@ -48605,7 +48606,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvngpc_neoturfm,		// Neo Turf Masters - Pocket Sport Series (World)
 	&BurnDrvTurfmastsc,			// Neo Turf Masters / Big Tournament Golf: Scotland Course (Hack, v1.10)
 	&BurnDrvTurfmast,			// Neo Turf Masters / Big Tournament Golf
-	&BurnDrvTurfmastplus,		// Neo Turf Masters Plus / Big Tournament Golf Plus (Hack, v2.0)
+	&BurnDrvTurfmastplus,		// Neo Turf Masters Plus / Big Tournament Golf Plus (Hack, v3.0)
 	&BurnDrvngpc_neoyahtzee,	// Neo Yahtzee (HB, v38)
 	&BurnDrvNeocup98,			// Neo-Geo Cup '98 - The Road to the Victory
 	&BurnDrvNeotet,				// NeoGeo 2-Player Tetris (HB)
@@ -55705,6 +55706,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvsnes_Sf2,			// Street Fighter II (USA)
 	&BurnDrvnes_streefigiihac,	// Street Fighter II Hack (Hack of SFIII)
 	&BurnDrvCpsSf2mix,			// Street Fighter II Mix (v1.8)
+	&BurnDrvCpsSf2me,			// Street Fighter II Mix (v1.8, Easy Mode hack)
 	&BurnDrvCpsSf2pp,			// Street Fighter II Plus Plus (Ver. 2020/07/19, Hack)
 	&BurnDrvsnes_Sf2turboe,		// Street Fighter II Turbo (Euro, Rev. 1)
 	&BurnDrvsnes_Sf2turboj,		// Street Fighter II Turbo (Japan)
@@ -86487,6 +86489,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "snes_sf2", "snes/d_snes.cpp"},
 	{ "nes_streefigiihac", "nes/d_nes.cpp"},
 	{ "sf2mix", "capcom/d_cps1.cpp"},
+	{ "sf2me", "capcom/d_cps1.cpp"},
 	{ "sf2pp", "capcom/d_cps1.cpp"},
 	{ "snes_sf2turboe", "snes/d_snes.cpp"},
 	{ "snes_sf2turboj", "snes/d_snes.cpp"},

@@ -22957,10 +22957,10 @@
 		<description>Bubble Memories: Black Edition (Hack)</description>
 		<year>2020</year>
 		<manufacturer>rtw, MetalliC</manufacturer>
-		<rom name="e21-21.20" size="524288" crc="c4a1e3c2"/>
-		<rom name="e21-20.19" size="524288" crc="bd9c3812"/>
-		<rom name="e21-19.18" size="524288" crc="c5a6ec87"/>
-		<rom name="e21-18.17" size="524288" crc="a15e492d"/>
+		<rom name="e21-21be.20" size="524288" crc="c4a1e3c2"/>
+		<rom name="e21-20be.19" size="524288" crc="bd9c3812"/>
+		<rom name="e21-19be.18" size="524288" crc="c5a6ec87"/>
+		<rom name="e21-18be.17" size="524288" crc="a15e492d"/>
 		<rom name="e21-02.rom" merge="e21-02.rom" size="2097152" crc="b7cb9232"/>
 		<rom name="e21-01.rom" merge="e21-01.rom" size="2097152" crc="a11f2f99"/>
 		<rom name="e21-07.rom" merge="e21-07.rom" size="1048576" crc="7789bf7c"/>
@@ -123262,10 +123262,10 @@
 	</game>
 	<game name="turfmastplus" cloneof="turfmast" romof="turfmast" sourcefile="neogeo/d_neogeo.cpp">
 		<comment>Hack</comment>
-		<description>Neo Turf Masters Plus / Big Tournament Golf Plus (Hack, v2.0)</description>
+		<description>Neo Turf Masters Plus / Big Tournament Golf Plus (Hack, v3.0)</description>
 		<year>2026</year>
 		<manufacturer>hack (TheEnemy)</manufacturer>
-		<rom name="200-p1pl.p1" size="2097152" crc="b41f72c1"/>
+		<rom name="200-p1pl.p1" size="2097152" crc="0f6a0b2a"/>
 		<rom name="200-s1pl.s1" size="131072" crc="df08a9ae"/>
 		<rom name="200-c1pl.c1" size="4194304" crc="bace1b78"/>
 		<rom name="200-c2pl.c2" size="4194304" crc="b007fea9"/>
@@ -174906,6 +174906,42 @@
 		<rom name="smxe_23b.8f" size="524288" crc="215d7dea"/>
 		<rom name="smx_22b.7f" size="524288" crc="3e7d323b"/>
 		<rom name="smx_21a.6f" size="524288" crc="c6e902cc"/>
+		<rom name="smx-1m.3a" size="524288" crc="924b2a5a"/>
+		<rom name="smx-3m.5a" size="524288" crc="d5e4bfb1"/>
+		<rom name="smx-2m.4a" size="524288" crc="020d4a6d"/>
+		<rom name="smx-4m.6a" size="524288" crc="67285c2f"/>
+		<rom name="smx-5m.7a" size="524288" crc="26ab12f9"/>
+		<rom name="smx-7m.9a" size="524288" crc="cb7e2920"/>
+		<rom name="smx-6m.8a" size="524288" crc="150d6df2"/>
+		<rom name="smx-8m.10a" size="524288" crc="74f6aea8"/>
+		<rom name="smx-10m.3c" size="524288" crc="7c7b5e88"/>
+		<rom name="smx-12m.5c" size="524288" crc="293929c8"/>
+		<rom name="smx-11m.4c" size="524288" crc="c59ba878"/>
+		<rom name="smx-13m.6c" size="524288" crc="eb8bfce9"/>
+		<rom name="smx_09.11a" size="65536" crc="a379fdc5"/>
+		<rom name="smx_18.11c" size="131072" crc="6aa5d7fa"/>
+		<rom name="smx_19.12c" size="131072" crc="f92f5a4f"/>
+		<rom name="buf1" merge="buf1" size="279" crc="eb122de7"/>
+		<rom name="ioa1" merge="ioa1" size="279" crc="59c7ee3b"/>
+		<rom name="prg1" merge="prg1" size="279" crc="f1129744"/>
+		<rom name="rom1" merge="rom1" size="279" crc="41dc73b9"/>
+		<rom name="sou1" merge="sou1" size="279" crc="84f4b2fe"/>
+		<rom name="s9263b.1a" merge="s9263b.1a" size="279" crc="0a7ecfe0"/>
+		<rom name="iob1.12d" merge="iob1.12d" size="279" crc="3abc0700"/>
+		<rom name="bprg1.11d" merge="bprg1.11d" size="279" crc="31793da7"/>
+		<rom name="ioc1.ic7" merge="ioc1.ic7" size="260" crc="a399772d"/>
+		<rom name="c632.ic1" merge="c632.ic1" size="279" crc="0fbd9270"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="sf2me" cloneof="sf2ce" romof="sf2ce" sourcefile="capcom/d_cps1.cpp">
+		<comment>Hack</comment>
+		<description>Street Fighter II Mix (v1.8, Easy Mode hack)</description>
+		<year>2025-26</year>
+		<manufacturer>hack</manufacturer>
+		<rom name="sf2me_23b.8f" size="524288" crc="4d57f454"/>
+		<rom name="sf2me_22b.7f" size="524288" crc="f58c7afe"/>
+		<rom name="sf2me_21a.6f" size="524288" crc="91690757"/>
 		<rom name="smx-1m.3a" size="524288" crc="924b2a5a"/>
 		<rom name="smx-3m.5a" size="524288" crc="d5e4bfb1"/>
 		<rom name="smx-2m.4a" size="524288" crc="020d4a6d"/>

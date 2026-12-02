@@ -18727,10 +18727,10 @@
 	</game>
 	<game name="turfmastplus" cloneof="turfmast" romof="turfmast" sourcefile="neogeo/d_neogeo.cpp">
 		<comment>Hack</comment>
-		<description>Neo Turf Masters Plus / Big Tournament Golf Plus (Hack, v2.0)</description>
+		<description>Neo Turf Masters Plus / Big Tournament Golf Plus (Hack, v3.0)</description>
 		<year>2026</year>
 		<manufacturer>hack (TheEnemy)</manufacturer>
-		<rom name="200-p1pl.p1" size="2097152" crc="b41f72c1"/>
+		<rom name="200-p1pl.p1" size="2097152" crc="0f6a0b2a"/>
 		<rom name="200-s1pl.s1" size="131072" crc="df08a9ae"/>
 		<rom name="200-c1pl.c1" size="4194304" crc="bace1b78"/>
 		<rom name="200-c2pl.c2" size="4194304" crc="b007fea9"/>
