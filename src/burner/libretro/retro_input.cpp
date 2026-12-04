@@ -2628,6 +2628,23 @@ static INT32 GameInpOtherOne(struct GameInp* pgi, char* szi, char *szn)
 		}
 	}
 
+	// "Service" is required to navigate service menu in some model2 games
+	if ((parentrom && strcmp(parentrom, "skytargt") == 0) ||
+		(drvname && strcmp(drvname, "skytargt") == 0) ||
+		(parentrom && strcmp(parentrom, "topskatr") == 0) ||
+		(drvname && strcmp(drvname, "topskatr") == 0) ||
+		(parentrom && strcmp(parentrom, "rchase2") == 0) ||
+		(drvname && strcmp(drvname, "rchase2") == 0) ||
+		(parentrom && strcmp(parentrom, "gunblade") == 0) ||
+		(drvname && strcmp(drvname, "gunblade") == 0) ||
+		(parentrom && strcmp(parentrom, "von") == 0) ||
+		(drvname && strcmp(drvname, "von") == 0)
+	) {
+		if (strcmp("Service", szn) == 0) {
+			GameInpDigital2RetroInpKey(pgi, 0, RETRO_DEVICE_ID_JOYPAD_R3, szn);
+		}
+	}
+
 	// Pu·Li·Ru·La requires this for Stage Select Mode
 	if ((parentrom && strcmp(parentrom, "pulirula") == 0) ||
 		(drvname && strcmp(drvname, "pulirula") == 0)) {
