@@ -2369,10 +2369,10 @@
 	</game>
 	<game name="blacktiger" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Black Tiger (HB, v1.9.6)</description>
+		<description>Black Tiger (HB, v2.0.1)</description>
 		<year>2026</year>
 		<manufacturer>rester159</manufacturer>
-		<rom name="Black Tiger v1.9.6 (2026)(rester159).bin" size="4194304" crc="ae0d7433"/>
+		<rom name="Black Tiger v2.0.1 (2026)(rester159).bin" size="4194304" crc="4268185b"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -5738,28 +5738,28 @@
 	</game>
 	<game name="ddragonze" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Double Dragon Zeebo (English) (HB, v4)</description>
+		<description>Double Dragon Zeebo (English) (HB, v5 FIX)</description>
 		<year>2025-26</year>
 		<manufacturer>carachapadu</manufacturer>
-		<rom name="Double Dragon Zeebo EN v4 (2025-26)(carachapadu).bin" size="4194304" crc="96e394c3"/>
+		<rom name="Double Dragon Zeebo EN v5 FIX (2025-26)(carachapadu).bin" size="4194304" crc="da11c8c3"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="ddragonzp" cloneof="ddragonze" romof="ddragonze" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Double Dragon Zeebo (Portuguese) (HB, v4)</description>
+		<description>Double Dragon Zeebo (Portuguese) (HB, v5 FIX)</description>
 		<year>2025-26</year>
 		<manufacturer>carachapadu</manufacturer>
-		<rom name="Double Dragon Zeebo PT v4 (2025-26)(carachapadu).bin" size="4194304" crc="395215fb"/>
+		<rom name="Double Dragon Zeebo PT v5 FIX (2025-26)(carachapadu).bin" size="4194304" crc="316160e6"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="ddragonzs" cloneof="ddragonze" romof="ddragonze" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Double Dragon Zeebo (Spanish) (HB, v4)</description>
+		<description>Double Dragon Zeebo (Spanish) (HB, v5 FIX)</description>
 		<year>2025-26</year>
 		<manufacturer>carachapadu</manufacturer>
-		<rom name="Double Dragon Zeebo ES v4 (2025-26)(carachapadu).bin" size="4194304" crc="b6618f60"/>
+		<rom name="Double Dragon Zeebo ES v5 FIX (2025-26)(carachapadu).bin" size="4194304" crc="2dd6b7c5"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -6070,10 +6070,10 @@
 	</game>
 	<game name="dundurban" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Dungeon Durban (HB, v0.9.1)</description>
+		<description>Dungeon Durban (HB, v1.0.1)</description>
 		<year>2026</year>
 		<manufacturer>Durban Games</manufacturer>
-		<rom name="Dungeon Durban v0.9.1 (2026)(Durban Games).bin" size="1966080" crc="d2a02888"/>
+		<rom name="Dungeon Durban v1.0.1 (2026)(Durban Games).bin" size="2097152" crc="d9fceb29"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -8925,10 +8925,10 @@
 	</game>
 	<game name="hangon" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Hang-On (HB, v1.11T)</description>
+		<description>Hang-On (HB, v1.12)</description>
 		<year>2026</year>
 		<manufacturer>ShinobiZ</manufacturer>
-		<rom name="Hang-On v1.11T (2026)(ShinobiZ).bin" size="4194304" crc="7616cf34"/>
+		<rom name="Hang-On v1.12 (2026)(ShinobiZ).bin" size="4194304" crc="20709eac"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -15502,10 +15502,10 @@
 	</game>
 	<game name="phantomgear" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Phantom Gear (HB, v1.00 Demo)</description>
+		<description>Phantom Gear (HB)</description>
 		<year>2026</year>
 		<manufacturer>Bits Rule Games</manufacturer>
-		<rom name="Phantom Gear v1.00 Demo (2026)(Bits Rule Games).bin" size="2492316" crc="49662ded"/>
+		<rom name="Phantom Gear (2026)(Bits Rule Games).bin" size="3336069" crc="e50a6429"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -22243,6 +22243,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="tmntarcade" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Teenage Mutant Ninja Turtles Genesis (HB, v0.7.1a)</description>
+		<year>2026</year>
+		<manufacturer>Gustavo Valenzuela</manufacturer>
+		<rom name="Teenage Mutant Ninja Turtles Genesis v0.7.1a (2026)(Gustavo Valenzuela).bin" size="5373952" crc="b62d0442"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="tmntshj" cloneof="tmhthh" romof="tmhthh" sourcefile="megadrive/d_megadrive.cpp">
 		<description>Teenage Mutant Ninja Turtles: Return of the Shredder (Japan)</description>
 		<year>1992</year>
@@ -22257,15 +22266,6 @@
 		<year>2022</year>
 		<manufacturer>savok</manufacturer>
 		<rom name="Teenage Mutant Ninja Turtles - Shredder's Re-Revenge GlobHack v1.01 (2022)(savok).bin" size="4063356" crc="6720cc8a"/>
-		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
-	<game name="tmntarcade" sourcefile="megadrive/d_megadrive.cpp">
-		<comment>Homebrew</comment>
-		<description>Teenage Mutant Ninja Turtles: The Arcade Game (HB, v0.3.9d)</description>
-		<year>2026</year>
-		<manufacturer>Gustavo Valenzuela</manufacturer>
-		<rom name="Teenage Mutant Ninja Turtles - The Arcade Game v0.3.9d (2026)(Gustavo Valenzuela).bin" size="3932160" crc="8c1caf2e"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -22712,10 +22712,10 @@
 	</game>
 	<game name="tigeroad" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Tiger Road (hombreimaginario) (HB, 2026-10-29i)</description>
+		<description>Tiger Road (hombreimaginario) (HB, v1.4)</description>
 		<year>2026</year>
 		<manufacturer>hombreimaginario</manufacturer>
-		<rom name="Tiger Road 2026-10-29i (2026)(hombreimaginario).bin" size="2490368" crc="1c68844f"/>
+		<rom name="Tiger Road v1.4 (2026)(hombreimaginario).bin" size="2490368" crc="ca9c339b"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -24665,10 +24665,10 @@
 	</game>
 	<game name="wboyarc" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Wonder Boy - Arcade Port (HB, v1.5)</description>
+		<description>Wonder Boy - Arcade Port (HB, v2.1)</description>
 		<year>2026</year>
 		<manufacturer>ShinobiZ</manufacturer>
-		<rom name="Wonder Boy - Arcade Port v1.5 (2026)(ShinobiZ).bin" size="2097152" crc="bf96b19b"/>
+		<rom name="Wonder Boy - Arcade Port v2.1 (2026)(ShinobiZ).bin" size="2097152" crc="4699d472"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
