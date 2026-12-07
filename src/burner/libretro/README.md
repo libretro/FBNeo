@@ -17,7 +17,7 @@ The libretro core provides wide compatibility with platforms and features suppor
 FBNeo strives for accuracy, just like MAME. There are some arcade boards where one or the other will be more accurate, but for the most part they should be equally accurate.
 The main difference with MAME is that FBNeo doesn't mind including "quality of life" hacks, while MAME is more focused on preservation and documentation. "Quality of life" hacks include things like :
 
-* improving original game's sound (some games like "Burger Time" have noise which was clearly unintended by their developpers, we are removing it)
+* improving original game's sound (some games like "Burger Time" have noise which was clearly unintended by their developers, we are removing it)
 * implementing alternative colors for games where the colors don't look right (sometimes there are controversies about which colors are right for an arcade board, like "Tropical Angel", we implement alternative colors as dipswitches)
 * having control alternatives that didn't exist on original cabinet (play rotary stick games like twin-stick shooters, use lightguns in "Rambo 3", use simplified 8-way directional controls for "Battlezone", ...)
 * improving the gaming experience by cutting what we deem as unnecessary aspect of emulation (you don't have to spend 20 minutes "installing" CPS-3 games, neither 100s loading Deco Cassette games)
@@ -34,10 +34,10 @@ There are controversies about whether libretro's patreon and retroarch's GPL lic
 
 * **"Redistributions may not be sold, nor may they be used in a commercial product or activity."** : By definition, a commercial activity is an activity involving the sale of goods or services. The libretro project does none of that, and it is unclear whether a patreon should be treated as a commercial activity or not when no goods or services are provided in exchange of the donations.
 * **"You may not ask for donations to support your work on any project that uses the FB Neo source code."** : This FBNeo port is using libretro code, not the other way around. This port is directly authored/maintained/supported by members of the FBNeo team, and none of them is receiving donations. Interestingly, if receiving donations was de facto a commercial activity, this term shouldn't be required.
-* *If* the libretro project was a commercial activity, it would still be unclear how it does affect this port. Our win32 standalone builds use the directx api, which belongs to a commercial company. Using the libretro api, which would belong to a commercial activity, wouldn't be any different. Furthermore, in all likeliness, there would still be alternative libretro frontends that don't belong to the libretro project and are not commercial. 
+* *If* the libretro project was a commercial activity, it would still be unclear how it does affect this port. Our win32 standalone builds use the directx api, which belongs to a commercial company. Using the libretro api, which would belong to a commercial activity, wouldn't be any different. Furthermore, in all likeliness, there would still be alternative libretro frontends that don't belong to the libretro project and are not commercial.
 * Actually, alternative commercial libretro frontends already exist, and we consider we are not concerned as long as they neither redistribute FBNeo nor use it as some mean of advertisement. In this scenario, only a manual installation of the core by the user will be considered legal and supported.
 * While GPL code can't be mixed with non-commercial code, this is a non-issue since this port doesn't contain any GPL-licensed code.
-* Under european law, where the libretro buildbots are located, linking GPL and non-commercial softwares doesn't produce a derivative work, and doesn't extend the GPL license to the non-commercial work (source [here](https://joinup.ec.europa.eu/collection/eupl/licence-compatibility-permissivity-reciprocity-and-interoperability)). It is unclear whether the same applies in non-EU countries or not.
+* Under european law, where the libretro buildbots are located, linking GPL and non-commercial software doesn't produce a derivative work, and doesn't extend the GPL license to the non-commercial work (source [here](https://joinup.ec.europa.eu/collection/eupl/licence-compatibility-permissivity-reciprocity-and-interoperability)). It is unclear whether the same applies in non-EU countries or not.
 
 ## Extensions
 
@@ -120,7 +120,7 @@ The following "device type" also exist, but they won't be compatible with every 
 * **Mouse (full)** : same as above, but the buttons will be on the mouse
 * **Pointer** : it will use "pointer" device (can be a mouse/trackball) to determine coordinates on screen, buttons will stay on retropad
 * **Lightgun** : it will use lightgun to determine coordinates on screen, buttons will be on the lightgun too.
-* **Analog Arcade Gun** : it will use the analog stick for gun games but in a different way than "Classic" and "Modern", it is particularily useful if you have a "fixed arcade gun" (arcade gun mounted on an analog control).
+* **Analog Arcade Gun** : it will use the analog stick for gun games but in a different way than "Classic" and "Modern", it is particularly useful if you have a "fixed arcade gun" (arcade gun mounted on an analog control).
 
 The following device types are mostly WIP, they haven't been thoroughly tested and might contain major bugs (please report them) :
 
@@ -146,6 +146,7 @@ You can use specific folder's name for detection, it's the easiest and recommend
 * Nintendo Family Disk System : `fds`
 * Super Nintendo Entertainment System : `snes`
 * Nintendo Game Boy Advance : `gba`
+* Sega 32X : `s32x` | `32x` | `sega32x`
 * Sega GameGear : `gamegear`
 * Sega Master System : `sms` | `mastersystem`
 * Sega Megadrive : `megadriv` | `megadrive` | `genesis`
@@ -170,6 +171,7 @@ You can also emulate consoles by prefixing the name of the roms with `XXX_` and 
 * Nintendo Family Disk System : `fds`
 * Super Nintendo Entertainment System : `snes`
 * Nintendo Game Boy Advance : `gba`
+* Sega 32X : `s32x`
 * Sega GameGear : `gg`
 * Sega Master System : `sms`
 * Sega Megadrive : `md`
@@ -181,11 +183,14 @@ You can also emulate consoles by prefixing the name of the roms with `XXX_` and 
 
 ## BIOS
 
-When loading a romset requiring a bios romset, it will be searched through 3 folders in that order :
+When loading a romset requiring a bios romset, it will be searched through these folders in that order :
 
+* the `SYSTEM_DIRECTORY/fbneo/patched/` folder, only when patched romsets are allowed in the core options (`fbneo-allow-patched-romsets`)
 * the folder of the current romset
 * the `SYSTEM_DIRECTORY/fbneo/` folder
 * the `SYSTEM_DIRECTORY/` folder
+
+`SYSTEM_DIRECTORY/fbneo/` is the recommended place, on every platform: it is where the core also keeps samples, hiscore.dat and its other support files, and it is where RetroArch looks for them. The core's info file lists each bios romset as `fbneo/<name>.zip`, so RetroArch's core information and firmware check report a bios in `SYSTEM_DIRECTORY/` itself as missing, although the core finds and uses it.
 
 The following bios romsets are required for some of the emulated arcade systems :
 
@@ -196,7 +201,10 @@ The following bios romsets are required for some of the emulated arcade systems 
 | cchip       | C-Chip Internal ROM                        |
 | decocass    | DECO Cassette System BIOS                  |
 | isgsm       | ISG Selection Master Type 2006 System BIOS |
+| konamigx    | System GX                                  |
 | midssio     | Midway SSIO Sound Board Internal ROM       |
+| model1io    | Sega Model 1 I/O Board BIOS                |
+| model1io2   | Sega Model 1 I/O Board (Advanced) BIOS     |
 | namcoc69    | Namco C69 BIOS                             |
 | namcoc70    | Namco C70 BIOS                             |
 | namcoc75    | Namco C75 BIOS                             |
@@ -204,6 +212,8 @@ The following bios romsets are required for some of the emulated arcade systems 
 | nmk004      | NMK004 Internal ROM                        |
 | pgm         | PGM System BIOS                            |
 | skns        | Super Kaneko Nova System BIOS              |
+| system22    | Namco System 22 / Super System 22 (Bios)   |
+| systemy2    | System Board Y2 (BIOS)                     |
 | ym2608      | YM2608 Internal ROM                        |
 
 The following bios romsets are required for some of the emulated non-arcade systems :
@@ -247,13 +257,13 @@ Notes:
 
 Copy [hiscore.dat](https://github.com/libretro/FBNeo/raw/master/metadata/hiscore.dat) to `SYSTEM_DIRECTORY/fbneo/` and have `Quick Menu > Core Options > Hiscores` enabled.
 
-It doesn't guarantee hiscores will work for a specific game though, sometimes a driver could just be missing the necessary support code for this feature, or `hiscore.dat` might have a missing or broken entry for that romset. You can request support in the issue tracker. 
+It doesn't guarantee hiscores will work for a specific game though, sometimes a driver could just be missing the necessary support code for this feature, or `hiscore.dat` might have a missing or broken entry for that romset. You can request support in the issue tracker.
 
 Runahead now works with hiscores, it'll require fairly recent version of the core AND RetroArch though (support was added after 1.10.3).
 
 ## Input lag reduction
 
-This core widely supports the RetroArch input latency reduction features, with **runahead single instance** and **preemptive frames** being the recommended methods. 
+This core widely supports the RetroArch input latency reduction features, with **runahead single instance** and **preemptive frames** being the recommended methods.
 
 Proper support for **runahead second instance** is not guaranteed because it doesn't exist in standalone FBNeo unlike the other methods.
 
@@ -311,7 +321,7 @@ Games running on already emulated arcade systems will also be tolerated, the mos
 
 A lot of romhacks are supported natively, so your romhack might already be supported under a specific romset name.
 
-For the unsupported romhacks, there are 3 methods, but those romhacks are not allowed if you intend to use RetroAchievements and must be disabled by toggling off `Quick Menu > Core Options > Allow patched romsets` : 
+For the unsupported romhacks, there are 3 methods, but those romhacks are not allowed if you intend to use RetroAchievements and must be disabled by toggling off `Quick Menu > Core Options > Allow patched romsets` :
 
 #### Using the "patched" folder
 
@@ -369,7 +379,7 @@ Most likely for the same reason as above.
 
 ### Why does game XXX run faster in MAME2003/MAME2010 ?
 
-Overall, FBNeo is slower than old MAME version, because it's more accurate, meaning graphics, sound and gameplay are more likely to be faithful to the real machine.
+On average, FBNeo might be slower than old MAME version, because it's more accurate, meaning graphics, sound and gameplay are more likely to be faithful to the real machine.
 This libretro port also supports various features which are usually buggy or totally missing in MAME cores (runahead, netplay, rewind, retroachievements, ...), those features might require additional resources.
 
 ### How do i launch a CD game ?
@@ -398,6 +408,7 @@ As of october 2026, Killer Instinct was promoted back to working state.
 It was streamlined into a global `Video Settings > Resolution` core option affecting all vector games at once, with new resolutions available.
 
 For best visual results, it's recommended to match your screen's height, some examples using a 1080p screen :
+
 * for horizontal games, you'll want to use 1440x1080
 * for vertical games (tempest, tacscan), if you are running them on a vertical screen with the settings to rotate them, you'll also want to use 1440x1080
 * for those same vertical games, if you are running them at default settings on a horizontal screen, you'll want to use 1080x810
@@ -420,10 +431,10 @@ Additionally :
 
 The first question you should be asking yourself is "what am i comparing this to ?", emulation is meant to be faithful to real hardware (here the original arcade board), not to some console port, remaster, other emulator, or ost.
 
-If you are comparing this to FBNeo standalone, you must be warned that the libretro port is using different default audio settings. 
+If you are comparing this to FBNeo standalone, you must be warned that the libretro port is using different default audio settings.
 By default standalone has 44100 samplerate and both interpolations off, and that's what you should set in core options if you want the same audio output.
 
-Last but not least, you might also want to make sure you are running the game at the correct speed, most crt games don't run at 60Hz and if you want the proper refresh rate to be emulated you'll need to make sure `Video Settings > Force 60Hz` isn't enabled in core options and `Settings > Video > Synchronization > Sync to Exact Content Framerate` is enabled (`vrr_runloop_enable = "true"` in `retroarch.cfg`). 
+Last but not least, you might also want to make sure you are running the game at the correct speed, most crt games don't run at 60Hz and if you want the proper refresh rate to be emulated you'll need to make sure `Video Settings > Force 60Hz` isn't enabled in core options and `Settings > Video > Synchronization > Sync to Exact Content Framerate` is enabled (`vrr_runloop_enable = "true"` in `retroarch.cfg`).
 Please note that it'll likely cause frame duping if your video hardware (video card, screen) is not compatible with VRR (Variable Refresh Rate), in which case you'll have to make a choice between animation smoothness and correct refresh rate.
 
 ### Why do i get a black screen and/or can't i change bios in neogeo games ?
@@ -459,7 +470,7 @@ This feature doesn't accept achievements made with any kind of cheat, meaning un
 
 ### Why do i need to re-enable cheats every time i boot a game ?
 
-It is common for arcade machines to execute self-tests at boot, and in many cases they won't boot if unexpected values have been injected into their memory, which is exactly what cheats do. Disabling cheats at boot is a safety mecanism to prevent those boot issues.
+It is common for arcade machines to execute self-tests at boot, and in many cases they won't boot if unexpected values have been injected into their memory, which is exactly what cheats do. Disabling cheats at boot is a safety mechanism to prevent those boot issues.
 
 ### Why do the self-tests at boot fail ?
 
