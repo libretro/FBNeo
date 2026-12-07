@@ -1764,18 +1764,6 @@ static INT32 GameInpSpecialOne(struct GameInp* pgi, INT32 nPlayer, char* szb, ch
 		}
 	}
 
-	// Sega NetMerc
-	if ((parentrom && strcmp(parentrom, "netmerc") == 0) ||
-		(drvname && strcmp(drvname, "netmerc") == 0)
-	) {
-		if (strcmp("Head Yaw", description) == 0) {
-			GameInpAnalog2RetroInpAnalog(pgi, nPlayer, RETRO_DEVICE_ID_ANALOG_X, RETRO_DEVICE_INDEX_ANALOG_RIGHT, description);
-		}
-		if (strcmp("Head Pitch", description) == 0) {
-			GameInpAnalog2RetroInpAnalog(pgi, nPlayer, RETRO_DEVICE_ID_ANALOG_Y, RETRO_DEVICE_INDEX_ANALOG_RIGHT, description);
-		}
-	}
-
 	// Top Skater
 	if ((parentrom && strcmp(parentrom, "topskatr") == 0) ||
 		(drvname && strcmp(drvname, "topskatr") == 0)
@@ -1785,18 +1773,6 @@ static INT32 GameInpSpecialOne(struct GameInp* pgi, INT32 nPlayer, char* szb, ch
 		}
 		if (strcmp("Slide Right", description) == 0) {
 			GameInpAnalog2RetroInpAnalog(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_R2, RETRO_DEVICE_INDEX_ANALOG_BUTTON, description);
-		}
-	}
-
-	// Wave Runner
-	if ((parentrom && strcmp(parentrom, "waverunr") == 0) ||
-		(drvname && strcmp(drvname, "waverunr") == 0)
-	) {
-		if (strcmp("Roll", description) == 0) {
-			GameInpAnalog2RetroInpAnalog(pgi, nPlayer, RETRO_DEVICE_ID_ANALOG_X, RETRO_DEVICE_INDEX_ANALOG_RIGHT, description);
-		}
-		if (strcmp("Pitch", description) == 0) {
-			GameInpAnalog2RetroInpAnalog(pgi, nPlayer, RETRO_DEVICE_ID_ANALOG_Y, RETRO_DEVICE_INDEX_ANALOG_RIGHT, description);
 		}
 	}
 
@@ -2121,7 +2097,7 @@ static INT32 GameInpSpecialOne(struct GameInp* pgi, INT32 nPlayer, char* szb, ch
 }
 
 // Meant to handle most standard layouts
-static INT32 GameInpStandardOne(struct GameInp* pgi, INT32 nPlayer, char* szb, char *szn, char *description)
+static INT32 GameInpStandardOne(struct GameInp* pgi, INT32 nPlayer, char* szb, char *szn, char *description, INT32 nPlayerInfo)
 {
 	if (strncmp("select", szb, 6) == 0)
 		GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_SELECT, description);
@@ -2137,10 +2113,12 @@ static INT32 GameInpStandardOne(struct GameInp* pgi, INT32 nPlayer, char* szb, c
 		GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_LEFT, description);
 	if (strncmp("right", szb, 5) == 0)
 		GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_RIGHT, description);
+	// If the player has an axis that is meant to be mapped to another player's controller,
+	// then it is most likely meant to be mapped to right stick
 	if (strncmp("x-axis", szb, 6) == 0)
-		GameInpAnalog2RetroInpAnalog(pgi, nPlayer, RETRO_DEVICE_ID_ANALOG_X, RETRO_DEVICE_INDEX_ANALOG_LEFT, description);
+		GameInpAnalog2RetroInpAnalog(pgi, nPlayer, RETRO_DEVICE_ID_ANALOG_X, (nPlayer == nPlayerInfo ? RETRO_DEVICE_INDEX_ANALOG_LEFT : RETRO_DEVICE_INDEX_ANALOG_RIGHT), description);
 	if (strncmp("y-axis", szb, 6) == 0)
-		GameInpAnalog2RetroInpAnalog(pgi, nPlayer, RETRO_DEVICE_ID_ANALOG_Y, RETRO_DEVICE_INDEX_ANALOG_LEFT, description);
+		GameInpAnalog2RetroInpAnalog(pgi, nPlayer, RETRO_DEVICE_ID_ANALOG_Y, (nPlayer == nPlayerInfo ? RETRO_DEVICE_INDEX_ANALOG_LEFT : RETRO_DEVICE_INDEX_ANALOG_RIGHT), description);
 	if (strncmp("z-axis", szb, 6) == 0)
 	{
 		// Some games have only 1 axis, but it's marked as z, their default should be to use left analog's x-axis
@@ -2618,12 +2596,15 @@ static INT32 GameInpAutoOne(struct GameInp* pgi, char* szi, char *szn)
 	bButtonMapped = false;
 
 	if (bPlayerInInfo || bPlayerInName) {
-		INT32 nPlayer = -1;
+		INT32 nPlayer     = -1;
+		INT32 nPlayerInfo = -1;
 
 		if (bPlayerInName)
 			nPlayer = szn[1] - '1';
-		if (bPlayerInInfo && nPlayer == -1)
-			nPlayer = szi[1] - '1';
+		if (bPlayerInInfo)
+			nPlayerInfo = szi[1] - '1';
+		if (nPlayer == -1)
+			nPlayer = nPlayerInfo;
 
 		int offset_szb = 3;
 		if (strlen(szi) > 6 && strncmp("mouse ", szi, 6) == 0)
@@ -2641,7 +2622,7 @@ static INT32 GameInpAutoOne(struct GameInp* pgi, char* szi, char *szn)
 		GameInpSpecialOne(pgi, nPlayer, szb, szn, description);
 		if(bButtonMapped) return 0;
 
-		GameInpStandardOne(pgi, nPlayer, szb, szn, description);
+		GameInpStandardOne(pgi, nPlayer, szb, szn, description, nPlayerInfo);
 		if(bButtonMapped) return 0;
 	}
 
