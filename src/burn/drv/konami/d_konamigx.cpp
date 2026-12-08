@@ -1372,7 +1372,6 @@ static INT32 gx_w, gx_h;				// size of one screen
 static INT32 gx_dual;					// type 3/4: two monitors, side by side in the output
 static INT32 gx_one_screen;				// type 3/4: "number of screens" dip at 1, the output is just the left monitor
 static INT32 gx_full_w;					// type 3/4: width of the output with both monitors
-static INT32 gx_aspect_x, gx_aspect_y;	// type 3/4: aspect of the output with both monitors
 static UINT32 *gx_screens[2];			// type 3/4: left (main) and right (sub) monitor
 static UINT32 *gx_dual_out;				// type 3/4: both monitors
 static INT32 gx_cur_frame;				// type 3/4: monitor the board outputs this frame (1 = left)
@@ -3091,11 +3090,10 @@ static void gx_mixer()
 static void gx_video_init()
 {
 	gx_dual = (nGxType >= 3) ? 1 : 0;
-	gx_w = nScreenWidth / (gx_dual ? 2 : 1);
+	gx_w = nScreenWidth;
 	gx_h = nScreenHeight;
-	gx_full_w = nScreenWidth;
-	gx_one_screen = 0;
-	BurnDrvGetAspect(&gx_aspect_x, &gx_aspect_y);
+	gx_full_w = nScreenWidth * (gx_dual ? 2 : 1);
+	gx_one_screen = 1;
 
 	gx_minx = gx_cfg->ccu_x;
 	gx_miny = gx_cfg->ccu_y;
@@ -3109,7 +3107,7 @@ static void gx_video_init()
 	if (gx_dual) memset (gx_screens[1], 0, gx_w * gx_h * sizeof(UINT32));
 	memset (gx_screens[0], 0, gx_w * gx_h * sizeof(UINT32));
 	gx_bitmap = gx_screens[0];
-	gx_dual_out = gx_dual ? (UINT32*)BurnMalloc(nScreenWidth * nScreenHeight * sizeof(UINT32)) : NULL;
+	gx_dual_out = gx_dual ? (UINT32*)BurnMalloc(gx_full_w * gx_h * sizeof(UINT32)) : NULL;
 	gx_pens     = (UINT32*)BurnMalloc(0x2000 * sizeof(UINT32));
 	gx_objzbuf  = (UINT8*)BurnMalloc(gx_w * gx_h);
 	gx_shdzbuf  = (UINT8*)BurnMalloc(gx_w * gx_h * 2);
@@ -4422,7 +4420,25 @@ static void type1_terrain_draw(INT32 priority) // called by the gx mixer for eac
 	}
 }
 
-static INT32 gx_screens_dip_check();
+static INT32 gx_screens_dip_check()
+{
+	// "number of screens" dip: 1 = shrink the output to one monitor, 2 = both side by side (ref. d_segas32.cpp)
+	if (~gx_cfg->flags & GXF_SCREENDIP) return 0;
+
+	INT32 one = (DrvDips[0] & 0x08) ? 1 : 0;
+	if (one == gx_one_screen) return 0;
+
+	gx_one_screen = one;
+	nScreenWidth = one ? gx_w : gx_full_w;
+	BurnDrvSetVisibleSize(nScreenWidth, gx_h);
+	if (one) {
+		BurnDrvSetAspect(4, 3);
+	} else {
+		BurnDrvSetAspect(8, 3);
+	}
+
+	return 1; // don't draw this time around
+}
 
 static INT32 DrvDoReset()
 {
@@ -5035,27 +5051,6 @@ static void gx_copy_to_burndraw()
 	}
 }
 
-static INT32 gx_screens_dip_check()
-{
-	// "number of screens" dip: 1 = shrink the output to one monitor, 2 = both side by side (ref. d_segas32.cpp)
-	if (~gx_cfg->flags & GXF_SCREENDIP) return 0;
-
-	INT32 one = (DrvDips[0] & 0x08) ? 1 : 0;
-	if (one == gx_one_screen) return 0;
-
-	gx_one_screen = one;
-	nScreenWidth = one ? gx_w : gx_full_w;
-	BurnDrvSetVisibleSize(nScreenWidth, gx_h);
-	if (one) {
-		BurnDrvSetAspect(4, 3);
-	} else {
-		BurnDrvSetAspect(gx_aspect_x, gx_aspect_y);
-	}
-	ReinitialiseVideo(); // re-inits video subsystem (pBurnDraw)
-
-	return 1; // don't draw this time around
-}
-
 static INT32 DrvDraw()
 {
 	if (gx_dual)
@@ -5084,8 +5079,6 @@ static INT32 DrvDraw()
 			}
 		}
 	}
-
-	if (gx_screens_dip_check()) return 0; // output size changed
 
 	gx_copy_to_burndraw();
 
