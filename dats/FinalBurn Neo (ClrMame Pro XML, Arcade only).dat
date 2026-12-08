@@ -86706,7 +86706,7 @@
 		<description>Jetpac (HB)</description>
 		<year>2026</year>
 		<manufacturer>Tardis Remakes</manufacturer>
-		<rom name="jp-ic10" size="61440" crc="f06281c4"/>
+		<rom name="jp-ic10" size="61440" crc="16c71f9e"/>
 		<rom name="jp-b96-07.ic9" size="65536" crc="83e284a4"/>
 		<rom name="jp-b96-08.ic8" size="65536" crc="d714c279"/>
 		<rom name="jp-gal16v8-b86-04.bin" size="279" crc="bf8c0ea0"/>
@@ -157855,7 +157855,7 @@
 		<rom name="505a23.7r" size="2097152" crc="67f03445"/>
 		<rom name="505a22.9r" size="2097152" crc="c2b67a9d"/>
 		<rom name="300a01.34k" merge="300a01.34k" size="131072" crc="d5fa95f5"/>
-		<video type="raster" orientation="horizontal" width="768" height="224" aspectx="8" aspecty="3"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="rundeep" cloneof="thedeep" romof="thedeep" sourcefile="pre90s/d_thedeep.cpp">
@@ -157999,7 +157999,7 @@
 		<rom name="605a24.22h" size="2097152" crc="73f06065"/>
 		<rom name="605a23.7r" size="4194304" crc="458ecee1"/>
 		<rom name="300a01.34k" merge="300a01.34k" size="131072" crc="d5fa95f5"/>
-		<video type="raster" orientation="horizontal" width="768" height="224" aspectx="8" aspecty="3"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="rygar" sourcefile="pre90s/d_tecmo.cpp">
@@ -169593,7 +169593,7 @@
 		<rom name="505a23.7r" merge="505a23.7r" size="2097152" crc="67f03445"/>
 		<rom name="505a22.9r" merge="505a22.9r" size="2097152" crc="c2b67a9d"/>
 		<rom name="300a01.34k" merge="300a01.34k" size="131072" crc="d5fa95f5"/>
-		<video type="raster" orientation="horizontal" width="768" height="224" aspectx="8" aspecty="3"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="slapfigha" cloneof="alcon" romof="alcon" sourcefile="toaplan/d_slapfght.cpp">
@@ -170948,7 +170948,7 @@
 		<rom name="427a16.9r" merge="427a16.9r" size="2097152" crc="39547265"/>
 		<rom name="soccerssa.nv" size="128" crc="e3a3f3d5"/>
 		<rom name="300a01.34k" merge="300a01.34k" size="131072" crc="d5fa95f5"/>
-		<video type="raster" orientation="horizontal" width="1152" height="224" aspectx="8" aspecty="3"/>
+		<video type="raster" orientation="horizontal" width="576" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="soccerss" romof="konamigx" sourcefile="konami/d_konamigx.cpp">
@@ -170974,7 +170974,7 @@
 		<rom name="427a16.9r" size="2097152" crc="39547265"/>
 		<rom name="soccerss.nv" size="128" crc="f222dae4"/>
 		<rom name="300a01.34k" merge="300a01.34k" size="131072" crc="d5fa95f5"/>
-		<video type="raster" orientation="horizontal" width="1152" height="224" aspectx="8" aspecty="3"/>
+		<video type="raster" orientation="horizontal" width="576" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="soccerssja" cloneof="soccerss" romof="soccerss" sourcefile="konami/d_konamigx.cpp">
@@ -171000,7 +171000,7 @@
 		<rom name="427a16.9r" merge="427a16.9r" size="2097152" crc="39547265"/>
 		<rom name="soccerssja.nv" size="128" crc="60dba700"/>
 		<rom name="300a01.34k" merge="300a01.34k" size="131072" crc="d5fa95f5"/>
-		<video type="raster" orientation="horizontal" width="1152" height="224" aspectx="8" aspecty="3"/>
+		<video type="raster" orientation="horizontal" width="576" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="soccerssj" cloneof="soccerss" romof="soccerss" sourcefile="konami/d_konamigx.cpp">
@@ -171026,7 +171026,7 @@
 		<rom name="427a16.9r" merge="427a16.9r" size="2097152" crc="39547265"/>
 		<rom name="soccerssj.nv" size="128" crc="7440255e"/>
 		<rom name="300a01.34k" merge="300a01.34k" size="131072" crc="d5fa95f5"/>
-		<video type="raster" orientation="horizontal" width="1152" height="224" aspectx="8" aspecty="3"/>
+		<video type="raster" orientation="horizontal" width="576" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="soccerssu" cloneof="soccerss" romof="soccerss" sourcefile="konami/d_konamigx.cpp">
@@ -171052,7 +171052,7 @@
 		<rom name="427a16.9r" merge="427a16.9r" size="2097152" crc="39547265"/>
 		<rom name="soccerssu.nv" size="128" crc="812f6878"/>
 		<rom name="300a01.34k" merge="300a01.34k" size="131072" crc="d5fa95f5"/>
-		<video type="raster" orientation="horizontal" width="1152" height="224" aspectx="8" aspecty="3"/>
+		<video type="raster" orientation="horizontal" width="576" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="sokoban" sourcefile="taito/d_taitol.cpp">
@@ -229030,7 +229030,7 @@
 		<rom name="627a24.22h" merge="627a24.22h" size="2097152" crc="2cd73305"/>
 		<rom name="627a23.7r" merge="627a23.7r" size="4194304" crc="d70c59dd"/>
 		<rom name="300a01.34k" merge="300a01.34k" size="131072" crc="d5fa95f5"/>
-		<video type="raster" orientation="horizontal" width="1152" height="224" aspectx="8" aspecty="3"/>
+		<video type="raster" orientation="horizontal" width="576" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="vsnetscreb" cloneof="vsnetscr" romof="vsnetscr" sourcefile="konami/d_konamigx.cpp">
@@ -229054,7 +229054,7 @@
 		<rom name="627a24.22h" merge="627a24.22h" size="2097152" crc="2cd73305"/>
 		<rom name="627a23.7r" merge="627a23.7r" size="4194304" crc="d70c59dd"/>
 		<rom name="300a01.34k" merge="300a01.34k" size="131072" crc="d5fa95f5"/>
-		<video type="raster" orientation="horizontal" width="1152" height="224" aspectx="8" aspecty="3"/>
+		<video type="raster" orientation="horizontal" width="576" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="vsnetscr" romof="konamigx" sourcefile="konami/d_konamigx.cpp">
@@ -229078,7 +229078,7 @@
 		<rom name="627a24.22h" size="2097152" crc="2cd73305"/>
 		<rom name="627a23.7r" size="4194304" crc="d70c59dd"/>
 		<rom name="300a01.34k" merge="300a01.34k" size="131072" crc="d5fa95f5"/>
-		<video type="raster" orientation="horizontal" width="1152" height="224" aspectx="8" aspecty="3"/>
+		<video type="raster" orientation="horizontal" width="576" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="vsnetscrj" cloneof="vsnetscr" romof="vsnetscr" sourcefile="konami/d_konamigx.cpp">
@@ -229102,7 +229102,7 @@
 		<rom name="627a24.22h" merge="627a24.22h" size="2097152" crc="2cd73305"/>
 		<rom name="627a23.7r" merge="627a23.7r" size="4194304" crc="d70c59dd"/>
 		<rom name="300a01.34k" merge="300a01.34k" size="131072" crc="d5fa95f5"/>
-		<video type="raster" orientation="horizontal" width="1152" height="224" aspectx="8" aspecty="3"/>
+		<video type="raster" orientation="horizontal" width="576" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="vsnetscru" cloneof="vsnetscr" romof="vsnetscr" sourcefile="konami/d_konamigx.cpp">
@@ -229126,7 +229126,7 @@
 		<rom name="627a24.22h" merge="627a24.22h" size="2097152" crc="2cd73305"/>
 		<rom name="627a23.7r" merge="627a23.7r" size="4194304" crc="d70c59dd"/>
 		<rom name="300a01.34k" merge="300a01.34k" size="131072" crc="d5fa95f5"/>
-		<video type="raster" orientation="horizontal" width="1152" height="224" aspectx="8" aspecty="3"/>
+		<video type="raster" orientation="horizontal" width="576" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="hangonvf" cloneof="hangon" romof="hangon" sourcefile="sega/d_hangon.cpp">
