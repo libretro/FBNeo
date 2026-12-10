@@ -64,10 +64,12 @@ extern int bRunPause;
 #define _tcslen strlen
 #define _tcscpy strcpy
 #define _tcstol strtol
+#define _tcstoll strtoll
 #define _istspace isspace
 #define _tcsncmp strncmp
 #define _tcsncpy strncpy
 #define _tcsicmp strcasecmp
+#define _tcsnicmp strncasecmp
 #define _stricmp strcasecmp
 #define stricmp strcasecmp
 #define _ftprintf fprintf

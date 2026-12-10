@@ -41143,6 +41143,48 @@
 		<video type="raster" orientation="horizontal" width="256" height="240" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="dstlkcex" cloneof="vsav2" romof="vsav2" sourcefile="capcom/d_cps2_custom.cpp">
+		<comment>Hack</comment>
+		<description>Darkstalkers Chronicle EX (Hack, USA RC1)</description>
+		<year>2026</year>
+		<manufacturer>Strygo</manufacturer>
+		<rom name="dcex.03" size="524288" crc="1c7c587a"/>
+		<rom name="dcex.04" size="524288" crc="e810d693"/>
+		<rom name="dcex.05" size="524288" crc="5fbed75f"/>
+		<rom name="dcex.06" size="524288" crc="253b76ef"/>
+		<rom name="vs2j.07" merge="vs2j.07" size="524288" crc="8f885809"/>
+		<rom name="dcex.08" size="524288" crc="44f0ac2a"/>
+		<rom name="vs2j.09" merge="vs2j.09" size="524288" crc="fac3c217"/>
+		<rom name="dcex.10" size="524288" crc="72a6633d"/>
+		<rom name="dcex.prg" size="4194304" crc="7cc9243c"/>
+		<rom name="dcex.prg2" size="4194304" crc="8bc90260"/>
+		<rom name="dcex.13m" size="4194304" crc="f5b6f397"/>
+		<rom name="dcex.15m" size="4194304" crc="5316b665"/>
+		<rom name="dcex.17m" size="4194304" crc="d8a5efcf"/>
+		<rom name="dcex.19m" size="4194304" crc="da9ea8ec"/>
+		<rom name="vs2.14m" merge="vs2.14m" size="4194304" crc="cd09bd63"/>
+		<rom name="vs2.16m" merge="vs2.16m" size="4194304" crc="e0182c15"/>
+		<rom name="vs2.18m" merge="vs2.18m" size="4194304" crc="778dc4f6"/>
+		<rom name="vs2.20m" merge="vs2.20m" size="4194304" crc="605d9d1d"/>
+		<rom name="dcex.21m" size="4194304" crc="7d31389e"/>
+		<rom name="dcex.23m" size="4194304" crc="1ff174db"/>
+		<rom name="dcex.25m" size="4194304" crc="ffe84eb4"/>
+		<rom name="dcex.27m" size="4194304" crc="805ac4c9"/>
+		<rom name="dcex.22m" size="4194304" crc="9166ff28"/>
+		<rom name="dcex.24m" size="4194304" crc="cc0bd4fa"/>
+		<rom name="dcex.26m" size="4194304" crc="f0290a6d"/>
+		<rom name="dcex.28m" size="4194304" crc="9903a59a"/>
+		<rom name="dcex.01" size="131072" crc="3e720d8d"/>
+		<rom name="dcex.02" size="131072" crc="4d6c54ef"/>
+		<rom name="dcex.z80" size="262144" crc="9556da49"/>
+		<rom name="dcex.z80b" size="524288" crc="0f966daa"/>
+		<rom name="vs2.11m" merge="vs2.11m" size="4194304" crc="d67e47b7"/>
+		<rom name="vs2.12m" merge="vs2.12m" size="4194304" crc="6d020a14"/>
+		<rom name="dcex.q3" size="8388608" crc="c86b11c6"/>
+		<rom name="vsav2.key" merge="vsav2.key" size="20" crc="289028ce"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="dstlka" cloneof="dstlk" romof="dstlk" sourcefile="capcom/d_cps2.cpp">
 		<description>Darkstalkers: The Night Warriors (Asia 940705)</description>
 		<year>1994</year>
@@ -127189,18 +127231,18 @@
 	</game>
 	<game name="vhunt2aru" cloneof="vhunt2" romof="vhunt2" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Night Warriors 2 Arrange (Hack, English RC5)</description>
+		<description>Night Warriors 2 Arrange (Hack, English RC6)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vh2aru.03a" size="524288" crc="9d74a0fa"/>
-		<rom name="vh2aru.04a" size="524288" crc="cf3d720e"/>
+		<rom name="vh2aru.03a" size="524288" crc="0f0b1d71"/>
+		<rom name="vh2aru.04a" size="524288" crc="c57e024e"/>
 		<rom name="vh2ar.05" size="524288" crc="87edf306"/>
 		<rom name="vh2ar.06" size="524288" crc="94118a84"/>
 		<rom name="vh2ar.07" size="524288" crc="a324ffeb"/>
 		<rom name="vh2aru.08" size="524288" crc="72f7271d"/>
 		<rom name="vh2ar.09" size="524288" crc="f3159a3a"/>
 		<rom name="vh2ar.10" size="524288" crc="ecd2d939"/>
-		<rom name="vh2aru.prg" size="4194304" crc="f8185048"/>
+		<rom name="vh2aru.prg" size="4194304" crc="d3b5ce53"/>
 		<rom name="vh2aru.13m" size="4194304" crc="ac0ce4f6"/>
 		<rom name="vh2aru.15m" size="4194304" crc="e9a55721"/>
 		<rom name="vh2aru.17m" size="4194304" crc="e089ed6a"/>
@@ -127225,11 +127267,11 @@
 	</game>
 	<game name="vhunt2te" cloneof="vhunt2" romof="vhunt2" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Night Warriors 2: Darkstalkers Revenge (Hack, English RC3)</description>
+		<description>Night Warriors 2: Darkstalkers Revenge (Hack, English RC4)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vh2jte.03a" size="524288" crc="1d20cdec"/>
-		<rom name="vh2jte.04a" size="524288" crc="15206969"/>
+		<rom name="vh2jte.03a" size="524288" crc="ab14a9a1"/>
+		<rom name="vh2jte.04a" size="524288" crc="767452c0"/>
 		<rom name="vh2j.05" merge="vh2j.05" size="524288" crc="de34f624"/>
 		<rom name="vh2j.06" merge="vh2j.06" size="524288" crc="6a3b9897"/>
 		<rom name="vh2j.07" merge="vh2j.07" size="524288" crc="b021c029"/>
@@ -226292,20 +226334,62 @@
 		<video type="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
-	<game name="vhunt2arj" cloneof="vhunt2" romof="vhunt2" sourcefile="capcom/d_cps2_custom.cpp">
+	<game name="dstlkcexj" cloneof="vsav2" romof="vsav2" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Hunter 2 Arrange (Hack, Japan RC5)</description>
+		<description>Vampire Chronicle EX (Hack, Japan RC1)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vh2arj.03a" size="524288" crc="91821bf8"/>
-		<rom name="vh2arj.04a" size="524288" crc="dfedfa26"/>
+		<rom name="dcexj.03" size="524288" crc="2094ba6f"/>
+		<rom name="dcexj.04" size="524288" crc="db658406"/>
+		<rom name="dcex.05" size="524288" crc="5fbed75f"/>
+		<rom name="dcex.06" size="524288" crc="253b76ef"/>
+		<rom name="vs2j.07" merge="vs2j.07" size="524288" crc="8f885809"/>
+		<rom name="dcexj.08" size="524288" crc="712cb746"/>
+		<rom name="vs2j.09" merge="vs2j.09" size="524288" crc="fac3c217"/>
+		<rom name="dcex.10" size="524288" crc="72a6633d"/>
+		<rom name="dcexj.prg" size="4194304" crc="94d3b122"/>
+		<rom name="dcexj.prg2" size="4194304" crc="d2404efc"/>
+		<rom name="dcexj.13m" size="4194304" crc="4a34d7eb"/>
+		<rom name="dcexj.15m" size="4194304" crc="af283590"/>
+		<rom name="dcexj.17m" size="4194304" crc="8d4c7967"/>
+		<rom name="dcexj.19m" size="4194304" crc="a910d1af"/>
+		<rom name="vs2.14m" merge="vs2.14m" size="4194304" crc="cd09bd63"/>
+		<rom name="vs2.16m" merge="vs2.16m" size="4194304" crc="e0182c15"/>
+		<rom name="vs2.18m" merge="vs2.18m" size="4194304" crc="778dc4f6"/>
+		<rom name="vs2.20m" merge="vs2.20m" size="4194304" crc="605d9d1d"/>
+		<rom name="dcex.21m" size="4194304" crc="7d31389e"/>
+		<rom name="dcex.23m" size="4194304" crc="1ff174db"/>
+		<rom name="dcex.25m" size="4194304" crc="ffe84eb4"/>
+		<rom name="dcex.27m" size="4194304" crc="805ac4c9"/>
+		<rom name="dcexj.22m" size="4194304" crc="8696b3fb"/>
+		<rom name="dcexj.24m" size="4194304" crc="6744ec27"/>
+		<rom name="dcexj.26m" size="4194304" crc="da77a04e"/>
+		<rom name="dcexj.28m" size="4194304" crc="400a8f87"/>
+		<rom name="dcex.01" size="131072" crc="3e720d8d"/>
+		<rom name="dcex.02" size="131072" crc="4d6c54ef"/>
+		<rom name="dcex.z80" size="262144" crc="9556da49"/>
+		<rom name="dcex.z80b" size="524288" crc="0f966daa"/>
+		<rom name="vs2.11m" merge="vs2.11m" size="4194304" crc="d67e47b7"/>
+		<rom name="vs2.12m" merge="vs2.12m" size="4194304" crc="6d020a14"/>
+		<rom name="dcex.q3" size="8388608" crc="c86b11c6"/>
+		<rom name="vsav2.key" merge="vsav2.key" size="20" crc="289028ce"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="vhunt2arj" cloneof="vhunt2" romof="vhunt2" sourcefile="capcom/d_cps2_custom.cpp">
+		<comment>Hack</comment>
+		<description>Vampire Hunter 2 Arrange (Hack, Japan RC6)</description>
+		<year>2026</year>
+		<manufacturer>Strygo</manufacturer>
+		<rom name="vh2arj.03a" size="524288" crc="8ba248c5"/>
+		<rom name="vh2arj.04a" size="524288" crc="1f354b44"/>
 		<rom name="vh2ar.05" size="524288" crc="87edf306"/>
 		<rom name="vh2ar.06" size="524288" crc="94118a84"/>
 		<rom name="vh2ar.07" size="524288" crc="a324ffeb"/>
 		<rom name="vh2arj.08" size="524288" crc="1c9f891b"/>
 		<rom name="vh2ar.09" size="524288" crc="f3159a3a"/>
 		<rom name="vh2ar.10" size="524288" crc="ecd2d939"/>
-		<rom name="vh2arj.prg" size="4194304" crc="a79aede9"/>
+		<rom name="vh2arj.prg" size="4194304" crc="b36a212c"/>
 		<rom name="vh2arj.13m" size="4194304" crc="44d9ba5a"/>
 		<rom name="vh2arj.15m" size="4194304" crc="65e1ad49"/>
 		<rom name="vh2arj.17m" size="4194304" crc="83e4da46"/>
@@ -226527,18 +226611,18 @@
 	</game>
 	<game name="vsav2aru" cloneof="vsav2" romof="vsav2" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Savior 2 Arrange (Hack, English RC5)</description>
+		<description>Vampire Savior 2 Arrange (Hack, English RC6)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vs2aru.03" size="524288" crc="5b3b62ee"/>
-		<rom name="vs2aru.04" size="524288" crc="91d138c4"/>
+		<rom name="vs2aru.03" size="524288" crc="1a7bf990"/>
+		<rom name="vs2aru.04" size="524288" crc="040899b2"/>
 		<rom name="vs2ar.05" size="524288" crc="5fbed75f"/>
 		<rom name="vs2ar.06" size="524288" crc="253b76ef"/>
 		<rom name="vs2j.07" merge="vs2j.07" size="524288" crc="8f885809"/>
 		<rom name="vs2aru.08" size="524288" crc="44f0ac2a"/>
 		<rom name="vs2j.09" merge="vs2j.09" size="524288" crc="fac3c217"/>
 		<rom name="vs2ar.10" size="524288" crc="1e8a3df5"/>
-		<rom name="vs2aru.prg" size="4194304" crc="98c1de3d"/>
+		<rom name="vs2aru.prg" size="4194304" crc="2677dc31"/>
 		<rom name="vs2aru.13m" size="4194304" crc="9e21a76b"/>
 		<rom name="vs2aru.15m" size="4194304" crc="4b9cb90c"/>
 		<rom name="vs2aru.17m" size="4194304" crc="ff2cae80"/>
@@ -226566,18 +226650,18 @@
 	</game>
 	<game name="vsav2arj" cloneof="vsav2" romof="vsav2" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Savior 2 Arrange (Hack, Japan RC5)</description>
+		<description>Vampire Savior 2 Arrange (Hack, Japan RC6)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vs2arj.03" size="524288" crc="9b826cd8"/>
-		<rom name="vs2arj.04" size="524288" crc="da110fde"/>
+		<rom name="vs2arj.03" size="524288" crc="dac2f7a6"/>
+		<rom name="vs2arj.04" size="524288" crc="6710ef3f"/>
 		<rom name="vs2ar.05" size="524288" crc="5fbed75f"/>
 		<rom name="vs2ar.06" size="524288" crc="253b76ef"/>
 		<rom name="vs2j.07" merge="vs2j.07" size="524288" crc="8f885809"/>
 		<rom name="vs2arj.08" size="524288" crc="712cb746"/>
 		<rom name="vs2j.09" merge="vs2j.09" size="524288" crc="fac3c217"/>
 		<rom name="vs2ar.10" size="524288" crc="1e8a3df5"/>
-		<rom name="vs2arj.prg" size="4194304" crc="172b96e3"/>
+		<rom name="vs2arj.prg" size="4194304" crc="03db5a26"/>
 		<rom name="vs2arj.13m" size="4194304" crc="9991dcde"/>
 		<rom name="vs2arj.15m" size="4194304" crc="28f657f0"/>
 		<rom name="vs2arj.17m" size="4194304" crc="cfe6c822"/>
@@ -226605,11 +226689,11 @@
 	</game>
 	<game name="vsav2te" cloneof="vsav2" romof="vsav2" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Savior 2: The Lord of Vampire (Hack, English RC3)</description>
+		<description>Vampire Savior 2: The Lord of Vampire (Hack, English RC4)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vs2jte.03" size="524288" crc="5181d5a3"/>
-		<rom name="vs2jte.04" size="524288" crc="5ef14412"/>
+		<rom name="vs2jte.03" size="524288" crc="44d0aadf"/>
+		<rom name="vs2jte.04" size="524288" crc="b34fe51b"/>
 		<rom name="vs2j.05" merge="vs2j.05" size="524288" crc="61979638"/>
 		<rom name="vs2j.06" merge="vs2j.06" size="524288" crc="f37c5bc2"/>
 		<rom name="vs2j.07" merge="vs2j.07" size="524288" crc="8f885809"/>
@@ -226691,18 +226775,18 @@
 	</game>
 	<game name="vsavaru" cloneof="vsav" romof="vsav" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Savior Arrange (Hack, English RC6)</description>
+		<description>Vampire Savior Arrange (Hack, English RC7)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vm3aru.03d" size="524288" crc="1d96e0fc"/>
-		<rom name="vm3aru.04d" size="524288" crc="b7ea777f"/>
+		<rom name="vm3aru.03d" size="524288" crc="33aaf198"/>
+		<rom name="vm3aru.04d" size="524288" crc="2ac53b27"/>
 		<rom name="vm3ar.05a" size="524288" crc="2b02f280"/>
 		<rom name="vm3j.06b" size="524288" crc="2c4297e0"/>
-		<rom name="vm3aru.07b" size="524288" crc="769386e9"/>
+		<rom name="vm3aru.07b" size="524288" crc="fd4c6caa"/>
 		<rom name="vm3j.08a" size="524288" crc="5773e5c9"/>
 		<rom name="vm3ar.09b" size="524288" crc="6428a025"/>
 		<rom name="vm3ar.10b" size="524288" crc="4a292380"/>
-		<rom name="vm3aru.prg" size="4194304" crc="0b55e4f0"/>
+		<rom name="vm3aru.prg" size="4194304" crc="e216e8fe"/>
 		<rom name="vm3ar.13m" size="4194304" crc="a877a9ac"/>
 		<rom name="vm3ar.15m" size="4194304" crc="3ef0220f"/>
 		<rom name="vm3ar.17m" size="4194304" crc="350d3eac"/>
@@ -226727,18 +226811,18 @@
 	</game>
 	<game name="vsavarj" cloneof="vsav" romof="vsav" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Savior Arrange (Hack, Japan RC6)</description>
+		<description>Vampire Savior Arrange (Hack, Japan RC7)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vm3arj.03d" size="524288" crc="2b9d3d1c"/>
-		<rom name="vm3arj.04d" size="524288" crc="6997ee42"/>
+		<rom name="vm3arj.03d" size="524288" crc="05a12c78"/>
+		<rom name="vm3arj.04d" size="524288" crc="2ac3ba3d"/>
 		<rom name="vm3ar.05a" size="524288" crc="2b02f280"/>
 		<rom name="vm3j.06b" size="524288" crc="2c4297e0"/>
-		<rom name="vm3arj.07b" size="524288" crc="8956090b"/>
+		<rom name="vm3arj.07b" size="524288" crc="0289e348"/>
 		<rom name="vm3j.08a" size="524288" crc="5773e5c9"/>
 		<rom name="vm3ar.09b" size="524288" crc="6428a025"/>
 		<rom name="vm3ar.10b" size="524288" crc="4a292380"/>
-		<rom name="vm3arj.prg" size="4194304" crc="4ebc2cce"/>
+		<rom name="vm3arj.prg" size="4194304" crc="a7ff20c0"/>
 		<rom name="vm3ar.13m" size="4194304" crc="a877a9ac"/>
 		<rom name="vm3ar.15m" size="4194304" crc="3ef0220f"/>
 		<rom name="vm3ar.17m" size="4194304" crc="350d3eac"/>
@@ -226876,17 +226960,17 @@
 	</game>
 	<game name="vsavre" cloneof="vsav" romof="vsav" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Savior: The Lord of Vampire (Hack, English Restoration RC2)</description>
+		<description>Vampire Savior: The Lord of Vampire (Hack, English Restoration RC3)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vm3re.03d" size="524288" crc="87184d16"/>
-		<rom name="vm3re.04d" size="524288" crc="c623f797"/>
+		<rom name="vm3re.03d" size="524288" crc="c772cfba"/>
+		<rom name="vm3re.04d" size="524288" crc="5d6ee266"/>
 		<rom name="vm3j.05a" size="524288" crc="95ce88d5"/>
 		<rom name="vm3j.06b" size="524288" crc="2c4297e0"/>
 		<rom name="vm3re.07b" size="524288" crc="b3cbf9a8"/>
 		<rom name="vm3j.08a" size="524288" crc="5773e5c9"/>
 		<rom name="vm3j.09b" size="524288" crc="d064f8b9"/>
-		<rom name="vm3j.10b" size="524288" crc="434518e9"/>
+		<rom name="vm3re.10b" size="524288" crc="4532db22"/>
 		<rom name="vm3re.13m" size="4194304" crc="25b89bee"/>
 		<rom name="vm3re.15m" size="4194304" crc="7c4ed97c"/>
 		<rom name="vm3re.17m" size="4194304" crc="05295327"/>

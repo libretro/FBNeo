@@ -6108,6 +6108,7 @@ DRV		BurnSpecDarklostpages;
 DRV		BurnSpecdarkman;
 DRV		BurnDrvnes_darkmanc;
 DRV		BurnDrvnes_darkman;
+DRV		BurnDrvCpsDstlkcex;
 DRV		BurnDrvCpsDstlka;
 DRV		BurnDrvCpsDstlkb;
 DRV		BurnDrvCpsDstlk;
@@ -29122,6 +29123,7 @@ DRV		BurnDrvVamphalfk;
 DRV		BurnDrvMSX_vampire;
 DRV		BurnDrvsms_vampire;
 DRV		BurnDrvVampire;
+DRV		BurnDrvCpsDstlkcexj;
 DRV		BurnDrvCpsVhunt2arj;
 DRV		BurnDrvCpsVhunt2d;
 DRV		BurnDrvCpsVhunt2r1;
@@ -37216,6 +37218,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnSpecdarkman,			// Darkman (128K)
 	&BurnDrvnes_darkmanc,		// Darkman (Hack, Spanish v2.0)
 	&BurnDrvnes_darkman,		// Darkman (USA)
+	&BurnDrvCpsDstlkcex,		// Darkstalkers Chronicle EX (Hack, USA RC1)
 	&BurnDrvCpsDstlka,			// Darkstalkers: The Night Warriors (Asia 940705)
 	&BurnDrvCpsDstlkb,			// Darkstalkers: The Night Warriors (Brazil 940818)
 	&BurnDrvCpsDstlk,			// Darkstalkers: The Night Warriors (Europe 940705)
@@ -49089,8 +49092,8 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvNightstrj,			// Night Striker (Japan)
 	&BurnDrvNightstru,			// Night Striker (US)
 	&BurnDrvNightstr,			// Night Striker (World)
-	&BurnDrvCpsVhunt2aru,		// Night Warriors 2 Arrange (Hack, English RC5)
-	&BurnDrvCpsVhunt2te,		// Night Warriors 2: Darkstalkers Revenge (Hack, English RC3)
+	&BurnDrvCpsVhunt2aru,		// Night Warriors 2 Arrange (Hack, English RC6)
+	&BurnDrvCpsVhunt2te,		// Night Warriors 2: Darkstalkers Revenge (Hack, English RC4)
 	&BurnDrvCpsNwarra,			// Night Warriors: Darkstalkers' Revenge (Asia 950302)
 	&BurnDrvCpsNwarrb,			// Night Warriors: Darkstalkers' Revenge (Brazil 950403)
 	&BurnDrvCpsNwarr,			// Night Warriors: Darkstalkers' Revenge (Europe 950316)
@@ -60230,7 +60233,8 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvMSX_vampire,		// Vampire (Euro)
 	&BurnDrvsms_vampire,		// Vampire (Euro, Prototype)
 	&BurnDrvVampire,			// Vampire (prototype?)
-	&BurnDrvCpsVhunt2arj,		// Vampire Hunter 2 Arrange (Hack, Japan RC5)
+	&BurnDrvCpsDstlkcexj,		// Vampire Chronicle EX (Hack, Japan RC1)
+	&BurnDrvCpsVhunt2arj,		// Vampire Hunter 2 Arrange (Hack, Japan RC6)
 	&BurnDrvCpsVhunt2d,			// Vampire Hunter 2: Darkstalkers Revenge (Japan 970913 Phoenix Edition) (bootleg)
 	&BurnDrvCpsVhunt2r1,		// Vampire Hunter 2: Darkstalkers Revenge (Japan 970913)
 	&BurnDrvCpsVhunt2,			// Vampire Hunter 2: Darkstalkers Revenge (Japan 970929)
@@ -60239,18 +60243,18 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvCpsVhuntjr1,		// Vampire Hunter: Darkstalkers' Revenge (Japan 950307)
 	&BurnDrvCpsVhuntj,			// Vampire Hunter: Darkstalkers' Revenge (Japan 950316)
 	&BurnSpecVampkiller,		// Vampire Killer (48K)
-	&BurnDrvCpsVsav2aru,		// Vampire Savior 2 Arrange (Hack, English RC5)
-	&BurnDrvCpsVsav2arj,		// Vampire Savior 2 Arrange (Hack, Japan RC5)
-	&BurnDrvCpsVsav2te,			// Vampire Savior 2: The Lord of Vampire (Hack, English RC3)
+	&BurnDrvCpsVsav2aru,		// Vampire Savior 2 Arrange (Hack, English RC6)
+	&BurnDrvCpsVsav2arj,		// Vampire Savior 2 Arrange (Hack, Japan RC6)
+	&BurnDrvCpsVsav2te,			// Vampire Savior 2: The Lord of Vampire (Hack, English RC4)
 	&BurnDrvCpsVsav2d,			// Vampire Savior 2: The Lord of Vampire (Japan 970913 Phoenix Edition) (bootleg)
 	&BurnDrvCpsVsav2,			// Vampire Savior 2: The Lord of Vampire (Japan 970913)
-	&BurnDrvCpsVsavaru,			// Vampire Savior Arrange (Hack, English RC6)
-	&BurnDrvCpsVsavarj,			// Vampire Savior Arrange (Hack, Japan RC6)
+	&BurnDrvCpsVsavaru,			// Vampire Savior Arrange (Hack, English RC7)
+	&BurnDrvCpsVsavarj,			// Vampire Savior Arrange (Hack, Japan RC7)
 	&BurnDrvCpsVsava,			// Vampire Savior: The Lord of Vampire (Asia 970519)
 	&BurnDrvCpsVsavb,			// Vampire Savior: The Lord of Vampire (Brazil 970519)
 	&BurnDrvCpsVsavd,			// Vampire Savior: The Lord of Vampire (Europe 970519 Phoenix Edition) (bootleg)
 	&BurnDrvCpsVsav,			// Vampire Savior: The Lord of Vampire (Europe 970519)
-	&BurnDrvCpsVsavre,			// Vampire Savior: The Lord of Vampire (Hack, English Restoration RC2)
+	&BurnDrvCpsVsavre,			// Vampire Savior: The Lord of Vampire (Hack, English Restoration RC3)
 	&BurnDrvCpsVsavh,			// Vampire Savior: The Lord of Vampire (Hispanic 970519)
 	&BurnDrvCpsVsavj,			// Vampire Savior: The Lord of Vampire (Japan 970519)
 	&BurnDrvCpsVsavu,			// Vampire Savior: The Lord of Vampire (USA 970519)
@@ -68290,6 +68294,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "spec_darkman", "spectrum/d_spectrum.cpp"},
 	{ "nes_darkmanc", "nes/d_nes.cpp"},
 	{ "nes_darkman", "nes/d_nes.cpp"},
+	{ "dstlkcex", "capcom/d_cps2_custom.cpp"},
 	{ "dstlka", "capcom/d_cps2.cpp"},
 	{ "dstlkb", "capcom/d_cps2.cpp"},
 	{ "dstlk", "capcom/d_cps2.cpp"},
@@ -91154,6 +91159,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "msx_vampire", "msx/d_msx.cpp"},
 	{ "sms_vampire", "sms/d_sms.cpp"},
 	{ "vampire", "pre90s/d_vampire.cpp"},
+	{ "dstlkcexj", "capcom/d_cps2_custom.cpp"},
 	{ "vhunt2arj", "capcom/d_cps2_custom.cpp"},
 	{ "vhunt2d", "capcom/d_cps2.cpp"},
 	{ "vhunt2r1", "capcom/d_cps2.cpp"},
