@@ -2619,8 +2619,10 @@ static INT32 GameInpAutoOne(struct GameInp* pgi, char* szi, char *szn)
 			nPlayer = nPlayerInfo;
 
 		int offset_szb = 3;
-		if (strlen(szi) > 6 && strncmp("mouse ", szi, 6) == 0)
+		if (strlen(szi) > 6 && strncmp("mouse ", szi, 6) == 0) {
 			offset_szb = 6;
+			nPlayerInfo = 0;
+		}
 		if (strlen(szi) > 4 && strncmp("mah ", szi, 4) == 0)
 			offset_szb = 0;
 		char* szb = szi + offset_szb;
