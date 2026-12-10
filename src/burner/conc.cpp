@@ -29,7 +29,7 @@ static bool SkipComma(TCHAR** s)
 
 static void CheatError(TCHAR* pszFilename, INT32 nLineNumber, CheatInfo* pCheat, TCHAR* pszInfo, TCHAR* pszLine)
 {
-#if defined (BUILD_WIN32)
+#if defined (BUILD_WIN32) || defined (BUILD_QT)
 	FBAPopupAddText(PUF_TEXT_NO_TRANSLATE, _T("Cheat file %s is malformed.\nPlease remove or repair the file.\n\n"), pszFilename);
 	if (pCheat) {
 		FBAPopupAddText(PUF_TEXT_NO_TRANSLATE, _T("Parse error at line %i, in cheat \"%s\".\n"), nLineNumber, pCheat->szCheatName);
@@ -106,7 +106,7 @@ static void CheatLinkNewNode(TCHAR *szDerp)
 
 static INT32 ConfigParseFile(TCHAR* pszFilename)
 {
-#define INSIDE_NOTHING (0xFFFF & (1 << ((sizeof(TCHAR) * 8) - 1)))
+#define INSIDE_NOTHING ((TCHAR)(0xFFFF & (1 << ((sizeof(TCHAR) * 8) - 1))))
 
 	TCHAR szLine[8192];
 	TCHAR* s;
@@ -286,7 +286,8 @@ static INT32 ConfigParseFile(TCHAR* pszFilename)
 				INT32 nCurrentAddress = 0;
 				bool bOK = true;
 				while (nCurrentAddress < CHEAT_MAX_ADDRESS) {
-					INT32 nCPU = 0, nAddress = 0, nValue = 0;
+					INT32 nCPU = 0, nValue = 0;
+					UINT32 nAddress = 0;
 
 					if (SkipComma(&s)) {
 						if (HW_GGENIE) {
@@ -314,7 +315,7 @@ static INT32 ConfigParseFile(TCHAR* pszFilename)
 							s = t;
 
 							SkipComma(&s);
-							nAddress = _tcstol(s, &t, 0);	// Address
+							nAddress = _tcstoll(s, &t, 0);	// Address
 							if (t == s) {
 								bOK = false;
 								CheatError(pszFilename, nLine, pCurrentCheat, _T("address omitted"), szLine);
