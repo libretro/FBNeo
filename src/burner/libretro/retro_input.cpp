@@ -1567,7 +1567,10 @@ static INT32 GameInpSpecialOne(struct GameInp* pgi, INT32 nPlayer, char* szb, ch
 		}
 		// mk1 & mk2
 		if (strcmp("Block 2", description) == 0) {
-			GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_3RD_COL_BOTTOM, description);
+			// mk1 only accepts the main block input in special-move commands (e.g. Sub-Zero's slide),
+			// so tell users this one only blocks
+			bool bIsMk1 = (parentrom && strcmp(parentrom, "mk") == 0) || (drvname && strcmp(drvname, "mk") == 0);
+			GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_3RD_COL_BOTTOM, bIsMk1 ? (char*)"Block (alt, no specials)" : description);
 		}
 		// mk3
 		if (strcmp("Run", description) == 0) {
