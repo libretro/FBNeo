@@ -178309,41 +178309,41 @@
 	</game>
 	<game name="sfa3max" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha 3 MAX (Hack, USA RC1)</description>
+		<description>Street Fighter Alpha 3 MAX (Hack, USA RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfa3max.03c" size="524288" crc="9ec9a93b"/>
-		<rom name="sfa3max.04c" size="524288" crc="960b0cb6"/>
-		<rom name="sz3dup.05c" size="524288" crc="49e2fce9"/>
+		<rom name="sz3max.03c" size="524288" crc="141e6c10"/>
+		<rom name="sz3max.04c" size="524288" crc="252e1f5a"/>
+		<rom name="sz3max.05c" size="524288" crc="49e2fce9"/>
 		<rom name="sz3up.06c" size="524288" crc="5d665555"/>
 		<rom name="sz3up.07c" size="524288" crc="1c11e502"/>
-		<rom name="sz3upu.08c" size="524288" crc="fcdd63d4"/>
-		<rom name="sfa3max.09c" size="524288" crc="a1ade035"/>
-		<rom name="sfa3max.10b" size="524288" crc="2804ffd2"/>
-		<rom name="sfa3max.prg" size="4194304" crc="dfae9bd2"/>
-		<rom name="sfa3max.win" size="4194304" crc="d0310610"/>
-		<rom name="sfa3max.13m" size="4194304" crc="94820c14"/>
-		<rom name="sfa3max.15m" size="4194304" crc="0adba05d"/>
-		<rom name="sfa3max.17m" size="4194304" crc="19176778"/>
-		<rom name="sfa3max.19m" size="4194304" crc="79852579"/>
-		<rom name="sz3upu.14m" size="4194304" crc="8598055a"/>
-		<rom name="sz3upu.16m" size="4194304" crc="579b0116"/>
-		<rom name="sz3upu.18m" size="4194304" crc="688028bc"/>
-		<rom name="sz3upu.20m" size="4194304" crc="e56e5e97"/>
-		<rom name="sfa3max.21m" size="4194304" crc="238aa768"/>
-		<rom name="sfa3max.23m" size="4194304" crc="fc0ea4d9"/>
-		<rom name="sfa3max.25m" size="4194304" crc="e71d8e87"/>
-		<rom name="sfa3max.27m" size="4194304" crc="cf11e824"/>
-		<rom name="sfa3max.22m" size="4194304" crc="26b402ff"/>
-		<rom name="sfa3max.24m" size="4194304" crc="705b2a1a"/>
-		<rom name="sfa3max.26m" size="4194304" crc="f298b2ef"/>
-		<rom name="sfa3max.28m" size="4194304" crc="e7604c87"/>
-		<rom name="sz3dup.01" size="131072" crc="b569dd9d"/>
+		<rom name="sz3upu.08c" size="524288" crc="cfc284c8"/>
+		<rom name="sz3max.09c" size="524288" crc="a1e739f2"/>
+		<rom name="sz3max.10b" size="524288" crc="4d612c52"/>
+		<rom name="sz3max.prg" size="4194304" crc="a151549c"/>
+		<rom name="sz3max.win" size="4194304" crc="f84bffeb"/>
+		<rom name="sz3max.13m" size="4194304" crc="94820c14"/>
+		<rom name="sz3max.15m" size="4194304" crc="0adba05d"/>
+		<rom name="sz3max.17m" size="4194304" crc="19176778"/>
+		<rom name="sz3max.19m" size="4194304" crc="79852579"/>
+		<rom name="sz3upu.14m" size="4194304" crc="a464b71e"/>
+		<rom name="sz3upu.16m" size="4194304" crc="9c27b2d3"/>
+		<rom name="sz3upu.18m" size="4194304" crc="a9b270ee"/>
+		<rom name="sz3upu.20m" size="4194304" crc="cfd45e7b"/>
+		<rom name="sz3max.21m" size="4194304" crc="90ae928d"/>
+		<rom name="sz3max.23m" size="4194304" crc="8336e800"/>
+		<rom name="sz3max.25m" size="4194304" crc="fdc6528e"/>
+		<rom name="sz3max.27m" size="4194304" crc="57273108"/>
+		<rom name="sz3max.22m" size="4194304" crc="f5bf8e13"/>
+		<rom name="sz3max.24m" size="4194304" crc="7ea40f8e"/>
+		<rom name="sz3max.26m" size="4194304" crc="7ed7e691"/>
+		<rom name="sz3max.28m" size="4194304" crc="2d00379f"/>
+		<rom name="sz3max.01" size="131072" crc="b569dd9d"/>
 		<rom name="sz3up.02" size="131072" crc="fed1a62c"/>
-		<rom name="sz3dup.z80" size="262144" crc="5c98459f"/>
+		<rom name="sz3max.z80" size="262144" crc="1893ebba"/>
 		<rom name="sz3.11m" merge="sz3.11m" size="4194304" crc="1c89eed1"/>
 		<rom name="sz3.12m" merge="sz3.12m" size="4194304" crc="f392b13a"/>
-		<rom name="sz3dup.q3" size="25165824" crc="b3037c10"/>
+		<rom name="sz3max.q3" size="25165824" crc="b3037c10"/>
 		<rom name="sfz3j.key" size="20" crc="d30cca8d"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -178379,30 +178379,30 @@
 	</game>
 	<game name="sfa3up" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha 3 Upper (Hack, USA RC4)</description>
+		<description>Street Fighter Alpha 3 Upper (Hack, USA RC5)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3upu.03c" size="524288" crc="571825fd"/>
-		<rom name="sz3upu.04c" size="524288" crc="d4c2ad51"/>
+		<rom name="sz3upu.03c" size="524288" crc="2c725871"/>
+		<rom name="sz3upu.04c" size="524288" crc="27e2513e"/>
 		<rom name="sz3up.05c" size="524288" crc="e88579d0"/>
 		<rom name="sz3up.06c" size="524288" crc="5d665555"/>
 		<rom name="sz3up.07c" size="524288" crc="1c11e502"/>
-		<rom name="sz3upu.08c" size="524288" crc="fcdd63d4"/>
-		<rom name="sz3upu.09c" size="524288" crc="51bb6491"/>
-		<rom name="sz3upu.10b" size="524288" crc="c42586ee"/>
-		<rom name="sz3upu.prg" size="4194304" crc="61119fba"/>
+		<rom name="sz3upu.08c" size="524288" crc="cfc284c8"/>
+		<rom name="sz3upu.09c" size="524288" crc="8bed7469"/>
+		<rom name="sz3upu.10b" size="524288" crc="321b3efc"/>
+		<rom name="sz3upu.prg" size="4194304" crc="6e3bd219"/>
 		<rom name="sz3upu.13m" size="4194304" crc="6a173b3a"/>
 		<rom name="sz3upu.15m" size="4194304" crc="961dad90"/>
 		<rom name="sz3upu.17m" size="4194304" crc="fc86e7c5"/>
 		<rom name="sz3upu.19m" size="4194304" crc="6b7eccee"/>
-		<rom name="sz3upu.14m" size="4194304" crc="8598055a"/>
-		<rom name="sz3upu.16m" size="4194304" crc="579b0116"/>
-		<rom name="sz3upu.18m" size="4194304" crc="688028bc"/>
-		<rom name="sz3upu.20m" size="4194304" crc="e56e5e97"/>
-		<rom name="sz3upu.21m" size="4194304" crc="5116f315"/>
-		<rom name="sz3upu.23m" size="4194304" crc="ccd0fd1a"/>
-		<rom name="sz3upu.25m" size="4194304" crc="58846828"/>
-		<rom name="sz3upu.27m" size="4194304" crc="0c0660b3"/>
+		<rom name="sz3upu.14m" size="4194304" crc="a464b71e"/>
+		<rom name="sz3upu.16m" size="4194304" crc="9c27b2d3"/>
+		<rom name="sz3upu.18m" size="4194304" crc="a9b270ee"/>
+		<rom name="sz3upu.20m" size="4194304" crc="cfd45e7b"/>
+		<rom name="sz3upu.21m" size="4194304" crc="63b53797"/>
+		<rom name="sz3upu.23m" size="4194304" crc="02d4eabf"/>
+		<rom name="sz3upu.25m" size="4194304" crc="256cb836"/>
+		<rom name="sz3upu.27m" size="4194304" crc="8d7bbdb0"/>
 		<rom name="sz3upu.22m" size="4194304" crc="f975df46"/>
 		<rom name="sz3upu.24m" size="4194304" crc="2574fc48"/>
 		<rom name="sz3upu.26m" size="4194304" crc="af231ea1"/>
@@ -185746,41 +185746,41 @@
 	</game>
 	<game name="sfz3dup" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero 3 Double Upper (Hack, Japan RC1)</description>
+		<description>Street Fighter Zero 3 Double Upper (Hack, Japan RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfz3dup.03c" size="524288" crc="70907c94"/>
-		<rom name="sfz3dup.04c" size="524288" crc="edcda7a6"/>
-		<rom name="sz3dup.05c" size="524288" crc="49e2fce9"/>
+		<rom name="sz3dup.03c" size="524288" crc="c1c228db"/>
+		<rom name="sz3dup.04c" size="524288" crc="f306ddf0"/>
+		<rom name="sz3max.05c" size="524288" crc="49e2fce9"/>
 		<rom name="sz3up.06c" size="524288" crc="5d665555"/>
 		<rom name="sz3up.07c" size="524288" crc="1c11e502"/>
-		<rom name="sz3upj.08c" size="524288" crc="afac9595"/>
-		<rom name="sfz3dup.09c" size="524288" crc="be9f7aaa"/>
-		<rom name="sfz3dup.10b" size="524288" crc="ae86e987"/>
-		<rom name="sfz3dup.prg" size="4194304" crc="6898f508"/>
-		<rom name="sfz3dup.win" size="4194304" crc="28a7a30a"/>
-		<rom name="sfz3dup.13m" size="4194304" crc="de742968"/>
-		<rom name="sfz3dup.15m" size="4194304" crc="4146c8f1"/>
-		<rom name="sfz3dup.17m" size="4194304" crc="2c87427a"/>
-		<rom name="sfz3dup.19m" size="4194304" crc="1b2c97ea"/>
-		<rom name="sz3upj.14m" size="4194304" crc="49bb1d15"/>
-		<rom name="sz3upj.16m" size="4194304" crc="fb120e2d"/>
-		<rom name="sz3upj.18m" size="4194304" crc="8a98076a"/>
-		<rom name="sz3upj.20m" size="4194304" crc="c0522ff7"/>
-		<rom name="sfz3dup.21m" size="4194304" crc="0bfc5db0"/>
-		<rom name="sfz3dup.23m" size="4194304" crc="c91a7c4d"/>
-		<rom name="sfz3dup.25m" size="4194304" crc="2b46a03a"/>
-		<rom name="sfz3dup.27m" size="4194304" crc="4e8bd792"/>
-		<rom name="sfz3dup.22m" size="4194304" crc="1b74dc35"/>
-		<rom name="sfz3dup.24m" size="4194304" crc="bc311761"/>
-		<rom name="sfz3dup.26m" size="4194304" crc="e22cb446"/>
-		<rom name="sfz3dup.28m" size="4194304" crc="4d4a9665"/>
-		<rom name="sz3dup.01" size="131072" crc="b569dd9d"/>
+		<rom name="sz3upj.08c" size="524288" crc="9cb37289"/>
+		<rom name="sz3dup.09c" size="524288" crc="bed5a36d"/>
+		<rom name="sz3dup.10b" size="524288" crc="ba43cbc0"/>
+		<rom name="sz3dup.prg" size="4194304" crc="065a4811"/>
+		<rom name="sz3dup.win" size="4194304" crc="cc420ef9"/>
+		<rom name="sz3dup.13m" size="4194304" crc="de742968"/>
+		<rom name="sz3dup.15m" size="4194304" crc="4146c8f1"/>
+		<rom name="sz3dup.17m" size="4194304" crc="2c87427a"/>
+		<rom name="sz3dup.19m" size="4194304" crc="1b2c97ea"/>
+		<rom name="sz3upj.14m" size="4194304" crc="6847af51"/>
+		<rom name="sz3upj.16m" size="4194304" crc="30aebde8"/>
+		<rom name="sz3upj.18m" size="4194304" crc="4baa5f38"/>
+		<rom name="sz3upj.20m" size="4194304" crc="eae82f1b"/>
+		<rom name="sz3dup.21m" size="4194304" crc="d211b9ab"/>
+		<rom name="sz3dup.23m" size="4194304" crc="4a1c5287"/>
+		<rom name="sz3dup.25m" size="4194304" crc="5b54adcd"/>
+		<rom name="sz3dup.27m" size="4194304" crc="2a836cad"/>
+		<rom name="sz3dup.22m" size="4194304" crc="9da6b3ea"/>
+		<rom name="sz3dup.24m" size="4194304" crc="e6f80654"/>
+		<rom name="sz3dup.26m" size="4194304" crc="1329066b"/>
+		<rom name="sz3dup.28m" size="4194304" crc="52fc98f7"/>
+		<rom name="sz3max.01" size="131072" crc="b569dd9d"/>
 		<rom name="sz3up.02" size="131072" crc="fed1a62c"/>
-		<rom name="sz3dup.z80" size="262144" crc="5c98459f"/>
+		<rom name="sz3max.z80" size="262144" crc="1893ebba"/>
 		<rom name="sz3.11m" merge="sz3.11m" size="4194304" crc="1c89eed1"/>
 		<rom name="sz3.12m" merge="sz3.12m" size="4194304" crc="f392b13a"/>
-		<rom name="sz3dup.q3" size="25165824" crc="b3037c10"/>
+		<rom name="sz3max.q3" size="25165824" crc="b3037c10"/>
 		<rom name="sfz3j.key" size="20" crc="d30cca8d"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -185903,30 +185903,30 @@
 	</game>
 	<game name="sfz3up" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero 3 Upper (Hack, Japan RC4)</description>
+		<description>Street Fighter Zero 3 Upper (Hack, Japan RC5)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3upj.03c" size="524288" crc="92cb3a6a"/>
-		<rom name="sz3upj.04c" size="524288" crc="a4712eca"/>
+		<rom name="sz3upj.03c" size="524288" crc="802759ef"/>
+		<rom name="sz3upj.04c" size="524288" crc="1f69a19c"/>
 		<rom name="sz3up.05c" size="524288" crc="e88579d0"/>
 		<rom name="sz3up.06c" size="524288" crc="5d665555"/>
 		<rom name="sz3up.07c" size="524288" crc="1c11e502"/>
-		<rom name="sz3upj.08c" size="524288" crc="afac9595"/>
-		<rom name="sz3upj.09c" size="524288" crc="fb8f3604"/>
-		<rom name="sz3upj.10b" size="524288" crc="17d9e2da"/>
-		<rom name="sz3upj.prg" size="4194304" crc="82781793"/>
+		<rom name="sz3upj.08c" size="524288" crc="9cb37289"/>
+		<rom name="sz3upj.09c" size="524288" crc="21d926fc"/>
+		<rom name="sz3upj.10b" size="524288" crc="9047ab0f"/>
+		<rom name="sz3upj.prg" size="4194304" crc="ced02c01"/>
 		<rom name="sz3upj.13m" size="4194304" crc="5482bf5d"/>
 		<rom name="sz3upj.15m" size="4194304" crc="68b4e11f"/>
 		<rom name="sz3upj.17m" size="4194304" crc="8bb3e155"/>
 		<rom name="sz3upj.19m" size="4194304" crc="9361f582"/>
-		<rom name="sz3upj.14m" size="4194304" crc="49bb1d15"/>
-		<rom name="sz3upj.16m" size="4194304" crc="fb120e2d"/>
-		<rom name="sz3upj.18m" size="4194304" crc="8a98076a"/>
-		<rom name="sz3upj.20m" size="4194304" crc="c0522ff7"/>
-		<rom name="sz3upj.21m" size="4194304" crc="13a9d833"/>
-		<rom name="sz3upj.23m" size="4194304" crc="05fa479d"/>
-		<rom name="sz3upj.25m" size="4194304" crc="fe16976b"/>
-		<rom name="sz3upj.27m" size="4194304" crc="71a23d16"/>
+		<rom name="sz3upj.14m" size="4194304" crc="6847af51"/>
+		<rom name="sz3upj.16m" size="4194304" crc="30aebde8"/>
+		<rom name="sz3upj.18m" size="4194304" crc="4baa5f38"/>
+		<rom name="sz3upj.20m" size="4194304" crc="eae82f1b"/>
+		<rom name="sz3upj.21m" size="4194304" crc="210a1cb1"/>
+		<rom name="sz3upj.23m" size="4194304" crc="cbfe5038"/>
+		<rom name="sz3upj.25m" size="4194304" crc="83fe4775"/>
+		<rom name="sz3upj.27m" size="4194304" crc="f0dfe015"/>
 		<rom name="sz3upj.22m" size="4194304" crc="f55d1427"/>
 		<rom name="sz3upj.24m" size="4194304" crc="99bab603"/>
 		<rom name="sz3upj.26m" size="4194304" crc="aec99853"/>
