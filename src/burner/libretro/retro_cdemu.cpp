@@ -159,6 +159,35 @@ INT32 CDEmuScan(INT32 nAction, INT32 *pnMin)
 	}
 	return cdimgScan(nAction, pnMin);
 }
+INT32 CDEmuReadRawSector(INT32 nLba, UINT8* pBuffer)
+{
+	if (!bCDEmuOkay) {
+		return 1;
+	}
+	return cdimgReadRawSectorAbs(nLba, pBuffer);
+}
+INT32 CDEmuGetTrackInfo(INT32 nTrack, INT32* pnStartLBA, INT32* pnAudio)
+{
+	if (!bCDEmuOkay) {
+		return 1;
+	}
+	return cdimgGetTrackInfo(nTrack, pnStartLBA, pnAudio);
+}
+INT32 CDEmuGetTrackCount()
+{
+	INT32 nCount = 0;
+	while (nCount < 99 && CDEmuGetTrackInfo(nCount, NULL, NULL) == 0) {
+		nCount++;
+	}
+	return nCount;
+}
+INT32 CDEmuGetSectorCount()
+{
+	if (!bCDEmuOkay) {
+		return 0;
+	}
+	return cdimgGetSectorCountAbs();
+}
 
 // disc swapping, same as src/intf/cd/cd_interface.cpp
 

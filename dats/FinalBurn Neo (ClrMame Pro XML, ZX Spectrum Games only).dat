@@ -360,6 +360,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="600race" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>600 RACE (Spanish) (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Quatro Games</manufacturer>
+		<rom name="600 RACE ES 128K (2026)(Quatro Games).tap" size="100597" crc="b861a7ca"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="7777" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
 		<description>7.7.7.7. (128K) (HB)</description>
@@ -5094,6 +5105,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="britishbob" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>British Bob (48K-128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>FlunkyRetro &amp; Claude AI</manufacturer>
+		<rom name="British Bob 48K-128K (2026)(FlunkyRetro and Claude AI).tap" size="39860" crc="d79dd373"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="bronx" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<description>Bronx (Spanish) (48K-128K)</description>
 		<year>1990</year>
@@ -6681,6 +6703,17 @@
 		<manufacturer>Rucksack Games</manufacturer>
 		<rom name="Circuitry v1.1 48K (2017)(Rucksack Games).tap" size="31538" crc="c97061d1"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="circharlydx" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Circus Charly 128K Deluxe Edition (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Guardi Rock</manufacturer>
+		<rom name="Circus Charly 128K Deluxe Edition 128K (2026)(Guardi Rock).tzx" size="84079" crc="98197f11"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -12362,6 +12395,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="fluid" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Fluid (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Shrek128</manufacturer>
+		<rom name="Fluid 128K (2026)(Shrek128).tap" size="64350" crc="a933d079"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="flunky" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>In the Menu Room, use the 'bar' to cycle and the 'buzzer' to set options</comment>
 		<description>Flunky (48K)</description>
@@ -14219,6 +14263,17 @@
 		<manufacturer>Imagine Software</manufacturer>
 		<rom name="Green Beret 48K (1986)(Imagine Software).tzx" size="53521" crc="63a0d332"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="gberetdx" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Green Beret 128K Deluxe Edition (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Guardi Rock</manufacturer>
+		<rom name="Green Beret 128K Deluxe Edition 128K (2026)(Guardi Rock).tzx" size="138371" crc="5307ae14"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -20645,6 +20700,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="menace" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Menace (128K) (HB, v1.3)</description>
+		<year>2026</year>
+		<manufacturer>AnestisZX</manufacturer>
+		<rom name="Menace v1.3 128K (2026)(AnestisZX).tap" size="316656" crc="b6cd148b"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="mercs" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<description>Mercs (48K-128K)</description>
 		<year>1991</year>
@@ -22125,6 +22191,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="mspacmantm" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Ms. Pac-Man: Torchlight Maze (128K) (HB, v1.2)</description>
+		<year>2026</year>
+		<manufacturer>AnestisZX</manufacturer>
+		<rom name="Ms. Pac-Man - Torchlight Maze v1.2 128K (2026)(AnestisZX).tap" size="118492" crc="068de56f"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="mugsy" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<description>Mugsy (48K)</description>
 		<year>1984</year>
@@ -22167,10 +22244,10 @@
 	</game>
 	<game name="munchinfy" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
-		<description>Munch Infinity (128K) (HB, v1.1)</description>
+		<description>Munch Infinity (128K) (HB, v1.6)</description>
 		<year>2026</year>
-		<manufacturer>Apologies</manufacturer>
-		<rom name="Munch Infinity v1.1 128K (2026)(Apologies).tap" size="111308" crc="69dee604"/>
+		<manufacturer>AnestisZX</manufacturer>
+		<rom name="Munch Infinity v1.6 128K (2026)(AnestisZX).tap" size="113122" crc="a97b2aad"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -22715,6 +22792,17 @@
 		<manufacturer>AMC Games</manufacturer>
 		<rom name="Night Stalker ZX v01a 48K (2018)(AMC Games).tap" size="33846" crc="f6d38f4f"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="nightwatchman" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Night Watchman (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Quatro Games</manufacturer>
+		<rom name="Night Watchman 128K (2026)(Quatro Games).tap" size="52125" crc="61b7158f"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -23690,6 +23778,28 @@
 		<year>1989</year>
 		<manufacturer>Again Again - Durell Software</manufacturer>
 		<rom name="Operation Hormuz 48K-128K (1989)(Again Again).tzx" size="49106" crc="1c657b1e"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="opirfien" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Operation Iron Fist (English) (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Lesbeziers</manufacturer>
+		<rom name="Operation Iron Fist EN 128K (2026)(Lesbeziers).tap" size="63216" crc="fee14205"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="opirfies" cloneof="opirfien" romof="opirfien" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Operation Iron Fist (Spanish) (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Lesbeziers</manufacturer>
+		<rom name="Operation Iron Fist ES 128K (2026)(Lesbeziers).tap" size="63591" crc="7cbb6b58"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -25026,6 +25136,27 @@
 		<manufacturer>Mastertronic</manufacturer>
 		<rom name="Pippo 48K (1986)(Mastertronic).tap" size="42906" crc="bf464d08"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="pippzx128" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Pippols ZX (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>FG&amp;AI</manufacturer>
+		<rom name="Pippols ZX 128K (2026)(FG&amp;AI).tap" size="36645" crc="164ddcf5"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="pippzx48" cloneof="pippzx128" romof="pippzx128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew, AY Sound supported</comment>
+		<description>Pippols ZX (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>FG&amp;AI</manufacturer>
+		<rom name="Pippols ZX 48K-AY (2026)(FG&amp;AI).tap" size="35492" crc="8dca7dc5"/>
+		<rom name="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -29094,6 +29225,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="shanghai" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Shanghai (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>OutSoftware</manufacturer>
+		<rom name="Shanghai 128K (2026)(OutSoftware).tap" size="86127" crc="3b6a893f"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="shanghaiwrs" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<description>Shanghai Warriors (128K)</description>
 		<year>1989</year>
@@ -31540,6 +31682,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="sternchase" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Stern Chase (128K) (HB, v1.3)</description>
+		<year>2026</year>
+		<manufacturer>Brama UA Software</manufacturer>
+		<rom name="Stern Chase v1.3 128K (2026)(Brama UA Software).tap" size="83479" crc="42a6814b"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="stevequest" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
 		<description>Steve's Quest for Coins (48K) (HB, v1.4)</description>
@@ -32182,6 +32335,17 @@
 		<manufacturer>Codemasters</manufacturer>
 		<rom name="Super Hero 48K (1988)(Codemasters).tap" size="51573" crc="26d19439"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="smbzx" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Super Mario Bros ZX (128K) (HB, v1.21)</description>
+		<year>2026</year>
+		<manufacturer>Kirby2000</manufacturer>
+		<rom name="Super Mario Bros ZX v1.21 128K (2026)(Kirby2000).tap" size="61018" crc="30149bef"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -32938,6 +33102,17 @@
 		<year>1991</year>
 		<manufacturer>Image Works</manufacturer>
 		<rom name="Teenage Mutant Hero Turtles - The Coin-Op 128K (1991)(Image Works).tap" size="155263" crc="a1ea1547"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="tekiteki" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Teki-Teki! (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Iron Chip</manufacturer>
+		<rom name="Teki-Teki! 128K (2026)(Iron Chip).tap" size="111444" crc="242b5ab1"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
