@@ -58707,6 +58707,24 @@
 		<video type="raster" orientation="horizontal" width="256" height="256" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="fearless" sourcefile="pst90s/d_fearless.cpp">
+		<description>Fearless Pinocchio (V101US)</description>
+		<year>2006</year>
+		<manufacturer>IGS (American Alpha license)</manufacturer>
+		<rom name="fearless_igs027a.bin" size="16384" crc="2121f01b"/>
+		<rom name="fearlessp_v-101us.u37" size="524288" crc="2522873c"/>
+		<rom name="o7.u33" size="65536" crc="7dae4900"/>
+		<rom name="fearlessp_u7_cg-0l.u7" size="8388608" crc="ca254db4"/>
+		<rom name="fearlessp_u6_cg-0h.u6" size="8388608" crc="02d8bbbf"/>
+		<rom name="fearlessp_u14_cg-1l.u14" size="8388608" crc="7fe312d2"/>
+		<rom name="fearlessp_u13_cg-1h.u13" size="8388608" crc="c9d2a56d"/>
+		<rom name="fearlessp_u18_cg-2l.u18" size="8388608" crc="07623d66"/>
+		<rom name="fearlessp_u17_cg-2h.u17" size="8388608" crc="756fe1f2"/>
+		<rom name="fearlessp_u25_music0.u25" size="4194304" crc="a015b9b1"/>
+		<rom name="fearlessp_u26_music1.u26" size="4194304" crc="9d5f18da"/>
+		<video type="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="kovfyzq4in1" cloneof="kovsh" romof="kovsh" sourcefile="pgm/d_pgm.cpp">
 		<comment>Bootleg</comment>
 		<description>Feng Yun 4 in 1 (multi-game cart, bootleg of Knights of Valour Super Heroes, V100CN, V200CN)</description>
@@ -103053,6 +103071,22 @@
 		<video type="raster" orientation="vertical" width="224" height="320" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
+	<game name="mjzb" sourcefile="pst90s/d_fearless.cpp">
+		<description>Majiang Zhengba (V103CN)</description>
+		<year>2003</year>
+		<manufacturer>IGS</manufacturer>
+		<rom name="igs027_a7.u50" size="16384" crc="0b9e8477"/>
+		<rom name="mjzbv-103cn.u37" size="524288" crc="269e88b5"/>
+		<rom name="a9.u38" size="65536" crc="7dae4900"/>
+		<rom name="mjzb_cg_u7.u7" size="8388608" crc="9a09b5d9"/>
+		<rom name="mjzb_cg_u6.u6" size="8388608" crc="6f78c584"/>
+		<rom name="mjzb_cg_u14.u14" size="8388608" crc="87d9f66e"/>
+		<rom name="mjzb_cg_u13.u13" size="8388608" crc="bcd686b2"/>
+		<rom name="mjzb_sp_u25.u25" size="2097152" crc="28ff3b6e"/>
+		<rom name="mjzb_sp_u26.u26" size="2097152" crc="d87108f5"/>
+		<video type="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="mhavocp" cloneof="mhavoc" romof="mhavoc" sourcefile="pre90s/d_mhavoc.cpp">
 		<comment>Prototype</comment>
 		<description>Major Havoc (prototype)</description>
@@ -127489,6 +127523,37 @@
 		<rom name="vph.11m" merge="vph.11m" size="2097152" crc="e1837d33"/>
 		<rom name="vph.12m" merge="vph.12m" size="2097152" crc="fbd3cd90"/>
 		<rom name="nwarru.key" size="20" crc="1c593f9b"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="nwarrex" cloneof="nwarr" romof="nwarr" sourcefile="capcom/d_cps2.cpp">
+		<comment>Hack</comment>
+		<description>Night Warriors: Darkstalkers' Revenge EX (Hack, USA RC1)</description>
+		<year>2026</year>
+		<manufacturer>Strygo</manufacturer>
+		<rom name="vphex.03f" size="524288" crc="4c672835"/>
+		<rom name="vphex.04c" size="524288" crc="53f8f199"/>
+		<rom name="vphex.05d" size="524288" crc="7a4c77c7"/>
+		<rom name="vphj.06c" size="524288" crc="ac3bd3d5"/>
+		<rom name="vphj.07b" size="524288" crc="0761309f"/>
+		<rom name="vphj.08b" size="524288" crc="5a5c2bf5"/>
+		<rom name="vphex.09b" size="524288" crc="d39f8352"/>
+		<rom name="vphex.10b" size="524288" crc="b2b30682"/>
+		<rom name="vphex.13m" size="4194304" crc="da6e5f0d"/>
+		<rom name="vphex.15m" size="4194304" crc="82fe8661"/>
+		<rom name="vph.17m" merge="vph.17m" size="4194304" crc="4f2408e0"/>
+		<rom name="vphex.19m" size="4194304" crc="d3789851"/>
+		<rom name="vphex.14m" size="4194304" crc="6bf4c9a8"/>
+		<rom name="vphex.16m" size="4194304" crc="0b8e5224"/>
+		<rom name="vphex.18m" size="4194304" crc="f4e3d008"/>
+		<rom name="vphex.20m" size="4194304" crc="6ebb8505"/>
+		<rom name="vphex.01" size="131072" crc="52c2ad70"/>
+		<rom name="vphex.02" size="131072" crc="03f87eea"/>
+		<rom name="vphex.01b" size="131072" crc="7ee8cdcd"/>
+		<rom name="vphex.02b" size="131072" crc="7ee8cdcd"/>
+		<rom name="vphex.11m" size="4194304" crc="2b697ed1"/>
+		<rom name="vphex.12m" size="4194304" crc="f069dd95"/>
+		<rom name="vhuntj.key" size="20" crc="72854f68"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -177891,15 +177956,15 @@
 	</game>
 	<game name="sfa2ds" cloneof="sfz2al" romof="sfz2al" sourcefile="capcom/d_cps2.cpp">
 		<comment>Bootleg</comment>
-		<description>Street Fighter Alpha 2 Dash (Europe, PS2 Backport RC9)</description>
+		<description>Street Fighter Alpha 2 Dash (Europe, PS2 Backport RC10)</description>
 		<year>2026</year>
 		<manufacturer>bootleg</manufacturer>
-		<rom name="sz2ds.03" size="524288" crc="a6f359df"/>
-		<rom name="sz2ds.04" size="524288" crc="92835284"/>
+		<rom name="sz2ds.03" size="524288" crc="2e853fcc"/>
+		<rom name="sz2ds.04" size="524288" crc="ea62b3e7"/>
 		<rom name="sz2ds.05" size="524288" crc="b1c15635"/>
 		<rom name="szaa.06" merge="szaa.06" size="524288" crc="cfc0e7a8"/>
 		<rom name="sz2ds.07" size="524288" crc="7e22f11e"/>
-		<rom name="sz2ds.08" size="524288" crc="562cee20"/>
+		<rom name="sz2ds.08" size="524288" crc="0dfa07e5"/>
 		<rom name="sz2ds.13m" size="4194304" crc="771fdfaa"/>
 		<rom name="sz2ds.15m" size="4194304" crc="b29bda7a"/>
 		<rom name="sz2ds.17m" size="4194304" crc="c2dca3e0"/>
@@ -177918,24 +177983,24 @@
 	</game>
 	<game name="sfa2ex" cloneof="sfz2al" romof="sfz2al" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha 2 EX (Hack, USA RC5)</description>
+		<description>Street Fighter Alpha 2 EX (Hack, USA RC6)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz2ex.03" size="524288" crc="cab02ec5"/>
-		<rom name="sz2ex.04" size="524288" crc="ac70fe47"/>
-		<rom name="sz2ds.05" size="524288" crc="b1c15635"/>
+		<rom name="sz2ex.03" size="524288" crc="364acc47"/>
+		<rom name="sz2ex.04" size="524288" crc="2dd78ce9"/>
+		<rom name="sz2ds.05" size="524288" crc="cce081ef"/>
 		<rom name="szaa.06" merge="szaa.06" size="524288" crc="cfc0e7a8"/>
-		<rom name="sz2ex.07" size="524288" crc="c9e88963"/>
-		<rom name="sz2ex.08" size="524288" crc="f4f009ef"/>
-		<rom name="sz2ex.13m" size="4194304" crc="de625384"/>
-		<rom name="sz2ex.15m" size="4194304" crc="81afcd2f"/>
-		<rom name="sz2ex.17m" size="4194304" crc="c126e330"/>
-		<rom name="sz2ex.19m" size="4194304" crc="4c5e071f"/>
+		<rom name="sz2ex.07" size="524288" crc="3871316e"/>
+		<rom name="sz2ex.08" size="524288" crc="21bed5de"/>
+		<rom name="sz2ex.13m" size="4194304" crc="e6916bd4"/>
+		<rom name="sz2ex.15m" size="4194304" crc="5318d916"/>
+		<rom name="sz2ex.17m" size="4194304" crc="d8913c84"/>
+		<rom name="sz2ex.19m" size="4194304" crc="77348684"/>
 		<rom name="sz2ex.14m" size="1048576" crc="33403c39"/>
 		<rom name="sz2ex.16m" size="1048576" crc="f947ab53"/>
 		<rom name="sz2ex.18m" size="1048576" crc="998bcd46"/>
 		<rom name="sz2ex.20m" size="1048576" crc="736317fa"/>
-		<rom name="sz2ex.01" size="131072" crc="4e851238"/>
+		<rom name="sz2ex.01" size="131072" crc="4fcf2e1a"/>
 		<rom name="sz2ds.02" size="131072" crc="c45ee83c"/>
 		<rom name="sz2ds.11m" size="4194304" crc="f23db54d"/>
 		<rom name="sz2ds.12m" size="4194304" crc="c824a1ea"/>
@@ -177945,15 +178010,15 @@
 	</game>
 	<game name="sfa2gl" cloneof="sfz2al" romof="sfz2al" sourcefile="capcom/d_cps2.cpp">
 		<comment>Bootleg</comment>
-		<description>Street Fighter Alpha 2 Gold (USA, PS2 Backport RC9)</description>
+		<description>Street Fighter Alpha 2 Gold (USA, PS2 Backport RC10)</description>
 		<year>2026</year>
 		<manufacturer>bootleg</manufacturer>
-		<rom name="sz2gl.03" size="524288" crc="7d3538de"/>
-		<rom name="sz2gl.04" size="524288" crc="c93524dc"/>
+		<rom name="sz2gl.03" size="524288" crc="76099cf2"/>
+		<rom name="sz2gl.04" size="524288" crc="b1d4c5bf"/>
 		<rom name="sz2ds.05" size="524288" crc="b1c15635"/>
 		<rom name="szaa.06" merge="szaa.06" size="524288" crc="cfc0e7a8"/>
 		<rom name="sz2gl.07" size="524288" crc="04ae74fc"/>
-		<rom name="sz2gl.08" size="524288" crc="634c4e4f"/>
+		<rom name="sz2gl.08" size="524288" crc="389aa78a"/>
 		<rom name="sz2gl.13m" size="4194304" crc="0be1771d"/>
 		<rom name="sz2gl.15m" size="4194304" crc="895cab31"/>
 		<rom name="sz2gl.17m" size="4194304" crc="118cba69"/>
@@ -178476,18 +178541,18 @@
 	</game>
 	<game name="sfaex" cloneof="sfa" romof="sfa" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha EX: Warriors' Dreams (Hack, USA RC4)</description>
+		<description>Street Fighter Alpha EX: Warriors' Dreams (Hack, USA RC5)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfzex.03c" size="524288" crc="4a41cb2b"/>
+		<rom name="sfzex.03c" size="524288" crc="ab214870"/>
 		<rom name="sfzre.04b" size="524288" crc="8d9b2480"/>
-		<rom name="sfzre.05a" size="524288" crc="8cf0a98f"/>
-		<rom name="sfzex.06" size="524288" crc="abb7c1e4"/>
-		<rom name="sfzex.14m" size="2097152" crc="3bde48c1"/>
-		<rom name="sfzex.16m" size="2097152" crc="fc141c24"/>
-		<rom name="sfzex.18m" size="2097152" crc="3f4bd971"/>
-		<rom name="sfzex.20m" size="2097152" crc="28e80350"/>
-		<rom name="sfzex.01" size="131072" crc="4d1ae4aa"/>
+		<rom name="sfzre.05a" size="524288" crc="850f4a9e"/>
+		<rom name="sfzex.06" size="524288" crc="0619f32d"/>
+		<rom name="sfzex.14m" size="2097152" crc="ff2ac658"/>
+		<rom name="sfzex.16m" size="2097152" crc="9dfe65e1"/>
+		<rom name="sfzex.18m" size="2097152" crc="890afdc6"/>
+		<rom name="sfzex.20m" size="2097152" crc="46c5dc73"/>
+		<rom name="sfzex.01" size="131072" crc="76bfd33a"/>
 		<rom name="sfz.02" merge="sfz.02" size="131072" crc="45f46a08"/>
 		<rom name="sfz.11m" merge="sfz.11m" size="2097152" crc="c4b093cd"/>
 		<rom name="sfz.12m" merge="sfz.12m" size="2097152" crc="8bdbc4b4"/>
@@ -185442,15 +185507,15 @@
 	</game>
 	<game name="sfz2dsa" cloneof="sfz2al" romof="sfz2al" sourcefile="capcom/d_cps2.cpp">
 		<comment>Bootleg</comment>
-		<description>Street Fighter Zero 2 Dash (Asia, PS2 Backport RC9)</description>
+		<description>Street Fighter Zero 2 Dash (Asia, PS2 Backport RC10)</description>
 		<year>2026</year>
 		<manufacturer>bootleg</manufacturer>
-		<rom name="sz2dsa.03" size="524288" crc="fb6d1338"/>
-		<rom name="sz2dsa.04" size="524288" crc="2d077581"/>
+		<rom name="sz2dsa.03" size="524288" crc="731b752b"/>
+		<rom name="sz2dsa.04" size="524288" crc="55e694e2"/>
 		<rom name="sz2ds.05" size="524288" crc="b1c15635"/>
 		<rom name="szaa.06" merge="szaa.06" size="524288" crc="cfc0e7a8"/>
 		<rom name="sz2dsa.07" size="524288" crc="74b0a2d0"/>
-		<rom name="sz2dsa.08" size="524288" crc="531ceaf5"/>
+		<rom name="sz2dsa.08" size="524288" crc="08ca0330"/>
 		<rom name="sz2dsa.13m" size="4194304" crc="e35cbaae"/>
 		<rom name="sz2dsa.15m" size="4194304" crc="045e1960"/>
 		<rom name="sz2dsa.17m" size="4194304" crc="42e56efc"/>
@@ -185469,11 +185534,11 @@
 	</game>
 	<game name="sfz2dsj" cloneof="sfz2al" romof="sfz2al" sourcefile="capcom/d_cps2.cpp">
 		<comment>Bootleg</comment>
-		<description>Street Fighter Zero 2 Dash (Japan, PS2 Backport RC9)</description>
+		<description>Street Fighter Zero 2 Dash (Japan, PS2 Backport RC10)</description>
 		<year>2026</year>
 		<manufacturer>bootleg</manufacturer>
-		<rom name="sz2dsj.03a" size="524288" crc="02e7d3e4"/>
-		<rom name="sz2dsj.04a" size="524288" crc="4c44fb7b"/>
+		<rom name="sz2dsj.03a" size="524288" crc="99083f28"/>
+		<rom name="sz2dsj.04a" size="524288" crc="5e2facc5"/>
 		<rom name="szaj.05a" size="524288" crc="c88ebf88"/>
 		<rom name="szaj.06a" size="524288" crc="35ed5b7a"/>
 		<rom name="sz2dsj.07a" size="524288" crc="1ccf395a"/>
@@ -185496,24 +185561,24 @@
 	</game>
 	<game name="sfz2exj" cloneof="sfz2al" romof="sfz2al" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero 2 EX (Hack, Japan RC5)</description>
+		<description>Street Fighter Zero 2 EX (Hack, Japan RC6)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz2exj.03a" size="524288" crc="23f7323a"/>
-		<rom name="sz2exj.04a" size="524288" crc="f7f1b100"/>
+		<rom name="sz2exj.03a" size="524288" crc="ad429e06"/>
+		<rom name="sz2exj.04a" size="524288" crc="e275e217"/>
 		<rom name="szaj.05a" size="524288" crc="c88ebf88"/>
 		<rom name="szaj.06a" size="524288" crc="35ed5b7a"/>
-		<rom name="sz2exj.07a" size="524288" crc="2f2a53da"/>
-		<rom name="sz2exj.08a" size="524288" crc="337428b3"/>
-		<rom name="sz2exj.13m" size="4194304" crc="284ec827"/>
-		<rom name="sz2exj.15m" size="4194304" crc="4c67f78b"/>
-		<rom name="sz2exj.17m" size="4194304" crc="26f22f13"/>
-		<rom name="sz2exj.19m" size="4194304" crc="fa03a330"/>
+		<rom name="sz2exj.07a" size="524288" crc="53fb9b75"/>
+		<rom name="sz2exj.08a" size="524288" crc="7b7ef8d5"/>
+		<rom name="sz2exj.13m" size="4194304" crc="f6276b29"/>
+		<rom name="sz2exj.15m" size="4194304" crc="454a3881"/>
+		<rom name="sz2exj.17m" size="4194304" crc="51aae0c5"/>
+		<rom name="sz2exj.19m" size="4194304" crc="0ab995e3"/>
 		<rom name="sz2exj.14m" size="1048576" crc="695e3a4a"/>
 		<rom name="sz2exj.16m" size="1048576" crc="42e971a6"/>
 		<rom name="sz2exj.18m" size="1048576" crc="fd1227f3"/>
 		<rom name="sz2exj.20m" size="1048576" crc="d06ed26a"/>
-		<rom name="sz2ex.01" size="131072" crc="4e851238"/>
+		<rom name="sz2ex.01" size="131072" crc="4fcf2e1a"/>
 		<rom name="sz2ds.02" size="131072" crc="c45ee83c"/>
 		<rom name="sz2ds.11m" size="4194304" crc="f23db54d"/>
 		<rom name="sz2ds.12m" size="4194304" crc="c824a1ea"/>
@@ -185972,18 +186037,18 @@
 	</game>
 	<game name="sfzexa" cloneof="sfa" romof="sfa" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero EX (Hack, Asia RC4)</description>
+		<description>Street Fighter Zero EX (Hack, Asia RC5)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfzexa.03c" size="524288" crc="6ddb3415"/>
+		<rom name="sfzexa.03c" size="524288" crc="892e3275"/>
 		<rom name="sfzre.04b" size="524288" crc="8d9b2480"/>
-		<rom name="sfzre.05a" size="524288" crc="8cf0a98f"/>
-		<rom name="sfzexa.06" size="524288" crc="716ddbe6"/>
-		<rom name="sfzexa.14m" size="2097152" crc="8dfe3a8d"/>
-		<rom name="sfzexa.16m" size="2097152" crc="68633ef7"/>
-		<rom name="sfzexa.18m" size="2097152" crc="b65f9daf"/>
-		<rom name="sfzexa.20m" size="2097152" crc="082e0602"/>
-		<rom name="sfzex.01" size="131072" crc="4d1ae4aa"/>
+		<rom name="sfzre.05a" size="524288" crc="850f4a9e"/>
+		<rom name="sfzexa.06" size="524288" crc="dcc3e92f"/>
+		<rom name="sfzexa.14m" size="2097152" crc="c2bfe98d"/>
+		<rom name="sfzexa.16m" size="2097152" crc="8ddc870b"/>
+		<rom name="sfzexa.18m" size="2097152" crc="74628879"/>
+		<rom name="sfzexa.20m" size="2097152" crc="89fbc87b"/>
+		<rom name="sfzex.01" size="131072" crc="76bfd33a"/>
 		<rom name="sfz.02" merge="sfz.02" size="131072" crc="45f46a08"/>
 		<rom name="sfz.11m" merge="sfz.11m" size="2097152" crc="c4b093cd"/>
 		<rom name="sfz.12m" merge="sfz.12m" size="2097152" crc="8bdbc4b4"/>
@@ -185993,18 +186058,18 @@
 	</game>
 	<game name="sfzexj" cloneof="sfa" romof="sfa" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero EX (Hack, Japan RC4)</description>
+		<description>Street Fighter Zero EX (Hack, Japan RC5)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfzexj.03c" size="524288" crc="4b95bf4e"/>
+		<rom name="sfzexj.03c" size="524288" crc="43765233"/>
 		<rom name="sfzex.04b" size="524288" crc="8d9b2480"/>
 		<rom name="sfzrej.05a" size="524288" crc="fa9ceda6"/>
-		<rom name="sfzexj.06" size="524288" crc="26dec358"/>
-		<rom name="sfzexj.14m" size="2097152" crc="fa3d104f"/>
-		<rom name="sfzexj.16m" size="2097152" crc="ab6dad9c"/>
-		<rom name="sfzexj.18m" size="2097152" crc="1fe09b6d"/>
-		<rom name="sfzexj.20m" size="2097152" crc="567d7ba4"/>
-		<rom name="sfzex.01" size="131072" crc="4d1ae4aa"/>
+		<rom name="sfzexj.06" size="524288" crc="e58ed63e"/>
+		<rom name="sfzexj.14m" size="2097152" crc="b57cc34f"/>
+		<rom name="sfzexj.16m" size="2097152" crc="4ed21460"/>
+		<rom name="sfzexj.18m" size="2097152" crc="dddd8ebb"/>
+		<rom name="sfzexj.20m" size="2097152" crc="d7a8b5dd"/>
+		<rom name="sfzex.01" size="131072" crc="76bfd33a"/>
 		<rom name="sfz.02" merge="sfz.02" size="131072" crc="45f46a08"/>
 		<rom name="sfz.11m" merge="sfz.11m" size="2097152" crc="c4b093cd"/>
 		<rom name="sfz.12m" merge="sfz.12m" size="2097152" crc="8bdbc4b4"/>
@@ -189965,6 +190030,22 @@
 		<rom name="b-am4708.bin" size="1024" crc="46e02fcf"/>
 		<rom name="a-am4708.bin" size="1024" crc="bf4d3267"/>
 		<video type="raster" orientation="vertical" width="224" height="260" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="superkds" sourcefile="pst90s/d_fearless.cpp">
+		<description>Super Kids / Jiu Nan Xiao Yingxiong (S019CN)</description>
+		<year>2005</year>
+		<manufacturer>IGS (Golden Dragon Amusement license)</manufacturer>
+		<rom name="superkids_igs027a.bin" size="16384" crc="9a8e790d"/>
+		<rom name="superkids_s019cn.u37" size="524288" crc="1a7f17dd"/>
+		<rom name="superkids_mx10exa.u33" size="65536" crc="8baf5ba2"/>
+		<rom name="superkids_cg-0l.u7" size="8388608" crc="6c4eff23"/>
+		<rom name="superkids_cg-0h.u6" size="8388608" crc="b797b0b6"/>
+		<rom name="superkids_cg-1l.u14" size="8388608" crc="57081c96"/>
+		<rom name="superkids_cg-1h.u13" size="8388608" crc="cd1e41ef"/>
+		<rom name="superkids_music0.u25" size="4194304" crc="d7c37216"/>
+		<rom name="superkids_music1.u26" size="4194304" crc="5f080dbf"/>
+		<video type="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="suprleag" sourcefile="sega/d_sys16b.cpp">
@@ -226605,6 +226686,37 @@
 		<rom name="vph.02" merge="vph.02" size="131072" crc="86b60e59"/>
 		<rom name="vph.11m" merge="vph.11m" size="2097152" crc="e1837d33"/>
 		<rom name="vph.12m" merge="vph.12m" size="2097152" crc="fbd3cd90"/>
+		<rom name="vhuntj.key" size="20" crc="72854f68"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="nwarrexj" cloneof="nwarr" romof="nwarr" sourcefile="capcom/d_cps2.cpp">
+		<comment>Hack</comment>
+		<description>Vampire Hunter: Darkstalkers' Revenge EX (Hack, Japan RC1)</description>
+		<year>2026</year>
+		<manufacturer>Strygo</manufacturer>
+		<rom name="vphexj.03f" size="524288" crc="dfe33ad6"/>
+		<rom name="vphexj.04c" size="524288" crc="6c6ce49c"/>
+		<rom name="vphexj.05d" size="524288" crc="53fd4b31"/>
+		<rom name="vphj.06c" size="524288" crc="ac3bd3d5"/>
+		<rom name="vphj.07b" size="524288" crc="0761309f"/>
+		<rom name="vphj.08b" size="524288" crc="5a5c2bf5"/>
+		<rom name="vphj.09b" size="524288" crc="823d6d99"/>
+		<rom name="vphexj.10b" size="524288" crc="d6f73133"/>
+		<rom name="vph.13m" merge="vph.13m" size="4194304" crc="c51baf99"/>
+		<rom name="vph.15m" merge="vph.15m" size="4194304" crc="3ce83c77"/>
+		<rom name="vph.17m" merge="vph.17m" size="4194304" crc="4f2408e0"/>
+		<rom name="vph.19m" merge="vph.19m" size="4194304" crc="9ff60250"/>
+		<rom name="vphexj.14m" size="4194304" crc="920275dd"/>
+		<rom name="vphexj.16m" size="4194304" crc="6607a805"/>
+		<rom name="vphexj.18m" size="4194304" crc="9f073ac5"/>
+		<rom name="vphexj.20m" size="4194304" crc="7cf4b96d"/>
+		<rom name="vphex.01" size="131072" crc="52c2ad70"/>
+		<rom name="vphex.02" size="131072" crc="03f87eea"/>
+		<rom name="vphex.01b" size="131072" crc="7ee8cdcd"/>
+		<rom name="vphex.02b" size="131072" crc="7ee8cdcd"/>
+		<rom name="vphex.11m" size="4194304" crc="2b697ed1"/>
+		<rom name="vphex.12m" size="4194304" crc="f069dd95"/>
 		<rom name="vhuntj.key" size="20" crc="72854f68"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>

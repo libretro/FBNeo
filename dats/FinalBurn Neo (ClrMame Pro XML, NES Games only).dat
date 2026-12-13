@@ -1190,6 +1190,15 @@
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
 		<driver status="good"/>
 	</game>
+	<game name="annalog" sourcefile="nes/d_nes.cpp">
+		<comment>Homebrew</comment>
+		<description>Annalog (HB)</description>
+		<year>2026</year>
+		<manufacturer>Matthew D. Steele</manufacturer>
+		<rom name="Annalog (2026)(Matthew D. Steele).nes" size="393232" crc="fa06bbf5"/>
+		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
+		<driver status="good"/>
+	</game>
 	<game name="antaradv" sourcefile="nes/d_nes.cpp">
 		<description>Antarctic Adventure (Japan)</description>
 		<year>1985</year>
@@ -2249,6 +2258,23 @@
 		<year>1993</year>
 		<manufacturer>Tradewest</manufacturer>
 		<rom name="Battletoads-Double Dragon (USA)(1993)(Tradewest).nes" size="262160" crc="53b02f3d"/>
+		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
+		<driver status="good"/>
+	</game>
+	<game name="bebophsj" cloneof="bebophs" romof="bebophs" sourcefile="nes/d_nes.cpp">
+		<description>Be-Bop-Highschool: Koukousei Gokuraku Densetsu (Japan)</description>
+		<year>1988</year>
+		<manufacturer>Data East</manufacturer>
+		<rom name="Be-Bop-Highschool - Koukousei Gokuraku Densetsu (Japan)(1988)(Data East).nes" size="262160" crc="17d50605"/>
+		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
+		<driver status="good"/>
+	</game>
+	<game name="bebophs" sourcefile="nes/d_nes.cpp">
+		<comment>Hack</comment>
+		<description>Be-Bop-Highschool: Legend of High-School Paradise (Hack, v1.1)</description>
+		<year>2026</year>
+		<manufacturer>sja-processes</manufacturer>
+		<rom name="Be-Bop-Highschool - Koukousei Gokuraku Densetsu T-Eng v1.1 (2026)(sja-processes).nes" size="393232" crc="aad832e1"/>
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
 		<driver status="good"/>
 	</game>
@@ -3318,10 +3344,10 @@
 		<driver status="good"/>
 	</game>
 	<game name="captatsuvoliiplus" cloneof="captatsuvolii" romof="captatsuvolii" sourcefile="nes/d_nes.cpp">
-		<description>Captain Tsubasa Vol. II: Super Striker Plus (Hack, v1.2)</description>
+		<description>Captain Tsubasa Vol. II: Super Striker Plus (Hack, v1.4)</description>
 		<year>2026</year>
 		<manufacturer>V. Hernandez</manufacturer>
-		<rom name="Captain Tsubasa Vol. II - Super Striker Plus v1.2 (2026)(V. Hernandez).nes" size="786448" crc="2d17945d"/>
+		<rom name="Captain Tsubasa Vol. II - Super Striker Plus v1.4 (2026)(V. Hernandez).nes" size="786448" crc="28e623b2"/>
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
 		<driver status="good"/>
 	</game>
@@ -3544,6 +3570,24 @@
 		<year>2023</year>
 		<manufacturer>Sky Flare</manufacturer>
 		<rom name="Castlevania - The Last Tear v4.0 (2023)(Sky Flare).nes" size="131088" crc="8ce018f9"/>
+		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
+		<driver status="good"/>
+	</game>
+	<game name="catmario" sourcefile="nes/d_nes.cpp">
+		<comment>Homebrew</comment>
+		<description>Cat Mario ~ Shobon no Action (HB)</description>
+		<year>2026</year>
+		<manufacturer>Sammwy</manufacturer>
+		<rom name="Cat Mario - Shobon no Action (2026)(Sammwy).nes" size="147472" crc="34a24d89"/>
+		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
+		<driver status="good"/>
+	</game>
+	<game name="cotd" sourcefile="nes/d_nes.cpp">
+		<comment>Homebrew</comment>
+		<description>Catacombs of the Damned (HB)</description>
+		<year>2026</year>
+		<manufacturer>Jamesh Howard</manufacturer>
+		<rom name="Catacombs of the Damned (2026)(Jamesh Howard).nes" size="327696" crc="f6ddd2cd"/>
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
 		<driver status="good"/>
 	</game>
@@ -5922,6 +5966,15 @@
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
 		<driver status="good"/>
 	</game>
+	<game name="doubledragonrm" cloneof="doubledragon" romof="doubledragon" sourcefile="nes/d_nes.cpp">
+		<comment>Hack</comment>
+		<description>Double Dragon ReMastered (Hack, v1.2)</description>
+		<year>2022</year>
+		<manufacturer>sebastianangel</manufacturer>
+		<rom name="Double Dragon ReMastered v1.2 (2022)(sebastianangel).nes" size="393232" crc="c88c1b44"/>
+		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
+		<driver status="good"/>
+	</game>
 	<game name="doubledream" sourcefile="nes/d_nes.cpp">
 		<comment>Homebrew</comment>
 		<description>Double Dream (HB, v0.2.0)</description>
@@ -6881,7 +6934,7 @@
 		<description>Earth Bound Zero (Hack)</description>
 		<year>2014</year>
 		<manufacturer>Giygas999</manufacturer>
-		<rom name="earthbound zero (2014)(Giygas999).nes" size="524304" crc="6a5e39e2"/>
+		<rom name="Earthbound Zero (2014)(Giygas999).nes" size="524304" crc="6a5e39e2"/>
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
 		<driver status="good"/>
 	</game>
@@ -6917,7 +6970,7 @@
 		<description>EarthBound Zero (Hack, Spanish v0.99)</description>
 		<year>201?</year>
 		<manufacturer>jackic</manufacturer>
-		<rom name="earthbound zero T-Spa v0.99 (201x)(jackic).nes" size="524304" crc="2e24c315"/>
+		<rom name="Earthbound Zero T-Spa v0.99 (201x)(jackic).nes" size="524304" crc="2e24c315"/>
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
 		<driver status="good"/>
 	</game>
@@ -8272,6 +8325,15 @@
 		<year>2023</year>
 		<manufacturer>Guyver</manufacturer>
 		<rom name="Foals Creek RU (2023)(Guyver).nes" size="262160" crc="0f549415"/>
+		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
+		<driver status="good"/>
+	</game>
+	<game name="foolsmate" sourcefile="nes/d_nes.cpp">
+		<comment>Homebrew</comment>
+		<description>Fool's Mate (HB)</description>
+		<year>2026</year>
+		<manufacturer>Gamma Correction</manufacturer>
+		<rom name="Fool's Mate (2026)(Gamma Correction).nes" size="163856" crc="eedc6b5e"/>
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
 		<driver status="good"/>
 	</game>
@@ -10289,6 +10351,15 @@
 		<driver status="good"/>
 	</game>
 	<game name="hokutonoken4" sourcefile="nes/d_nes.cpp">
+		<comment>Hack</comment>
+		<description>Hokuto no Ken 4: Shichisei Haken Den (Hack, English)</description>
+		<year>2026</year>
+		<manufacturer>Segata Kenshiro</manufacturer>
+		<rom name="Hokuto no Ken 4 - Shichisei Haken Den T-Eng (2026)(Segata Kenshiro).nes" size="524304" crc="1a9ef5f2"/>
+		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
+		<driver status="good"/>
+	</game>
+	<game name="hokutonoken4j" cloneof="hokutonoken4" romof="hokutonoken4" sourcefile="nes/d_nes.cpp">
 		<description>Hokuto no Ken 4: Shichisei Haken Den (Japan)</description>
 		<year>1991</year>
 		<manufacturer>Toei Animation</manufacturer>
@@ -20585,6 +20656,23 @@
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
 		<driver status="good"/>
 	</game>
+	<game name="squaretomsawj" cloneof="squaretomsaw" romof="squaretomsaw" sourcefile="nes/d_nes.cpp">
+		<description>Square no Tom Sawyer (Japan)</description>
+		<year>2026</year>
+		<manufacturer>Squaresoft</manufacturer>
+		<rom name="Square no Tom Sawyer (Japan)(1989)(Squaresoft).nes" size="262160" crc="aea5b066"/>
+		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
+		<driver status="good"/>
+	</game>
+	<game name="squaretomsaw" sourcefile="nes/d_nes.cpp">
+		<comment>Hack</comment>
+		<description>Square's Tom Sawyer (Hack, English v1.1)</description>
+		<year>2026</year>
+		<manufacturer>Patch Clan</manufacturer>
+		<rom name="Square's Tom Sawyer T-Eng v1.1 (2026)(Patch Clan).nes" size="524304" crc="fef9ee66"/>
+		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
+		<driver status="good"/>
+	</game>
 	<game name="squashed" sourcefile="nes/d_nes.cpp">
 		<comment>Prototype</comment>
 		<description>Squashed (USA, Prototype)</description>
@@ -22749,6 +22837,24 @@
 		<year>1990</year>
 		<manufacturer>Vic Tokai</manufacturer>
 		<rom name="Terra Cresta (USA)(1990)(Vic Tokai).nes" size="131088" crc="e9b1dfad"/>
+		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
+		<driver status="good"/>
+	</game>
+	<game name="teslaffl" sourcefile="nes/d_nes.cpp">
+		<comment>Homebrew</comment>
+		<description>Tesla Downsampled - full fidelity lightning (HB)</description>
+		<year>2026</year>
+		<manufacturer>protomo</manufacturer>
+		<rom name="Tesla Downsampled - full fidelity lightning (2026)(protomo).nes" size="1310736" crc="ff22e76d"/>
+		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
+		<driver status="good"/>
+	</game>
+	<game name="teslarfl" cloneof="teslaffl" romof="teslaffl" sourcefile="nes/d_nes.cpp">
+		<comment>Homebrew</comment>
+		<description>Tesla Downsampled - reduced fidelity lightning (HB)</description>
+		<year>2026</year>
+		<manufacturer>protomo</manufacturer>
+		<rom name="Tesla Downsampled - reduced fidelity lightning (2026)(protomo).nes" size="786448" crc="1cce1577"/>
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
 		<driver status="good"/>
 	</game>
@@ -24955,20 +25061,20 @@
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
 		<driver status="good"/>
 	</game>
-	<game name="yumepenmon" sourcefile="nes/d_nes.cpp">
-		<comment>Hack</comment>
-		<description>Yume Penguin Monogatari (Hack, English)</description>
-		<year>2006</year>
-		<manufacturer>Vice Translations</manufacturer>
-		<rom name="Yume Penguin Monogatari T-Eng (2006)(Vice Translations).nes" size="262160" crc="df92c173"/>
-		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
-		<driver status="good"/>
-	</game>
 	<game name="yumepenmonj" cloneof="yumepenmon" romof="yumepenmon" sourcefile="nes/d_nes.cpp">
 		<description>Yume Penguin Monogatari (Japan)</description>
 		<year>1991</year>
 		<manufacturer>Konami</manufacturer>
 		<rom name="Yume Penguin Monogatari (Japan)(1991)(Konami).nes" size="262160" crc="16f3a6aa"/>
+		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
+		<driver status="good"/>
+	</game>
+	<game name="yumepenmon" sourcefile="nes/d_nes.cpp">
+		<comment>Hack</comment>
+		<description>Yume Penguin Monogatari ~ Dream Penguin Adventure (Hack, English)</description>
+		<year>2006</year>
+		<manufacturer>Vice Translations</manufacturer>
+		<rom name="Yume Penguin Monogatari T-Eng (2006)(Vice Translations).nes" size="262160" crc="df92c173"/>
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
 		<driver status="good"/>
 	</game>
@@ -24982,10 +25088,10 @@
 		<driver status="good"/>
 	</game>
 	<game name="yuuyuuhakfin" sourcefile="nes/d_nes.cpp">
-		<description>Yuu Yuu Hakusho Final - Makai Saikyou Retsuden (Japan)</description>
+		<description>Yuu Yuu Hakusho FINAL: Makai Saikyou Retsuden (Japan)</description>
 		<year>1996</year>
 		<manufacturer>N.T</manufacturer>
-		<rom name="Yuu Yuu Hakusho Final - Makai Saikyou Retsuden (Japan)(1996)(N.T).nes" size="393232" crc="93b37bb3"/>
+		<rom name="Yuu Yuu Hakusho FINAL - Makai Saikyou Retsuden (Japan)(1996)(N.T).nes" size="393232" crc="93b37bb3"/>
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="256" aspecty="224"/>
 		<driver status="good"/>
 	</game>
