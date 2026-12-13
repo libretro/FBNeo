@@ -173731,6 +173731,16 @@
 		<video type="raster" orientation="vertical" width="240" height="320" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
+	<game name="psx" sourcefile="psx/d_psx.cpp">
+		<comment>System - media selected separately</comment>
+		<description>Sony PlayStation</description>
+		<year>1994</year>
+		<manufacturer>Sony</manufacturer>
+		<rom name="scph1001.bin" size="524288" crc="37157331"/>
+		<rom name="psxonpsp660.bin" size="524288" crc="5660f34f"/>
+		<video type="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="sstrikerk" cloneof="sstriker" romof="sstriker" sourcefile="toaplan/d_mahoudai.cpp">
 		<description>Sorcer Striker (Korea)</description>
 		<year>1993</year>
