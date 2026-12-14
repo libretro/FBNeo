@@ -10675,6 +10675,7 @@ DRV		BurnDrvGo2000;
 DRV		BurnSpecGo9x9;
 DRV		BurnSpecGo9x9v1;
 DRV		BurnDrvMSX_gobrick;
+DRV		BurnDrvGobyrc;
 DRV		BurnDrva26_gofish;
 DRV		BurnDrvsnes_Ganbgoemon2te;
 DRV		BurnDrvsnes_Ganbgoemon3te;
@@ -21208,6 +21209,7 @@ DRV		BurnDrvsms_razingcore;
 DRV		BurnDrvgba_razorfs;
 DRV		BurnDrvRazmataz;
 DRV		BurnDrvs32x_rbi95;
+DRV		BurnDrvRcdego;
 DRV		BurnDrva26_reactor;
 DRV		BurnDrvReactor;
 DRV		BurnDrvgba_r2rumbl2;
@@ -42058,6 +42060,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnSpecGo9x9,				// Go 9x9 (128K) (HB, v3.0)
 	&BurnSpecGo9x9v1,			// Go 9x9 (48K) (HB)
 	&BurnDrvMSX_gobrick,		// Go Brick (HB)
+	&BurnDrvGobyrc,				// Go By RC (V2.03O 1999/05/25 13:31)
 	&BurnDrva26_gofish,			// Go Fish (HB)
 	&BurnDrvsnes_Ganbgoemon2te,	// Go for it! Goemon 2: The Strange General McGuinness (Hack, English v3.0)
 	&BurnDrvsnes_Ganbgoemon3te,	// Go for it! Goemon 3: The Mecha Leg Hold of Jurokube Shishi (Hack, English v4.0)
@@ -52591,6 +52594,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvgba_razorfs,		// Razor Freestyle Scooter (USA)
 	&BurnDrvRazmataz,			// Razzmatazz [no comment, NOT WORKING]
 	&BurnDrvs32x_rbi95,			// RBI Baseball '95 (USA)
+	&BurnDrvRcdego,				// RC De Go (V2.03J 1999/05/22 19:29)
 	&BurnDrva26_reactor,		// Reactor
 	&BurnDrvReactor,			// Reactor
 	&BurnDrvgba_r2rumbl2,		// Ready 2 Rumble Boxing - Round 2 (Europe)
@@ -73387,6 +73391,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "spec_go9x9", "spectrum/d_spectrum.cpp"},
 	{ "spec_go9x9v1", "spectrum/d_spectrum.cpp"},
 	{ "msx_gobrick", "msx/d_msx.cpp"},
+	{ "gobyrc", "pst90s/d_zn.cpp"},
 	{ "a26_gofish", "atari/d_atari2600.cpp"},
 	{ "snes_ganbgoemon2te", "snes/d_snes.cpp"},
 	{ "snes_ganbgoemon3te", "snes/d_snes.cpp"},
@@ -83850,6 +83855,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "gba_razorfs", "gba/d_gba.cpp"},
 	{ "razmataz", "sega/d_zaxxon.cpp"},
 	{ "s32x_rbi95", "megadrive/d_sega32x.cpp"},
+	{ "rcdego", "pst90s/d_zn.cpp"},
 	{ "a26_reactor", "atari/d_atari2600.cpp"},
 	{ "reactor", "pre90s/d_qbert.cpp"},
 	{ "gba_r2rumbl2", "gba/d_gba.cpp"},

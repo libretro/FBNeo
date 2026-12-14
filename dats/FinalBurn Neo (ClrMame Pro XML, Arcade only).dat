@@ -72586,6 +72586,22 @@
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="gobyrc" romof="coh3002t" sourcefile="pst90s/d_zn.cpp">
+		<description>Go By RC (V2.03O 1999/05/25 13:31)</description>
+		<year>1999</year>
+		<manufacturer>Taito</manufacturer>
+		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7"/>
+		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1"/>
+		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3"/>
+		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236"/>
+		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30"/>
+		<rom name="f35-01_m27c800.bin" merge="f35-01_m27c800.bin" size="1048576" crc="6225ec11"/>
+		<rom name="f35-01_m27c800_modbios_mb-2009_dump_by_aje_fr.bin" merge="f35-01_m27c800_modbios_mb-2009_dump_by_aje_fr.bin" size="1048576" crc="6367aedf"/>
+		<rom name="f35-01_m27c800_modbios_mb-2011.bin" merge="f35-01_m27c800_modbios_mb-2011.bin" size="1048576" crc="f98ae118"/>
+		<disk name="gobyrc" sha1="0bee1f495fc8b033fd56aad9260ae94abb35eb58" />
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="gogold" cloneof="recordbr" romof="recordbr" sourcefile="taito/d_taitoh.cpp">
 		<description>Go For The Gold (Japan)</description>
 		<year>1988</year>
@@ -153169,6 +153185,22 @@
 		<rom name="1923.u50" size="2048" crc="59994a51"/>
 		<video type="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4"/>
 		<driver status="preliminary"/>
+	</game>
+	<game name="rcdego" cloneof="gobyrc" romof="gobyrc" sourcefile="pst90s/d_zn.cpp">
+		<description>RC De Go (V2.03J 1999/05/22 19:29)</description>
+		<year>1999</year>
+		<manufacturer>Taito</manufacturer>
+		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7"/>
+		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1"/>
+		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3"/>
+		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236"/>
+		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30"/>
+		<rom name="f35-01_m27c800.bin" merge="f35-01_m27c800.bin" size="1048576" crc="6225ec11"/>
+		<rom name="f35-01_m27c800_modbios_mb-2009_dump_by_aje_fr.bin" merge="f35-01_m27c800_modbios_mb-2009_dump_by_aje_fr.bin" size="1048576" crc="6367aedf"/>
+		<rom name="f35-01_m27c800_modbios_mb-2011.bin" merge="f35-01_m27c800_modbios_mb-2011.bin" size="1048576" crc="f98ae118"/>
+		<disk name="rcdego" sha1="9e177f2a3954cfea0c8c5a288e116324d10f5dd1" />
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
 	</game>
 	<game name="reactor" sourcefile="pre90s/d_qbert.cpp">
 		<description>Reactor</description>
