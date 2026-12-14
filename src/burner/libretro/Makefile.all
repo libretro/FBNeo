@@ -82,7 +82,7 @@ BURN_BLACKLIST += $(ADSP2100_CPU_DIR)/2100ops.c \
 	$(ATARI_DIR)/WHATSNEW.txt.cpp
 
 ifeq ($(USE_CYCLONE), 1)
-	FBNEO_DEFINES		+= -DUSE_CYCLONE
+	FBNEO_DEFINES	+= -DUSE_CYCLONE
 	INCLUDE_DIRS	+= $(FBNEO_CPU_DIR)/cyclone
 	SOURCES_S		+= $(FBNEO_CPU_DIR)/cyclone/Cyclone.S
 	BURN_BLACKLIST	+= $(FBNEO_CPU_DIR)/m68000_intf.cpp
@@ -112,6 +112,11 @@ SOURCES_CXX += $(FBNEO_BURN_DIR)/burn_bitmap.cpp \
 	$(FBNEO_BURNER_DIR)/cdlist.cpp
 
 FBNEO_SRC_DIRS := $(FBNEO_CPU_DIRS) $(FBNEO_BURN_DIRS)
+
+ifeq ($(ENABLE_RECOMPILER_FRAMEWORK), 1)
+	FBNEO_SRC_DIRS += $(FBNEO_DRC_DIRS)
+	FBNEO_DEFINES += -DENABLE_RECOMPILER_FRAMEWORK -DMIPS3_FBDRC
+endif
 
 SOURCES_C   += $(filter-out $(BURN_BLACKLIST),$(foreach dir,$(FBNEO_SRC_DIRS),$(wildcard $(dir)/*.c)))
 SOURCES_CXX += $(filter-out $(BURN_BLACKLIST),$(foreach dir,$(FBNEO_SRC_DIRS),$(wildcard $(dir)/*.cpp)))

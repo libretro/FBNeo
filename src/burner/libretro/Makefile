@@ -6,14 +6,13 @@ HAVE_GRIFFIN = 0
 FASTCALL = 0
 # fastmath should improve performance with every arch, and there is no known issue with fbneo
 FASTMATH = 1
+ENABLE_RECOMPILER_FRAMEWORK = 1
 USE_SPEEDHACKS = 1
 EXTERNAL_ZLIB = 0
 INCLUDE_7Z_SUPPORT = 1
 INCLUDE_CHD_SUPPORT = 1
 # it seems libretro chd implementation won't work with this core
 CHD_LIBRETRO = 0
-# enable x86_64 dynarec used in killer instinct
-USE_X64_DRC = 0
 AUTOGEN_DATS = 0
 HAVE_NEON = 0
 USE_EXPERIMENTAL_FLAGS = 0

@@ -413,6 +413,22 @@ static struct retro_core_option_v2_definition var_fbneo_cyclone = {
 	"disabled"
 };
 #endif
+#ifdef ENABLE_RECOMPILER_FRAMEWORK
+static struct retro_core_option_v2_definition var_fbneo_recompiler_framework = {
+	"fbneo-recompiler-framework",
+	"Enable recompiler framework",
+	NULL,
+	"Enable dynarec(s) when available. Not as thoroughly tested as interpreters.",
+	NULL,
+	NULL,
+	{
+		{ "disabled", NULL },
+		{ "enabled",  NULL },
+		{ NULL,       NULL },
+	},
+	"disabled"
+};
+#endif
 
 #ifdef BUILD_NEOGEO
 // Neo Geo core options
@@ -968,6 +984,13 @@ void set_environment()
 	var_fbneo_cyclone.desc = RETRO_CYCLONE_CAT_DESC;
 	var_fbneo_cyclone.info = RETRO_CYCLONE_CAT_INFO;
 	vars_systems.push_back(&var_fbneo_cyclone);
+#endif
+
+#ifdef ENABLE_RECOMPILER_FRAMEWORK
+	var_fbneo_recompiler_framework.desc = RETRO_RECOMPILER_FRAMEWORK_CAT_DESC;
+	var_fbneo_recompiler_framework.info = RETRO_RECOMPILER_FRAMEWORK_CAT_INFO;
+	vars_systems.push_back(&var_fbneo_recompiler_framework);
+//	bBurnUseRecompiler = true;
 #endif
 
 	if (pgi_diag)
@@ -2032,6 +2055,17 @@ void check_variables(void)
 			bCycloneEnabled = true;
 		else if (strcmp(var.value, "disabled") == 0)
 			bCycloneEnabled = false;
+	}
+#endif
+
+#ifdef ENABLE_RECOMPILER_FRAMEWORK
+	var.key = var_fbneo_recompiler_framework.key;
+	if (environ_cb(RETRO_ENVIRONMENT_GET_VARIABLE, &var) && var.value)
+	{
+		if (     strcmp(var.value, "enabled" ) == 0)
+			bBurnUseRecompiler = true;
+		else if (strcmp(var.value, "disabled") == 0)
+			bBurnUseRecompiler = false;
 	}
 #endif
 

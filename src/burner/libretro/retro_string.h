@@ -1,7 +1,7 @@
 #ifndef __RETRO_STRING__
 #define __RETRO_STRING__
 
-#define NUM_STRING	171
+#define NUM_STRING	173
 
 extern const char* pSelLangStr[NUM_STRING];
 
@@ -165,6 +165,8 @@ void set_multi_language_strings();
 #define RETRO_PGM2_MEMORY_CARD_SLOT_DESC	pSelLangStr[167]
 #define RETRO_PGM2_MEMORY_CARD_SLOT_INFO_1	pSelLangStr[168]
 #define RETRO_PGM2_MEMORY_CARD_SLOT_INFO_2	pSelLangStr[169]
+#define RETRO_RECOMPILER_FRAMEWORK_CAT_DESC	pSelLangStr[171]
+#define RETRO_RECOMPILER_FRAMEWORK_CAT_INFO	pSelLangStr[172]
 
 /* UGUI */
 #define RETRO_ERROR_MESSAGES_00				pSelLangStr[ 59]
