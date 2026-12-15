@@ -2025,7 +2025,7 @@ static INT32 GameInpSpecialOne(struct GameInp* pgi, INT32 nPlayer, char* szb, ch
 	}
 
 	// Handle psx
-	if ((nHardwareCode & HARDWARE_PUBLIC_MASK) == HARDWARE_SONY_PSX) {
+	if ((nHardwareCode & HARDWARE_PUBLIC_MASK) == HARDWARE_SONY_PSX_CONSOLE) {
 		if (strcmp("Square", description) == 0) {
 			GameInpDigital2RetroInpKey(pgi, nPlayer, RETRO_DEVICE_ID_JOYPAD_Y, description);
 		}

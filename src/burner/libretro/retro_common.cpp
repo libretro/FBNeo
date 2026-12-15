@@ -990,7 +990,6 @@ void set_environment()
 	var_fbneo_recompiler_framework.desc = RETRO_RECOMPILER_FRAMEWORK_CAT_DESC;
 	var_fbneo_recompiler_framework.info = RETRO_RECOMPILER_FRAMEWORK_CAT_INFO;
 	vars_systems.push_back(&var_fbneo_recompiler_framework);
-//	bBurnUseRecompiler = true;
 #endif
 
 	if (pgi_diag)

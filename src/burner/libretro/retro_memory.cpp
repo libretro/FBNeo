@@ -167,6 +167,14 @@ static int StateGetMainRamAcb(BurnArea *pba)
 				bMainRamFound = true;
 			}
 			return 0;
+		case HARDWARE_SONY_PSX_CONSOLE:
+		case HARDWARE_SONY_PSX_ARCADE:
+			if ((strcmp(pba->szName, "PSX RAM") == 0)) {
+				pMainRamData = pba->Data;
+				nMainRamSize = pba->nLen;
+				bMainRamFound = true;
+			}
+			return 0;
 		default:
 			// For all other systems (?), main ram seems to be identified by either "All Ram" or "All RAM"
 			if ((strcmp(pba->szName, "All Ram") == 0) || (strcmp(pba->szName, "All RAM") == 0)) {
