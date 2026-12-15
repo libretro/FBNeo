@@ -55360,7 +55360,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnSpecSoniczx,			// Sonic ZX Boriel Adventure (128K) (HB)
 	&BurnDrvsms_sonicedu,		// Sonic's Edusoft (Prototype)
 	&BurnDrvsms_sonikgemdash,	// Sonik Gem Dash (HB)
-	&BurnDrvPsx,				// Sony PlayStation [System - media selected separately, NOT WORKING]
+	&BurnDrvPsx,				// Sony PlayStation
 	&BurnSpecSootysweep,		// Sooty & Sweep (48K)
 	&BurnSpecsophia,			// Sophia (128K) (HB)
 	&BurnSpecsophia2,			// Sophia II (128K) (HB)
