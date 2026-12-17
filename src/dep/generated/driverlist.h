@@ -17124,6 +17124,7 @@ DRV		BurnDrvsnes_Mkma17;
 DRV		BurnDrvsnes_Mkmg2000;
 DRV		BurnDrvMkplus;
 DRV		BurnDrvmd_mkr;
+DRV		BurnDrvMk3trlgy;
 DRV		BurnDrvMortalr;
 DRV		BurnDrvMosaicf2;
 DRV		BurnDrvMosaica;
@@ -30720,6 +30721,8 @@ DRV		BurnDrvCpsXmcotaj2;
 DRV		BurnDrvCpsXmcotaj1;
 DRV		BurnDrvCpsXmcotaj;
 DRV		BurnDrvCpsXmcotau;
+DRV		BurnDrvCpsXmcotarej;
+DRV		BurnDrvCpsXmcotare;
 DRV		BurnDrvgg_xmengl;
 DRV		BurnDrvgg_xmenglp1;
 DRV		BurnDrvgg_xmenmojo;
@@ -46989,8 +46992,8 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvCpsMshj,			// Marvel Super Heroes (Japan 951117)
 	&BurnDrvCpsMshud,			// Marvel Super Heroes (USA 951024 Phoenix Edition) (bootleg)
 	&BurnDrvCpsMshu,			// Marvel Super Heroes (USA 951024)
-	&BurnDrvCpsMshexj,			// Marvel Super Heroes EX (Hack, Japan RC2)
-	&BurnDrvCpsMshex,			// Marvel Super Heroes EX (Hack, USA RC2)
+	&BurnDrvCpsMshexj,			// Marvel Super Heroes EX (Hack, Japan RC3)
+	&BurnDrvCpsMshex,			// Marvel Super Heroes EX (Hack, USA RC3)
 	&BurnDrvCpsMshvsfa1,		// Marvel Super Heroes Vs. Street Fighter (Asia 970620)
 	&BurnDrvCpsMshvsfa,			// Marvel Super Heroes Vs. Street Fighter (Asia 970625)
 	&BurnDrvCpsMshvsfbh,		// Marvel Super Heroes Vs. Street Fighter (Boss Hack)
@@ -47009,8 +47012,8 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvCpsMshvsfu,			// Marvel Super Heroes Vs. Street Fighter (USA 970827)
 	&BurnDrvsnes_Mshvsf,		// Marvel Super Heroes vs. Street Fighter (USA) (Unl)
 	&BurnDrvCpsMshvsfre,		// Marvel Super Heroes Vs. Street Fighter (USA, Restoration RC1)
-	&BurnDrvCpsMshvsfexj,		// Marvel Super Heroes Vs. Street Fighter EX (Hack, Japan RC7)
-	&BurnDrvCpsMshvsfex,		// Marvel Super Heroes Vs. Street Fighter EX (Hack, USA RC7)
+	&BurnDrvCpsMshvsfexj,		// Marvel Super Heroes Vs. Street Fighter EX (Hack, Japan RC8)
+	&BurnDrvCpsMshvsfex,		// Marvel Super Heroes Vs. Street Fighter EX (Hack, USA RC8)
 	&BurnDrvsnes_Mshwargemse,	// Marvel Super Heroes: War of the Gems (Euro)
 	&BurnDrvsnes_Mshwargemsj,	// Marvel Super Heroes: War of the Gems (Japan)
 	&BurnDrvsnes_Mshwargems,	// Marvel Super Heroes: War of the Gems (USA)
@@ -48509,6 +48512,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvsnes_Mkmg2000,		// Mortal Kombat Mythologies - Gold 2000 (USA) (Unl)
 	&BurnDrvMkplus,				// Mortal Kombat Plus (Hack, BUILD 5.0.0741)
 	&BurnDrvmd_mkr,				// Mortal Kombat Revelations (Hack)
+	&BurnDrvMk3trlgy,			// Mortal Kombat Trilogy (Hack, Backport RC1)
 	&BurnDrvMortalr,			// Mortal Race
 	&BurnDrvMosaicf2,			// Mosaic (F2 System)
 	&BurnDrvMosaica,			// Mosaic (Fuuki)
@@ -56469,9 +56473,9 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvCpsSfa3ud,			// Street Fighter Alpha 3 (USA 980904 Phoenix Edition) (bootleg)
 	&BurnDrvCpsSfa3u,			// Street Fighter Alpha 3 (USA 980904)
 	&BurnDrvgba_sfa3u,			// Street Fighter Alpha 3 (USA)
-	&BurnDrvCpsSfa3max,			// Street Fighter Alpha 3 MAX (Hack, USA RC2)
-	&BurnDrvCpsSfa3re,			// Street Fighter Alpha 3 Restoration (Hack, USA RC7)
-	&BurnDrvCpsSfa3up,			// Street Fighter Alpha 3 Upper (Hack, USA RC5)
+	&BurnDrvCpsSfa3max,			// Street Fighter Alpha 3 MAX (Hack, USA RC3)
+	&BurnDrvCpsSfa3re,			// Street Fighter Alpha 3 Restoration (Hack, USA RC8)
+	&BurnDrvCpsSfa3up,			// Street Fighter Alpha 3 Upper (Hack, USA RC6)
 	&BurnDrvCpsSfa3ce,			// Street Fighter Alpha 3: Challenger's Edition
 	&BurnDrvCpsSfa3xl,			// Street Fighter Alpha 3: Xiang Long Edition (Hack by pipi899, Ver.2009-05-10)
 	&BurnDrvCpsSfaex,			// Street Fighter Alpha EX: Warriors' Dreams (Hack, USA RC5)
@@ -56769,11 +56773,11 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvCpsSfz3jr2,			// Street Fighter Zero 3 (Japan 980629)
 	&BurnDrvCpsSfz3jr1,			// Street Fighter Zero 3 (Japan 980727)
 	&BurnDrvCpsSfz3j,			// Street Fighter Zero 3 (Japan 980904)
-	&BurnDrvCpsSfz3dup,			// Street Fighter Zero 3 Double Upper (Hack, Japan RC2)
+	&BurnDrvCpsSfz3dup,			// Street Fighter Zero 3 Double Upper (Hack, Japan RC3)
 	&BurnDrvCpsSfz3mix13,		// Street Fighter Zero 3 Mix v0.13
 	&BurnDrvCpsSfz3mix,			// Street Fighter Zero 3 Mix v0.32
-	&BurnDrvCpsSfz3rej,			// Street Fighter Zero 3 Restoration (Hack, Japan RC7)
-	&BurnDrvCpsSfz3up,			// Street Fighter Zero 3 Upper (Hack, Japan RC5)
+	&BurnDrvCpsSfz3rej,			// Street Fighter Zero 3 Restoration (Hack, Japan RC8)
+	&BurnDrvCpsSfz3up,			// Street Fighter Zero 3 Upper (Hack, Japan RC6)
 	&BurnDrvgba_sfa3j,			// Street Fighter Zero 3 Upper (Japan)
 	&BurnDrvCpsSfz3te,			// Street Fighter Zero 3: Training Edition v1.2 (Japan 980629)
 	&BurnDrvCpsSfzexa,			// Street Fighter Zero EX (Hack, Asia RC5)
@@ -62086,8 +62090,8 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvCpsXmvsf6p,			// X-Men Vs. Street Fighter 3v3 + DHC (Hack, v1.1.0, 6 players)
 	&BurnDrvCpsXmvsf6pw,		// X-Men Vs. Street Fighter 3v3 + DHC (Hack, v1.1.0, 6 players, wide)
 	&BurnDrvCpsXmvsf3v3w,		// X-Men Vs. Street Fighter 3v3 + DHC (Hack, v1.1.0, wide)
-	&BurnDrvCpsXmvsfexj,		// X-Men Vs. Street Fighter EX (Hack, Japan RC2)
-	&BurnDrvCpsXmvsfex,			// X-Men Vs. Street Fighter EX (Hack, USA RC2)
+	&BurnDrvCpsXmvsfexj,		// X-Men Vs. Street Fighter EX (Hack, Japan RC3)
+	&BurnDrvCpsXmvsfex,			// X-Men Vs. Street Fighter EX (Hack, USA RC3)
 	&BurnDrvCpsXmcotaar2,		// X-Men: Children of the Atom (Asia 941217)
 	&BurnDrvCpsXmcotaar1,		// X-Men: Children of the Atom (Asia 941219)
 	&BurnDrvCpsXmcotaa,			// X-Men: Children of the Atom (Asia 950105)
@@ -62105,6 +62109,8 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvCpsXmcotaj1,		// X-Men: Children of the Atom (Japan 941222)
 	&BurnDrvCpsXmcotaj,			// X-Men: Children of the Atom (Japan 950105)
 	&BurnDrvCpsXmcotau,			// X-Men: Children of the Atom (USA 950105)
+	&BurnDrvCpsXmcotarej,		// X-Men: Children of the Atom Restoration (Hack, Japan RC1)
+	&BurnDrvCpsXmcotare,		// X-Men: Children of the Atom Restoration (Hack, USA RC1)
 	&BurnDrvgg_xmengl,			// X-Men: Gamemaster's Legacy (Euro, USA)
 	&BurnDrvgg_xmenglp1,		// X-Men: Gamemaster's Legacy (Prototype)
 	&BurnDrvgg_xmenmojo,		// X-Men: Mojo World (Euro, USA)
@@ -79798,6 +79804,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "snes_mkmg2000", "snes/d_snes.cpp"},
 	{ "mkplus", "midway/d_tunit.cpp"},
 	{ "md_mkr", "megadrive/d_megadrive.cpp"},
+	{ "mk3trlgy", "midway/d_wunit.cpp"},
 	{ "mortalr", "pst90s/d_mwarr.cpp"},
 	{ "mosaicf2", "pst90s/d_f-32.cpp"},
 	{ "mosaica", "pst90s/d_mosaic.cpp"},
@@ -93292,6 +93299,8 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "xmcotaj1", "capcom/d_cps2.cpp"},
 	{ "xmcotaj", "capcom/d_cps2.cpp"},
 	{ "xmcotau", "capcom/d_cps2.cpp"},
+	{ "xmcotarej", "capcom/d_cps2.cpp"},
+	{ "xmcotare", "capcom/d_cps2.cpp"},
 	{ "gg_xmengl", "sms/d_sms.cpp"},
 	{ "gg_xmenglp1", "sms/d_sms.cpp"},
 	{ "gg_xmenmojo", "sms/d_sms.cpp"},
