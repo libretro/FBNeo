@@ -122,6 +122,7 @@ HTREEITEM hFilterPacman				= NULL;
 HTREEITEM hFilterPgm				= NULL;
 HTREEITEM hFilterPgm2				= NULL;
 HTREEITEM hFilterPsikyo				= NULL;
+HTREEITEM hFilterPsx				= NULL;
 HTREEITEM hFilterSega				= NULL;
 HTREEITEM hFilterSeta				= NULL;
 HTREEITEM hFilterTaito				= NULL;
@@ -302,8 +303,10 @@ static UINT64 AstroHValue			= (UINT64)HARDWARE_ASTROHOME >> 24;
 static UINT64 MASKASTROHOME			= (UINT64)1 << AstroHValue;
 static UINT64 Atari2600Value			= (UINT64)HARDWARE_ATARI2600 >> 24;
 static UINT64 MASKATARI2600			= (UINT64)1 << Atari2600Value;
+static UINT64 PsxValue				= (UINT64)HARDWARE_SONY_PSX_ARCADE >> 24;
+static UINT64 MASKPSX				= (UINT64)1 << PsxValue;
 
-static UINT64 MASKALL				= ((UINT64)MASKCAPMISC | MASKCAVE | MASKCPS | MASKCPS2 | MASKCPS3 | MASKDATAEAST | MASKGALAXIAN | MASKIREM | MASKKANEKO | MASKKONAMI | MASKNEOGEO | MASKPACMAN | MASKPGM | MASKPGM2 | MASKPSIKYO | MASKSEGA | MASKSETA | MASKTAITO | MASKTECHNOS | MASKTOAPLAN | MASKMISCPRE90S | MASKMISCPOST90S | MASKMEGADRIVE | MASKPCENGINE | MASKSMS | MASKGG | MASKSG1000 | MASKCOLECO | MASKMSX | MASKSPECTRUM | MASKMIDWAY | MASKNES | MASKFDS | MASKSNES | MASKNGP | MASKCHANNELF | MASKASTROHOME | MASKGBA | MASKATARI2600 );
+static UINT64 MASKALL				= ((UINT64)MASKCAPMISC | MASKCAVE | MASKCPS | MASKCPS2 | MASKCPS3 | MASKDATAEAST | MASKGALAXIAN | MASKIREM | MASKKANEKO | MASKKONAMI | MASKNEOGEO | MASKPACMAN | MASKPGM | MASKPGM2 | MASKPSIKYO | MASKSEGA | MASKSETA | MASKTAITO | MASKTECHNOS | MASKTOAPLAN | MASKMISCPRE90S | MASKMISCPOST90S | MASKMEGADRIVE | MASKPCENGINE | MASKSMS | MASKGG | MASKSG1000 | MASKCOLECO | MASKMSX | MASKSPECTRUM | MASKMIDWAY | MASKNES | MASKFDS | MASKSNES | MASKNGP | MASKCHANNELF | MASKASTROHOME | MASKGBA | MASKATARI2600 | MASKPSX );
 
 #define SEARCHSUBDIRS			(1 << 26)
 #define UNAVAILABLE				(1 << 27)
@@ -324,7 +327,7 @@ static UINT64 MASKALL				= ((UINT64)MASKCAPMISC | MASKCAVE | MASKCPS | MASKCPS2 
 
 // Hardware quick-select buttons (Arcade / Console / Preset 1 / Preset 2)
 // note: if new hardware is added to MASKALL, add it to one of these as well!
-#define MASKARCADE				(MASKCAPGRP | MASKCAVE | MASKDATAEAST | MASKGALAXIAN | MASKIREM | MASKKANEKO | MASKKONAMI | MASKMIDWAY | MASKNEOGEO | MASKPACMAN | MASKPGM | MASKPGM2 | MASKPSIKYO | MASKSEGA | MASKSETA | MASKTAITO | MASKTECHNOS | MASKTOAPLAN | MASKMISCPRE90S | MASKMISCPOST90S)
+#define MASKARCADE				(MASKCAPGRP | MASKCAVE | MASKDATAEAST | MASKGALAXIAN | MASKIREM | MASKKANEKO | MASKKONAMI | MASKMIDWAY | MASKNEOGEO | MASKPACMAN | MASKPGM | MASKPGM2 | MASKPSIKYO | MASKSEGA | MASKSETA | MASKTAITO | MASKTECHNOS | MASKTOAPLAN | MASKMISCPRE90S | MASKMISCPOST90S | MASKPSX)
 #define MASKCONSOLE				(MASKMEGADRIVE | MASKPCENGINE | MASKSMS | MASKGG | MASKSG1000 | MASKCOLECO | MASKMSX | MASKSPECTRUM | MASKNES | MASKFDS | MASKSNES | MASKGBA | MASKNGP | MASKCHANNELF | MASKASTROHOME | MASKATARI2600)
 
 UINT64 nLoadMenuShowX			= 0; // hardware etc
@@ -1643,6 +1646,7 @@ static void CreateFilters()
 	_TVCreateFiltersA(hHardware		, IDS_SEL_PGM			, hFilterPgm			, nLoadMenuShowX & MASKPGM							);
 	_TVCreateFiltersA(hHardware		, IDS_SEL_PGM2			, hFilterPgm2			, nLoadMenuShowX & MASKPGM2							);
 	_TVCreateFiltersA(hHardware		, IDS_SEL_PSIKYO		, hFilterPsikyo			, nLoadMenuShowX & MASKPSIKYO						);
+	_TVCreateFiltersA(hHardware		, IDS_SEL_PSX			, hFilterPsx			, nLoadMenuShowX & MASKPSX							);
 
 	_TVCreateFiltersD(hHardware		, IDS_SEL_SEGA_GRP		, hFilterSegaGrp				, nLoadMenuShowX & MASKSEGAGRP				);
 
@@ -2213,6 +2217,7 @@ static void SetHardwareFilter(UINT64 nHidden, bool bSegaGrpChecked = false)
 		{ hFilterPgm,         MASKPGM },
 		{ hFilterPgm2,        MASKPGM2 },
 		{ hFilterPsikyo,      MASKPSIKYO },
+		{ hFilterPsx,         MASKPSX },
 		{ hFilterSg1000,      MASKSG1000 },
 		{ hFilterSms,         MASKSMS },
 		{ hFilterMegadrive,   MASKMEGADRIVE },
@@ -2696,6 +2701,7 @@ static INT_PTR CALLBACK DialogProc(HWND hDlg, UINT Msg, WPARAM wParam, LPARAM lP
 				_TreeView_SetCheckState(hFilterList, hFilterPgm, FALSE);
 				_TreeView_SetCheckState(hFilterList, hFilterPgm2, FALSE);
 				_TreeView_SetCheckState(hFilterList, hFilterPsikyo, FALSE);
+				_TreeView_SetCheckState(hFilterList, hFilterPsx, FALSE);
 				_TreeView_SetCheckState(hFilterList, hFilterSega, FALSE);
 				_TreeView_SetCheckState(hFilterList, hFilterSeta, FALSE);
 				_TreeView_SetCheckState(hFilterList, hFilterTaito, FALSE);
@@ -2742,6 +2748,7 @@ static INT_PTR CALLBACK DialogProc(HWND hDlg, UINT Msg, WPARAM wParam, LPARAM lP
 				_TreeView_SetCheckState(hFilterList, hFilterPgm, TRUE);
 				_TreeView_SetCheckState(hFilterList, hFilterPgm2, TRUE);
 				_TreeView_SetCheckState(hFilterList, hFilterPsikyo, TRUE);
+				_TreeView_SetCheckState(hFilterList, hFilterPsx, TRUE);
 				_TreeView_SetCheckState(hFilterList, hFilterSega, TRUE);
 				_TreeView_SetCheckState(hFilterList, hFilterSeta, TRUE);
 				_TreeView_SetCheckState(hFilterList, hFilterTaito, TRUE);
@@ -2994,6 +3001,7 @@ static INT_PTR CALLBACK DialogProc(HWND hDlg, UINT Msg, WPARAM wParam, LPARAM lP
 		if (hItemChanged == hFilterPgm)				_ToggleGameListing(nLoadMenuShowX, MASKPGM);
 		if (hItemChanged == hFilterPgm2)			_ToggleGameListing(nLoadMenuShowX, MASKPGM2);
 		if (hItemChanged == hFilterPsikyo)			_ToggleGameListing(nLoadMenuShowX, MASKPSIKYO);
+		if (hItemChanged == hFilterPsx)				_ToggleGameListing(nLoadMenuShowX, MASKPSX);
 		if (hItemChanged == hFilterSega)			_ToggleGameListing(nLoadMenuShowX, MASKSEGA);
 		if (hItemChanged == hFilterSeta)			_ToggleGameListing(nLoadMenuShowX, MASKSETA);
 		if (hItemChanged == hFilterTaito)			_ToggleGameListing(nLoadMenuShowX, MASKTAITO);
