@@ -395,9 +395,9 @@ void retro_set_environment(retro_environment_t cb)
 #if HAS_CDEMU
 	static const struct retro_subsystem_rom_info subsystem_iso[] = {
 #ifdef INCLUDE_CHD_SUPPORT
-		{ "Iso", "ccd|cue|chd",    true, true, true, NULL, 0 },
+		{ "Iso", "ccd|cue|chd|m3u", true, true, true, NULL, 0 },
 #else
-		{ "Iso", "ccd|cue",        true, true, true, NULL, 0 },
+		{ "Iso", "ccd|cue|m3u",     true, true, true, NULL, 0 },
 #endif
 	};
 #endif
