@@ -165,6 +165,7 @@ else ifneq (,$(findstring ios,$(platform)))
 	fpic := -fPIC
 	SHARED := -dynamiclib
 	HAVE_NEON = 1
+	ENABLE_RECOMPILER_FRAMEWORK = 0
 	#USE_CYCLONE = 1
 	ifeq ($(IOSSDK),)
 		IOSSDK := $(shell xcodebuild -version -sdk iphoneos Path)
@@ -202,6 +203,7 @@ else ifeq ($(platform), tvos-arm64)
 	CXXFLAGS += -DIOS9
 	CC = cc -arch arm64 -isysroot $(IOSSDK)
 	CXX = c++ -arch arm64 -isysroot $(IOSSDK)
+	ENABLE_RECOMPILER_FRAMEWORK = 0
 
 # Theos iOS
 else ifeq ($(platform), theos_ios)
@@ -261,6 +263,7 @@ else ifeq ($(platform), vita)
 	EXTERNAL_ZLIB = 0
 	STATIC_LINKING = 1
 	USE_CYCLONE = 1
+	ENABLE_RECOMPILER_FRAMEWORK = 0
 
 # CTR (3DS)
 else ifeq ($(platform), ctr)
@@ -314,6 +317,7 @@ else ifeq ($(platform), libnx)
 	# 2021-05-18 : disabling 7z again for libnx, it seems the lib version linked to RA is old
 	INCLUDE_7Z_SUPPORT = 1
 	ENDIANNESS_DEFINES := -DLSB_FIRST
+	ENABLE_RECOMPILER_FRAMEWORK = 0
 
 # Nintendo Switch 2 (libounce)
 else ifeq ($(platform), libounce)
@@ -328,6 +332,7 @@ else ifeq ($(platform), libounce)
 	CXXFLAGS := $(CFLAGS) -fno-rtti
 	LDFLAGS := -specs=$(SWITCH2_SHARED_SPECS) $(SWITCH2_SHARED_ARCH) $(SWITCH2_SHARED_LIBPATHS) -Wl,-Bsymbolic -Wl,--allow-multiple-definition
 	LIBS := -lm
+	ENABLE_RECOMPILER_FRAMEWORK = 0
 
 # Funkey S
 else ifeq ($(platform), funkey)
@@ -431,6 +436,7 @@ else ifeq ($(platform), emscripten)
 	EXTERNAL_ZLIB = 1
 	STATIC_LINKING = 1
 	FASTMATH = 0
+	ENABLE_RECOMPILER_FRAMEWORK = 0
 
 # Windows MSVC 2017 all architectures
 else ifneq (,$(findstring windows_msvc2017,$(platform)))
