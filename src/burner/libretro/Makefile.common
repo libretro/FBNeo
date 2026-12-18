@@ -390,6 +390,7 @@ SOURCES_CXX += $(LIBRETRO_DIR)/libretro.cpp \
 	$(LIBRETRO_DIR)/retro_input.cpp \
 	$(LIBRETRO_DIR)/retro_memory.cpp \
 	$(LIBRETRO_DIR)/retro_string.cpp \
+	$(LIBRETRO_DIR)/retro_video_views.cpp \
 	$(LIBRETRO_DIR)/ips_manager.cpp \
 	$(LIBRETRO_DIR)/romdata.cpp \
 	$(LIBRETRO_DIR)/retro_pgm2_cards.cpp

@@ -12,6 +12,7 @@
 #include "retro_input.h"
 #include "retro_memory.h"
 #include "ugui_tools.h"
+#include "retro_video_views.h"
 #ifdef BUILD_PGM2
 #include "retro_pgm2_cards.h"
 #endif
@@ -93,6 +94,10 @@ static int16_t *pAudBuffer           = NULL;
 static char text_missing_files[2048] = "";
 static bool bCDEmuStarted            = false;
 static bool bBurnDrvInitCalled       = false;
+static bool bArtworkLayered          = false;
+static bool bArtworkReloading        = false;
+static bool bArtworkRedraw           = false;	// the compositing mode changed, and no drawn frame was shown since
+static bool bArtworkReloadDropped    = false;
 static bool bRomdataStarting         = false;
 
 // Frameskipping v2 Support
@@ -1429,15 +1434,97 @@ static void VideoBufferInit()
 		memset(pVidImage, 0, nSize);
 }
 
+// layers the frontend can't place go back to the core's composite before anything is sized for them
+static bool ArtworkSetLayered(bool bWant)
+{
+	if (!BurnArtworkSetLayered(bWant ? 1 : 0))
+		return false;
+	if (VideoViewsLayersFit())
+		return true;
+	BurnArtworkSetLayered(0);
+	return false;
+}
+
+// the frame size differs between frontend and core compositing: resize the buffer before drawing
+static void ArtworkLayeredUpdate()
+{
+	// the frontend still has the layered geometry from before the reload
+	bool bResize = bArtworkReloadDropped;
+	bArtworkReloadDropped = false;
+
+	if (BurnArtworkActive()) {
+		bool bWant = VideoViewsWantLayered();
+		if (bWant != bArtworkLayered && ArtworkSetLayered(bWant) == bWant) {
+			bArtworkLayered = bWant;
+			HandleMessage(RETRO_LOG_INFO, "[FBNeo] Artwork composited by the %s\n", bArtworkLayered ? "frontend (video_views)" : "core");
+			bResize = true;
+		}
+	}
+
+	if (!bResize)
+		return;
+
+	Reinitialise();
+	VideoBufferInit();
+	bVidImageNeedRealloc = false;
+	bArtworkRedraw = true;
+}
+
+// video_views calls are only allowed from retro_load_game() and retro_run(), so no clear here
+static void ArtworkLayeredExit()
+{
+	BurnArtworkSetLayered(0);
+	bArtworkLayered = false;
+	bArtworkReloadDropped = false;
+	bArtworkRedraw = false;
+	VideoViewsReset();
+}
+
+// the content stays loaded across a reload, and so does the frontend's map: the next retro_run()
+// sends a new one or takes it down. The reload starts in the core's composite at its own frame
+// size, so if layered mode doesn't come back, that retro_run() sends the geometry
+static void ArtworkLayeredReload()
+{
+	BurnArtworkSetLayered(0);
+	if (bArtworkLayered)
+		bArtworkReloadDropped = true;
+	bArtworkLayered = false;
+	bArtworkReloading = true;
+	VideoViewsForgetImages();
+}
+
+// while layered, BurnDrvGetAspect() is the layout's aspect, not the game screen's
+static float ArtworkGameAspect(INT32 nAspectX, INT32 nAspectY)
+{
+	BurnArtworkLayers Layers;
+	if (!BurnArtworkGetLayers(&Layers))
+		return 0.0f;
+	return VideoViewsGameAspect(&Layers, nAspectX, nAspectY, (BurnDrvGetFlags() & BDF_ORIENTATION_VERTICAL) != 0);
+}
+
+// the view's aspect is in the frame's orientation, which is the driver's
+static float ArtworkViewAspect()
+{
+	INT32 nAspectX, nAspectY;
+	BurnDrvGetAspect(&nAspectX, &nAspectY);
+	float fAspect = ArtworkGameAspect(nAspectX, nAspectY);
+	if ((BurnDrvGetFlags() & BDF_ORIENTATION_VERTICAL) && fAspect > 0.0f)
+		fAspect = 1.0f / fAspect;
+	return fAspect;
+}
+
 void retro_run()
 {
 	bool bEnableVideo  = true;
 	bool bEmulateAudio = true;
 	bool bPresentAudio = true;
+	bool bShowVideo    = true;	// false in run-ahead's hidden runs, even when they have to draw
 
 	if (gui_show && nGameWidth > 0 && nGameHeight > 0)
 	{
 		gui_draw();
+		// a reload that failed in retro_reset() can leave the game's artwork map up
+		VideoViewsClear();
 		video_cb(gui_get_framebuffer(), nGameWidth, nGameHeight, nGameWidth * sizeof(unsigned));
 		audio_batch_cb(pAudBuffer, nBurnSoundLen);
 		// Some users are having trouble leaving the error screen due to configuration (?)
@@ -1455,7 +1542,8 @@ void retro_run()
 	{
 		// Video is required when "Enable Video" bit is set
 		// or the game has the BDF_RUNAHEAD_DRAWSYNC flag
-		bEnableVideo = (nAudioVideoEnable & 1) || (BurnDrvGetFlags() & BDF_RUNAHEAD_DRAWSYNC);
+		bShowVideo   = (nAudioVideoEnable & 1);
+		bEnableVideo = bShowVideo || (BurnDrvGetFlags() & BDF_RUNAHEAD_DRAWSYNC);
 #if 0
 		// It needs to be set in a runahead context for the "runahead" frame (in single instance, it should be the frame that run the video, not sure about 2-instances)
 		// but retroarch will only tell us if video is required or not (which will always be true in a non-runahead context), it won't tell if runahead is enabled
@@ -1489,6 +1577,8 @@ void retro_run()
 
 	bool bSkipFrame = false;
 
+	ArtworkLayeredUpdate();
+
 	InputMake();
 
 	// Check whether current frame should be skipped
@@ -1514,6 +1604,11 @@ void retro_run()
 	}
 	else if (!bLibretroSupportsAudioBuffStatus || nFrameskipType == 1)
 		bSkipFrame = !(nCurrentFrame % nFrameskip == 0);
+
+	// a skipped frame repeats the last one, which was drawn for the other compositing mode. Run-ahead
+	// can change modes in a hidden run, so this holds until a drawn frame is shown
+	if (bArtworkRedraw && bShowVideo)
+		bSkipFrame = false;
 
 	// if frameskip settings have changed, update frontend audio latency
 	if (bUpdateAudioLatency)
@@ -1557,6 +1652,13 @@ void retro_run()
 		pBurnDraw = NULL;
 	}
 
+	if (bArtworkLayered)
+		VideoViewsSubmit(nGameWidth, nGameHeight, ArtworkViewAspect());
+	else
+		VideoViewsClear();
+
+	if (bShowVideo && pBurnDraw != NULL)
+		bArtworkRedraw = false;
 	video_cb(pBurnDraw, nGameWidth, nGameHeight, nBurnPitch);
 
 	bool updated = false;
@@ -1598,10 +1700,13 @@ void retro_cheat_set(unsigned, bool, const char *) {}
 void retro_get_system_av_info(struct retro_system_av_info *info)
 {
 	int game_aspect_x, game_aspect_y;
+	float fLayeredAspect = 0.0f;
 	bVidImageNeedRealloc = true;
 	if (nBurnDrvActive != ~0U)
 	{
 		BurnDrvGetAspect(&game_aspect_x, &game_aspect_y);
+		if (bArtworkLayered)
+			fLayeredAspect = ArtworkGameAspect(game_aspect_x, game_aspect_y);
 #if 0
 		// if game is vertical and rotation couldn't occur, "fix" the rotated aspect ratio
 		// note (2025-02-12): apparently, nowaday, retroarch rotates the aspect ratio automatically
@@ -1625,6 +1730,8 @@ void retro_get_system_av_info(struct retro_system_av_info *info)
 		int temp = game_aspect_x;
 		game_aspect_x = game_aspect_y;
 		game_aspect_y = temp;
+		if (fLayeredAspect > 0.0f)
+			fLayeredAspect = 1.0f / fLayeredAspect;
 	}
 
 	INT32 oldMax = nGameMaximumGeometry;
@@ -1635,6 +1742,8 @@ void retro_get_system_av_info(struct retro_system_av_info *info)
 		nNextGeometryCall = RETRO_ENVIRONMENT_SET_SYSTEM_AV_INFO;
 
 	geom.aspect_ratio = (float)game_aspect_x / (float)game_aspect_y;
+	if (fLayeredAspect > 0.0f)
+		geom.aspect_ratio = fLayeredAspect;
 
 	struct retro_system_timing timing = { (nBurnFPS / 100.0), (nBurnFPS / 100.0) * nAudSegLen };
 
@@ -2483,6 +2592,9 @@ static bool retro_load_game_common()
 		}
 
 		// Initializing display, autorotate if needed
+		bArtworkLayered = !bArtworkReloading && BurnArtworkActive() && ArtworkSetLayered(VideoViewsWantLayered());
+		if (bArtworkLayered)
+			HandleMessage(RETRO_LOG_INFO, "[FBNeo] Artwork composited by the frontend (video_views)\n");
 		BurnDrvGetFullSize(&nGameWidth, &nGameHeight);
 		SetRotation();
 		BurnSetResolution(nNewWidth, nNewHeight);
@@ -2497,6 +2609,7 @@ static bool retro_load_game_common()
 
 		// Initialization done
 		HandleMessage(RETRO_LOG_INFO, "[FBNeo] Driver successfully started\n");
+		bArtworkReloading = false;
 	}
 	else
 	{
@@ -2514,11 +2627,15 @@ static bool retro_load_game_common()
 
 end:
 	if (nBurnDrvActive != ~0U) {
+		// a failed reload keeps the map state: the error screen's retro_run() takes the map down
+		if (!bArtworkReloading)
+			ArtworkLayeredExit();
 		// drivers expect BurnDrvExit() to follow BurnDrvInit(), even a failed one
 		if (bBurnDrvInitCalled)
 			BurnDrvExit();
 		nBurnDrvActive = ~0U;
 	}
+	bArtworkReloading = false;
 #if HAS_CDEMU
 	if (bCDEmuStarted) {
 		CDEmuExit();
@@ -2966,6 +3083,7 @@ bool retro_load_game_special(unsigned game_type, const struct retro_game_info *i
 
 void retro_unload_game(void)
 {
+	ArtworkLayeredExit();
 	if (nBurnDrvActive != ~0U)
 	{
 #ifdef BUILD_PGM2
@@ -3013,6 +3131,7 @@ void retro_unload_game(void)
 
 static void retro_incomplete_exit()
 {
+	ArtworkLayeredReload();
 	if (nBurnDrvActive != ~0U)
 	{
 #ifdef BUILD_PGM2
