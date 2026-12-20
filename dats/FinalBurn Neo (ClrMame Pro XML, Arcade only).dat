@@ -89643,6 +89643,19 @@
 		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="jdredd" romof="coh1000a" sourcefile="pst90s/d_zn.cpp">
+		<description>Judge Dredd (Rev C Dec. 17 1997)</description>
+		<year>1996</year>
+		<manufacturer>Acclaim</manufacturer>
+		<rom name="9e54_01-16-98_1566_u_36.u36" size="131072" crc="37addbf9"/>
+		<rom name="79d3_01-16-98_1565_u_35.u35" size="131072" crc="c1e17191"/>
+		<rom name="ac02" size="8" crc="1412d475"/>
+		<rom name="m534002c-15.ic353" merge="m534002c-15.ic353" size="524288" crc="8d8d0764"/>
+		<rom name="ac01.ic652" merge="ac01.ic652" size="8" crc="c425eaf5"/>
+		<disk name="jdreddc" sha1="eee205f83e5f590f8baf36452c873d7063156bd0" />
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="jdreddp" sourcefile="midway/d_tunit.cpp">
 		<comment>Prototype</comment>
 		<description>Judge Dredd (rev TA1 7/12/92, location test)</description>
@@ -100282,6 +100295,54 @@
 		<rom name="bt10.bin" size="16384" crc="ee335397"/>
 		<rom name="bt14.bin" size="32" crc="20281d61"/>
 		<video type="raster" orientation="vertical" width="240" height="256" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="liberatrp" cloneof="liberatr" romof="liberatr" sourcefile="atari/d_liberatr.cpp">
+		<comment>Prototype</comment>
+		<description>Liberator (prototype)</description>
+		<year>1982</year>
+		<manufacturer>Atari</manufacturer>
+		<rom name="l6.bin" size="4096" crc="78093d06"/>
+		<rom name="l5.bin" size="4096" crc="988db636"/>
+		<rom name="l4.bin" size="4096" crc="ec114540"/>
+		<rom name="l3.bin" size="4096" crc="184c751f"/>
+		<rom name="l2.bin" size="4096" crc="c3f61f88"/>
+		<rom name="l1.bin" size="4096" crc="ef6e9f9e"/>
+		<rom name="136012-110.p8" merge="136012-110.p8" size="4096" crc="6eb11221"/>
+		<rom name="136012-107.rs8" merge="136012-107.rs8" size="4096" crc="8a616a63"/>
+		<rom name="136012-108.mn8" merge="136012-108.mn8" size="4096" crc="3f8e4cf6"/>
+		<rom name="136012-109.t8" merge="136012-109.t8" size="4096" crc="dda0c0ef"/>
+		<rom name="136012-123.n6" merge="136012-123.n6" size="256" crc="b8c806e0"/>
+		<rom name="136012-124.p6" merge="136012-124.p6" size="256" crc="e51ec78f"/>
+		<rom name="136012-125.t7" merge="136012-125.t7" size="256" crc="52ac8dd9"/>
+		<rom name="136012-126.s7" merge="136012-126.s7" size="256" crc="2e670aa6"/>
+		<rom name="136012-021.c5" merge="136012-021.c5" size="256" crc="ffdcd7bc"/>
+		<rom name="136012-022.k8" merge="136012-022.k8" size="256" crc="3353edce"/>
+		<video type="raster" orientation="horizontal" width="240" height="232" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="liberatr" sourcefile="atari/d_liberatr.cpp">
+		<description>Liberator (version 2)</description>
+		<year>1982</year>
+		<manufacturer>Atari</manufacturer>
+		<rom name="136012-206.j1" size="4096" crc="1a0cb4a0"/>
+		<rom name="136012-205.kl1" size="4096" crc="2f071920"/>
+		<rom name="136012-204.lm1" size="4096" crc="bcc91827"/>
+		<rom name="136012-203.n1" size="4096" crc="b558c3d4"/>
+		<rom name="136012-202.pr1" size="4096" crc="569ba7ea"/>
+		<rom name="136012-201.rs1" size="4096" crc="d12cd6d0"/>
+		<rom name="136012-200.t1" size="4096" crc="1e98d21a"/>
+		<rom name="136012-110.p8" size="4096" crc="6eb11221"/>
+		<rom name="136012-107.rs8" size="4096" crc="8a616a63"/>
+		<rom name="136012-108.mn8" size="4096" crc="3f8e4cf6"/>
+		<rom name="136012-109.t8" size="4096" crc="dda0c0ef"/>
+		<rom name="136012-123.n6" size="256" crc="b8c806e0"/>
+		<rom name="136012-124.p6" size="256" crc="e51ec78f"/>
+		<rom name="136012-125.t7" size="256" crc="52ac8dd9"/>
+		<rom name="136012-126.s7" size="256" crc="2e670aa6"/>
+		<rom name="136012-021.c5" size="256" crc="ffdcd7bc"/>
+		<rom name="136012-022.k8" size="256" crc="3353edce"/>
+		<video type="raster" orientation="horizontal" width="240" height="232" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="lbgrande" sourcefile="pst90s/d_namcos12.cpp">
@@ -143211,6 +143272,23 @@
 		<rom name="bpsm.u48" merge="bpsm.u48" size="2097152" crc="498e4ed1"/>
 		<rom name="bpsm.u47" merge="bpsm.u47" size="524288" crc="0f2901b9"/>
 		<rom name="sailormn_usa.nv" size="128" crc="3915abe3"/>
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="primrag2" romof="coh1000w" sourcefile="pst90s/d_zn.cpp">
+		<comment>Prototype</comment>
+		<description>Primal Rage II (Test Version 0.36a)</description>
+		<year>1997</year>
+		<manufacturer>Atari</manufacturer>
+		<rom name="pr2_036.u16" size="524288" crc="3ee39e4f"/>
+		<rom name="pr2_036.u14" size="524288" crc="c86450cd"/>
+		<rom name="pr2_036.u17" size="524288" crc="3681516c"/>
+		<rom name="pr2_036.u15" size="524288" crc="4b24bd54"/>
+		<rom name="at28c16" size="2048" crc="62c21283"/>
+		<rom name="tw02" size="8" crc="583e8e1c"/>
+		<rom name="msm27c402zb.ic353" merge="msm27c402zb.ic353" size="524288" crc="45e8a4b4"/>
+		<rom name="tw01.ic652" merge="tw01.ic652" size="8" crc="1cac067e"/>
+		<disk name="primrag2" sha1="bc615068ddf4fd967f770ee01c02f285c052c4c5" />
 		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -248653,6 +248731,14 @@
 		<manufacturer>Tecmo</manufacturer>
 		<rom name="m534002c-61.ic353" size="524288" crc="69ffbcb4"/>
 		<rom name="mg01.ic652" size="8" crc="50dc8322"/>
+	</game>
+	<game isbios="yes" name="coh1000w" sourcefile="pst90s/d_zn.cpp">
+		<comment>BIOS only</comment>
+		<description>Time Warner ZN-1</description>
+		<year>1995</year>
+		<manufacturer>Atari</manufacturer>
+		<rom name="msm27c402zb.ic353" size="524288" crc="45e8a4b4"/>
+		<rom name="tw01.ic652" size="8" crc="1cac067e"/>
 	</game>
 	<game isbios="yes" name="coh1002v" sourcefile="pst90s/d_zn.cpp">
 		<comment>BIOS only</comment>

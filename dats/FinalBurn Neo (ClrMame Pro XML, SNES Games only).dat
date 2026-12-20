@@ -3176,7 +3176,7 @@
 		<description>Chaos Seed: Fuusui Kairouki (Japan)</description>
 		<year>1996</year>
 		<manufacturer>Taito Corp.</manufacturer>
-		<rom name="Chaos Seed - Fuusui Kairouki (J)(1996)(Taito Corp.).sfc" size="2621440" crc="76e01ccb"/>
+		<rom name="Chaos Seed - Fuusui Kairouki (J)(1996)(Taito).sfc" size="2621440" crc="76e01ccb"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -3259,6 +3259,15 @@
 		<year>2020</year>
 		<manufacturer>Alekmaul</manufacturer>
 		<rom name="Chips Challenge (2020)(Alekmaul).sfc" size="1048576" crc="ce7cd57f"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="chivipanic" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Chivi Panic (HB)</description>
+		<year>2026</year>
+		<manufacturer>Frosties</manufacturer>
+		<rom name="Chivi Panic (2026)(Frosties).sfc" size="2097152" crc="e125ff64"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -3571,6 +3580,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="cobrarc" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Cobra's Arc (English/Spanish) (HB, v0.6.1)</description>
+		<year>2026</year>
+		<manufacturer>MaGic GaMes</manufacturer>
+		<rom name="Cobra's Arc EN-ES v0.6.1 (2026)(MaGic GaMes).sfc" size="4194304" crc="49d484a6"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="collegefootballusa97" sourcefile="snes/d_snes.cpp">
 		<description>College Football USA 97 (USA)</description>
 		<year>1996</year>
@@ -3636,15 +3654,6 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="contraiiisa1" cloneof="contraiii" romof="contraiii" sourcefile="snes/d_snes.cpp">
-		<comment>Hack, SA-1 enhancement CPU</comment>
-		<description>Contra III - The Alien Wars - SA-1 (Hack, v1.2)</description>
-		<year>2022</year>
-		<manufacturer>Vitor Vilela</manufacturer>
-		<rom name="Contra III - The Alien Wars - SA-1 v1.2 (2022)(Vitor Vilela).sfc" size="1048576" crc="ff3ee176"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
 	<game name="contraiiitp" cloneof="contraiii" romof="contraiii" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Contra III: The Alien Wars (Hack, Portuguese)</description>
@@ -3659,6 +3668,15 @@
 		<year>1992</year>
 		<manufacturer>Konami</manufacturer>
 		<rom name="Contra III - The Alien Wars (U)(1992)(Konami).sfc" size="1048576" crc="84da7cfe"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="contraiiisa1" cloneof="contraiii" romof="contraiii" sourcefile="snes/d_snes.cpp">
+		<comment>Hack, SA-1 enhancement CPU</comment>
+		<description>Contra III: The Alien Wars - SA-1 (Hack, v1.2)</description>
+		<year>2022</year>
+		<manufacturer>Vitor Vilela</manufacturer>
+		<rom name="Contra III - The Alien Wars - SA-1 v1.2 (2022)(Vitor Vilela).sfc" size="1048576" crc="ff3ee176"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -3771,20 +3789,20 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="cosmogangpzlh" cloneof="cosmogangpzlj" romof="cosmogangpzlj" sourcefile="snes/d_snes.cpp">
-		<comment>Hack</comment>
-		<description>Cosmo Gang - The Puzzle - Double Rotation (Hack)</description>
-		<year>2023</year>
-		<manufacturer>bankbank</manufacturer>
-		<rom name="Cosmo Gang - The Puzzle - Double Rotation (2023)(bankbank).sfc" size="524288" crc="524ee83b"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
 	<game name="cosmogangpzlj" sourcefile="snes/d_snes.cpp">
 		<description>Cosmo Gang: The Puzzle (Japan)</description>
 		<year>1993</year>
 		<manufacturer>Namcot</manufacturer>
 		<rom name="Cosmo Gang - The Puzzle (J)(1993)(Namcot).sfc" size="524288" crc="61b26167"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="cosmogangpzlh" cloneof="cosmogangpzlj" romof="cosmogangpzlj" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Cosmo Gang: The Puzzle - Double Rotation (Hack)</description>
+		<year>2023</year>
+		<manufacturer>bankbank</manufacturer>
+		<rom name="Cosmo Gang - The Puzzle - Double Rotation (2023)(bankbank).sfc" size="524288" crc="524ee83b"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -7052,6 +7070,23 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="firstqueente" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>First Queen: Ornic Chronicles (Hack, English v1.1)</description>
+		<year>2026</year>
+		<manufacturer>Stoneboat</manufacturer>
+		<rom name="First Queen - Ornic Chronicles T-Eng v1.1 (2026)(Stoneboat).sfc" size="2097152" crc="58d29f0d"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="firstqueenj" cloneof="firstqueente" romof="firstqueente" sourcefile="snes/d_snes.cpp">
+		<description>First Queen: Ornic Senki (Japan)</description>
+		<year>1994</year>
+		<manufacturer>Culture Brain</manufacturer>
+		<rom name="First Queen - Ornic Senki (J)(1994)(Culture Brain).sfc" size="1048576" crc="be3de834"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="firstsamuraie" cloneof="firstsamurai" romof="firstsamurai" sourcefile="snes/d_snes.cpp">
 		<description>First Samurai (Euro)</description>
 		<year>1993</year>
@@ -8360,7 +8395,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="popsmash" sourcefile="snes/d_snes.cpp">
-		<description>Heisei Inu Monogatari Bow - Pop'n Smash!! (Japan)</description>
+		<description>Heisei Inu Monogatari Bow: Pop'n Smash!! (Japan)</description>
 		<year>1994</year>
 		<manufacturer>Takara Co.</manufacturer>
 		<rom name="Heisei Inu Monogatari Bow - Pop'n Smash!! (J)(1994)(Takara).sfc" size="524288" crc="fe4a2622"/>
@@ -8385,7 +8420,7 @@
 	</game>
 	<game name="herosenkite" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
-		<description>Hero Chronicle - Project Olympus (Hack, English)</description>
+		<description>Hero Chronicle: Project Olympus (Hack, English)</description>
 		<year>2019</year>
 		<manufacturer>Aeon Genesis</manufacturer>
 		<rom name="Hero Senki - Project Olympus T-Eng (2019)(Aeon Genesis).sfc" size="2097152" crc="0177b6d0"/>
@@ -8393,7 +8428,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="herosenkij" cloneof="herosenkite" romof="herosenkite" sourcefile="snes/d_snes.cpp">
-		<description>Hero Senki - Project Olympus (Japan)</description>
+		<description>Hero Senki: Project Olympus (Japan)</description>
 		<year>1992</year>
 		<manufacturer>Banpresto</manufacturer>
 		<rom name="Hero Senki - Project Olympus (J)(1992)(Banpresto).sfc" size="1572864" crc="789da99c"/>
@@ -8436,8 +8471,25 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="hokuto5te" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Hokuto no Ken 5: Tenma Ryuuseiden Ai Zesshou (Hack, English)</description>
+		<year>2026</year>
+		<manufacturer>SegataKenshiro</manufacturer>
+		<rom name="Hokuto no Ken 5 - Tenma Ryuuseiden Ai Zesshou T-Eng (2026)(SegataKenshiro).sfc" size="2097152" crc="c53a3e61"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="hokuto5j" cloneof="hokuto5te" romof="hokuto5te" sourcefile="snes/d_snes.cpp">
+		<description>Hokuto no Ken 5: Tenma Ryuuseiden Ai Zesshou (Japan)</description>
+		<year>1992</year>
+		<manufacturer>Toei Animation</manufacturer>
+		<rom name="Hokuto no Ken 5 - Tenma Ryuuseiden Ai Zesshou (J)(1992)(Toei Animation).sfc" size="1048576" crc="68bdcbd7"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="hokuto6j" sourcefile="snes/d_snes.cpp">
-		<description>Hokuto no Ken 6: Gekitou Denshouken - Haou e no Michi (Japan)</description>
+		<description>Hokuto no Ken 6: Gekitou Denshouken Haou e no Michi (Japan)</description>
 		<year>1992</year>
 		<manufacturer>Toei Animation</manufacturer>
 		<rom name="Hokuto no Ken 6 - Gekitou Denshouken Haou e no Michi (J)(1992)(Toei Animation).sfc" size="1572864" crc="e51cd206"/>
@@ -8445,7 +8497,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="hokuto7j" sourcefile="snes/d_snes.cpp">
-		<description>Hokuto no Ken 7: Seiken Retsuden - Denshousha e no Michi (Japan)</description>
+		<description>Hokuto no Ken 7: Seiken Retsuden Denshousha e no Michi (Japan)</description>
 		<year>1993</year>
 		<manufacturer>Toei Animation</manufacturer>
 		<rom name="Hokuto no Ken 7 - Seiken Retsuden Denshousha e no Michi (J)(1993)(Toei Animation).sfc" size="2621440" crc="143e5a7d"/>
@@ -10105,6 +10157,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="konkon" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew, Super FX GSU-2 enhancement chip</comment>
+		<description>KonKon Last Light (HB)</description>
+		<year>2026</year>
+		<manufacturer>Alex Herrity</manufacturer>
+		<rom name="KonKon Last Light (2026)(Alex Herrity).sfc" size="2097152" crc="e4d6d24c"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="kouryute" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Kouryu no Mimi (Hack, English v2.0)</description>
@@ -11452,6 +11513,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="marslander" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew, Super FX GSU-2 enhancement chip</comment>
+		<description>Mars Lander (HB)</description>
+		<year>2026</year>
+		<manufacturer>Frosties</manufacturer>
+		<rom name="Mars Lander (2026)(Frosties).sfc" size="262144" crc="f384ead3"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="mshvsf" sourcefile="snes/d_snes.cpp">
 		<description>Marvel Super Heroes vs. Street Fighter (USA) (Unl)</description>
 		<year>1999</year>
@@ -11541,7 +11611,7 @@
 		<comment>Hack</comment>
 		<description>Mask, The (Hack, Portuguese v1.0.1)</description>
 		<year>2017</year>
-		<manufacturer>THQ Inc. - Black Pearl Software</manufacturer>
+		<manufacturer>Ripman</manufacturer>
 		<rom name="Mask, The PT-BR v1.0.1 (2017)(Ripman).sfc" size="2097152" crc="7f3678b6"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -11551,6 +11621,15 @@
 		<year>1995</year>
 		<manufacturer>THQ Inc. - Black Pearl Software</manufacturer>
 		<rom name="Mask, The (U)(1995)(THQ - Black Pearl).sfc" size="2097152" crc="e17626e2"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="maskdefed" cloneof="mask" romof="mask" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Mask, The - Definitive Edition (Hack, v1.1)</description>
+		<year>2026</year>
+		<manufacturer>videogueime</manufacturer>
+		<rom name="Mask, The - Definitive Edition v1.1 (2026)(videogueime).sfc" size="8388608" crc="47dc4c30"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -14216,7 +14295,16 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="popfulmail" sourcefile="snes/d_snes.cpp">
+	<game name="popfulmailte" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Popful Mail (Hack, English v2.0)</description>
+		<year>2026</year>
+		<manufacturer>Netrunner, JosepMC</manufacturer>
+		<rom name="Popful Mail T-Eng v2.0 (2026)(Netrunner, JosepMC).sfc" size="2097152" crc="fca1733a"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="popfulmailj" cloneof="popfulmailte" romof="popfulmailte" sourcefile="snes/d_snes.cpp">
 		<description>Popful Mail (Japan)</description>
 		<year>1994</year>
 		<manufacturer>Nihon Falcom</manufacturer>
@@ -14797,24 +14885,6 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="ranmahb2jfr" cloneof="ranmahb2te" romof="ranmahb2te" sourcefile="snes/d_snes.cpp">
-		<comment>Hack</comment>
-		<description>Ranma 1/2 - Chougi Ranbu Hen (Hack, Framerate Imp. v1.4)</description>
-		<year>2024</year>
-		<manufacturer>Upsilandre</manufacturer>
-		<rom name="Ranma 1-2 - Chougi Ranbu Hen frameratehack v1.4 (2024)(Upsilandre).sfc" size="4194304" crc="1705415f"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
-	<game name="ranmahb2tefr" cloneof="ranmahb2te" romof="ranmahb2te" sourcefile="snes/d_snes.cpp">
-		<comment>Hack</comment>
-		<description>Ranma 1/2 - Hard Battle II - Super Move Hustle (Hack, English v1.10 + Framerate Imp. v1.4)</description>
-		<year>2024</year>
-		<manufacturer>Dynamic-Designs - Upsilandre</manufacturer>
-		<rom name="Ranma 1-2 - Hard Battle II - Super Move Hustle T-Eng + frameratehack v1.4 (2024)(Upsilandre).sfc" size="4194304" crc="22ae0893"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
 	<game name="ranmarpgj" cloneof="ranmarpgte" romof="ranmarpgte" sourcefile="snes/d_snes.cpp">
 		<description>Ranma 1/2: Akanekodan Teki Hihou (Japan)</description>
 		<year>1993</year>
@@ -14831,6 +14901,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="ranmahb2jfr" cloneof="ranmahb2te" romof="ranmahb2te" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Ranma 1/2: Chougi Ranbu Hen (Hack, Framerate Imp. v1.4)</description>
+		<year>2024</year>
+		<manufacturer>Upsilandre</manufacturer>
+		<rom name="Ranma 1-2 - Chougi Ranbu Hen frameratehack v1.4 (2024)(Upsilandre).sfc" size="4194304" crc="1705415f"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="ranmahb2j" cloneof="ranmahb2te" romof="ranmahb2te" sourcefile="snes/d_snes.cpp">
 		<description>Ranma 1/2: Chougi Ranbu Hen (Japan)</description>
 		<year>1994</year>
@@ -14844,6 +14923,15 @@
 		<year>1992</year>
 		<manufacturer>DTMC</manufacturer>
 		<rom name="Ranma 1-2 - Hard Battle (U)(1992)(DTMC).sfc" size="1572864" crc="8e4dadcd"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="ranmahb2tefr" cloneof="ranmahb2te" romof="ranmahb2te" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Ranma 1/2: Hard Battle II - Super Move Hustle (Hack, English v1.10 + Framerate Imp. v1.4)</description>
+		<year>2024</year>
+		<manufacturer>Dynamic-Designs - Upsilandre</manufacturer>
+		<rom name="Ranma 1-2 - Hard Battle II - Super Move Hustle T-Eng + frameratehack v1.4 (2024)(Upsilandre).sfc" size="4194304" crc="22ae0893"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -14870,6 +14958,15 @@
 		<year>1994</year>
 		<manufacturer>Motown Software</manufacturer>
 		<rom name="RapJam - Volume One (U)(1994)(Motown Software).sfc" size="2097152" crc="adf4ffce"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="rastan" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Rastan (HB)</description>
+		<year>2026</year>
+		<manufacturer>MaGic GaMes</manufacturer>
+		<rom name="Rastan (2026)(MaGic GaMes).sfc" size="4194304" crc="080ce3d6"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -18285,6 +18382,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="superdigger" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Super Digger (HB)</description>
+		<year>2026</year>
+		<manufacturer>MaGic GaMes</manufacturer>
+		<rom name="Super Digger (2026)(MaGic GaMes).sfc" size="4194304" crc="b7db83a8"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="superdkong" cloneof="dkongcntry" romof="dkongcntry" sourcefile="snes/d_snes.cpp">
 		<description>Super Donkey Kong (Japan, Rev. 1)</description>
 		<year>1994</year>
@@ -19880,6 +19986,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="ssf2turbo" cloneof="ssf2" romof="ssf2" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Super Street Fighter II Turbo (Hack, v1.2)</description>
+		<year>2026</year>
+		<manufacturer>richpimp</manufacturer>
+		<rom name="Super Street Fighter II Turbo v1.2 (2026)(richpimp).sfc" size="8388608" crc="4f18b96c"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="ssf2e" cloneof="ssf2" romof="ssf2" sourcefile="snes/d_snes.cpp">
 		<description>Super Street Fighter II: The New Challengers (Euro)</description>
 		<year>1994</year>
@@ -20019,6 +20134,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="supertour" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Super Tourmalet (HB)</description>
+		<year>2026</year>
+		<manufacturer>Frosties</manufacturer>
+		<rom name="Super Tourmalet (2026)(Frosties).sfc" size="524288" crc="0786718b"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="strollislands" sourcefile="snes/d_snes.cpp">
 		<description>Super Troll Islands (USA)</description>
 		<year>1994</year>
@@ -20134,6 +20258,15 @@
 		<year>1995</year>
 		<manufacturer>TGL</manufacturer>
 		<rom name="Super Variable Geo (J)(1995)(TGL).sfc" size="3145728" crc="de3262e7"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="supvirtuafight" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew, Super FX GSU-2 enhancement chip</comment>
+		<description>Super Virtua Fighter (HB)</description>
+		<year>2026</year>
+		<manufacturer>Retro Lab</manufacturer>
+		<rom name="Super Virtua Fighter (2026)(Retro Lab).sfc" size="2097152" crc="662e2596"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -21872,6 +22005,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="vectordawn" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Vector Dawn (HB, v2.0)</description>
+		<year>2026</year>
+		<manufacturer>Frosties</manufacturer>
+		<rom name="Vector Dawn v2.0 (2026)(Frosties).sfc" size="2097152" crc="c0c7a0bc"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="vegasstakes" sourcefile="snes/d_snes.cpp">
 		<comment>'SNES Mouse' compatible game (Set Dipswitches)</comment>
 		<description>Vegas Stakes (USA)</description>
@@ -22852,7 +22994,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="youkaibust" cloneof="jetsons" romof="jetsons" sourcefile="snes/d_snes.cpp">
-		<description>Youkai Buster - Ruka no Daibouken (Japan)</description>
+		<description>Youkai Buster: Ruka no Daibouken (Japan)</description>
 		<year>1995</year>
 		<manufacturer>Kadokawa Digital Ent.</manufacturer>
 		<rom name="Youkai Buster - Ruka no Daibouken (J)(1995)(Kadokawa Digital Ent.).sfc" size="1048576" crc="e6d19429"/>
@@ -22877,7 +23019,7 @@
 	</game>
 	<game name="ys3tp" cloneof="ys3" romof="ys3" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
-		<description>Ys III - Wanderers from Ys (Hack, Portuguese v1.4)</description>
+		<description>Ys III: Wanderers from Ys (Hack, Portuguese v1.4)</description>
 		<year>2026</year>
 		<manufacturer>Hawksd</manufacturer>
 		<rom name="Ys III - Wanderers from Ys PT-BR v1.4 (2026)(Hawksd).sfc" size="1048576" crc="412df6ae"/>
@@ -22885,7 +23027,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="ys3j" cloneof="ys3" romof="ys3" sourcefile="snes/d_snes.cpp">
-		<description>Ys III - Wanderers from Ys (Japan)</description>
+		<description>Ys III: Wanderers from Ys (Japan)</description>
 		<year>1991</year>
 		<manufacturer>Tonkin House</manufacturer>
 		<rom name="Ys III - Wanderers from Ys (J)(1991)(Tonkin House).sfc" size="1048576" crc="8e39a006"/>
@@ -22893,7 +23035,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="ys3" sourcefile="snes/d_snes.cpp">
-		<description>Ys III - Wanderers from Ys (USA)</description>
+		<description>Ys III: Wanderers from Ys (USA)</description>
 		<year>1991</year>
 		<manufacturer>Sammy</manufacturer>
 		<rom name="Ys III - Wanderers from Ys (U)(1991)(Sammy).sfc" size="1048576" crc="64a91e64"/>
@@ -22902,7 +23044,7 @@
 	</game>
 	<game name="ys4te" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
-		<description>Ys IV - Mask of the Sun (Hack, English V2.10)</description>
+		<description>Ys IV: Mask of the Sun (Hack, English V2.10)</description>
 		<year>2013</year>
 		<manufacturer>Aeon Genesis</manufacturer>
 		<rom name="Ys IV - Mask of the Sun T-Eng V2.10 (2013)(Aeon Genesis).sfc" size="1572864" crc="27577ec8"/>
@@ -22911,7 +23053,7 @@
 	</game>
 	<game name="ys4tp" cloneof="ys4te" romof="ys4te" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
-		<description>Ys IV - Mask of the Sun (Hack, Portuguese v1.1)</description>
+		<description>Ys IV: Mask of the Sun (Hack, Portuguese v1.1)</description>
 		<year>2026</year>
 		<manufacturer>Hawksd</manufacturer>
 		<rom name="Ys IV - Mask of the Sun PT-BR v1.1 (2026)(Hawksd).sfc" size="2097152" crc="90399682"/>
@@ -22919,7 +23061,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="ys4j" cloneof="ys4te" romof="ys4te" sourcefile="snes/d_snes.cpp">
-		<description>Ys IV - Mask of the Sun</description>
+		<description>Ys IV: Mask of the Sun (Japan)</description>
 		<year>1993</year>
 		<manufacturer>Nihon Falcom</manufacturer>
 		<rom name="Ys IV - Mask of the Sun (J)(1993)(Nihon Falcom).sfc" size="1572864" crc="ca7b4db9"/>
@@ -22989,6 +23131,23 @@
 		<year>1991</year>
 		<manufacturer>Nintendo</manufacturer>
 		<rom name="Zelda no Densetsu - Kamigami no Triforce (J)(1991)(Nintendo).sfc" size="1048576" crc="3322effc"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="zero4rrte" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Zero 4 Champ RR (Hack, English)</description>
+		<year>2026</year>
+		<manufacturer>lasombra49</manufacturer>
+		<rom name="Zero 4 Champ RR T-Eng (2026)(lasombra49).sfc" size="3145728" crc="11721198"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="zero4rrj" cloneof="zero4rrte" romof="zero4rrte" sourcefile="snes/d_snes.cpp">
+		<description>Zero 4 Champ RR (Japan)</description>
+		<year>1994</year>
+		<manufacturer>Media Rings Corp.</manufacturer>
+		<rom name="Zero 4 Champ RR (Japan)(1994)(Media Rings).sfc" size="2097152" crc="48e9887f"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
