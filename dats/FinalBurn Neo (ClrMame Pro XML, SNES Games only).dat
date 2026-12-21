@@ -7327,7 +7327,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="slamdunksdj" sourcefile="snes/d_snes.cpp">
-		<description>From TV Animation Slam Dunk - SD Heat Up!! (Japan)</description>
+		<description>From TV Animation Slam Dunk: SD Heat Up!! (Japan)</description>
 		<year>1995</year>
 		<manufacturer>Bandai</manufacturer>
 		<rom name="From TV Animation Slam Dunk - SD Heat Up!! (J)(1995)(Bandai).sfc" size="1572864" crc="d05114c0"/>
@@ -15684,7 +15684,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="sinkorswim" sourcefile="snes/d_snes.cpp">
-		<description>S.O.S - Sink or Swim (USA)</description>
+		<description>S.O.S: Sink or Swim (USA)</description>
 		<year>1994</year>
 		<manufacturer>Titus</manufacturer>
 		<rom name="S.O.S - Sink or Swim (U)(1994)(Titus).sfc" size="524288" crc="dd329f85"/>
@@ -15988,7 +15988,7 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="seikdens3te" cloneof="trialsmanaen" romof="trialsmanaen" sourcefile="snes/d_snes.cpp">
+	<game name="seikdens3te" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Seiken Densetsu 3 (Hack, English v1.01)</description>
 		<year>2000</year>
@@ -15997,7 +15997,7 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="seikdens3ttc" cloneof="trialsmanaen" romof="trialsmanaen" sourcefile="snes/d_snes.cpp">
+	<game name="seikdens3ttc" cloneof="seikdens3te" romof="seikdens3te" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Seiken Densetsu 3 (Hack, Traditional Chinese v1.0)</description>
 		<year>2012</year>
@@ -16006,7 +16006,7 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="seikdens3j" cloneof="trialsmanaen" romof="trialsmanaen" sourcefile="snes/d_snes.cpp">
+	<game name="seikdens3j" cloneof="seikdens3te" romof="seikdens3te" sourcefile="snes/d_snes.cpp">
 		<description>Seiken Densetsu 3 (Japan)</description>
 		<year>1993</year>
 		<manufacturer>Squaresoft</manufacturer>
@@ -16014,7 +16014,7 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="seikdens3ts" cloneof="trialsmanaen" romof="trialsmanaen" sourcefile="snes/d_snes.cpp">
+	<game name="seikdens3ts" cloneof="seikdens3te" romof="seikdens3te" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Seiken Densetsu 3 ~ Secret of Mana 2 (Hack, Spanish)</description>
 		<year>2013</year>
@@ -16263,7 +16263,7 @@
 		<description>Shockman Zero (World)</description>
 		<year>1997-2024</year>
 		<manufacturer>Extreme - Retro-bit</manufacturer>
-		<rom name="Shockman Zero (W) (1997-2024)(Extreme - Retro-bit).sfc" size="2097152" crc="fcb661e6"/>
+		<rom name="Shockman Zero (W)(1997-2024)(Extreme - Retro-bit).sfc" size="2097152" crc="fcb661e6"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -16372,7 +16372,7 @@
 	</game>
 	<game name="simant" sourcefile="snes/d_snes.cpp">
 		<comment>'SNES Mouse' compatible game (Set Dipswitches)</comment>
-		<description>SimAnt - The Electronic Ant Colony (USA)</description>
+		<description>SimAnt: The Electronic Ant Colony (USA)</description>
 		<year>1993</year>
 		<manufacturer>Imagineer</manufacturer>
 		<rom name="SimAnt - The Electronic Ant Colony (U)(1993)(Imagineer).sfc" size="1048576" crc="d08c05df"/>
@@ -16420,7 +16420,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="simcity2e" cloneof="simcity2" romof="simcity2" sourcefile="snes/d_snes.cpp">
-		<description>SimCity 2000 - The Ultimate City Simulator (Euro)</description>
+		<description>SimCity 2000: The Ultimate City Simulator (Euro)</description>
 		<year>1995</year>
 		<manufacturer>THQ Inc. - Black Pearl Software</manufacturer>
 		<rom name="SimCity 2000 - The Ultimate City Simulator (E)(1995)(Black Pearl).sfc" size="2097152" crc="a1c28940"/>
@@ -16428,7 +16428,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="simcity2j" cloneof="simcity2" romof="simcity2" sourcefile="snes/d_snes.cpp">
-		<description>SimCity 2000 - The Ultimate City Simulator (Japan)</description>
+		<description>SimCity 2000: The Ultimate City Simulator (Japan)</description>
 		<year>1995</year>
 		<manufacturer>Imagineer</manufacturer>
 		<rom name="SimCity 2000 - The Ultimate City Simulator (J)(1995)(Imagineer).sfc" size="2097152" crc="b0e89cc6"/>
@@ -16436,10 +16436,27 @@
 		<driver status="good"/>
 	</game>
 	<game name="simcity2" sourcefile="snes/d_snes.cpp">
-		<description>SimCity 2000 - The Ultimate City Simulator (USA)</description>
+		<description>SimCity 2000: The Ultimate City Simulator (USA)</description>
 		<year>1995</year>
 		<manufacturer>THQ Inc. - Black Pearl Software</manufacturer>
 		<rom name="SimCity 2000 - The Ultimate City Simulator (U)(1995)(Black Pearl).sfc" size="2097152" crc="2d5dc011"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="simcityjrte" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>SimCity Jr. (Hack, English)</description>
+		<year>2026</year>
+		<manufacturer>XeroShinobi</manufacturer>
+		<rom name="SimCity Jr. T-Eng (2026)(XeroShinobi).sfc" size="2097152" crc="f332c7bb"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="simcityjrj" cloneof="simcityjrte" romof="simcityjrte" sourcefile="snes/d_snes.cpp">
+		<description>SimCity Jr. (Japan)</description>
+		<year>1996</year>
+		<manufacturer>Imagineer</manufacturer>
+		<rom name="SimCity Jr. (Japan)(1996)(Imagineer).sfc" size="2097152" crc="03503a0b"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -16452,7 +16469,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="simpsonsbn" sourcefile="snes/d_snes.cpp">
-		<description>Simpsons, The - Bart's Nightmare (USA)</description>
+		<description>Simpsons, The: Bart's Nightmare (USA)</description>
 		<year>1992</year>
 		<manufacturer>Acclaim Entertainment</manufacturer>
 		<rom name="Simpsons, The - Bart's Nightmare (U)(1992)(Acclaim Entertainment).sfc" size="1048576" crc="ed1c03c2"/>
@@ -17404,6 +17421,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="sfalpha" sourcefile="snes/d_snes.cpp">
+		<comment>Hack, Homebrew, S-DD1 enhancement chip</comment>
+		<description>Street Fighter Alpha (HB, v0.979)</description>
+		<year>2026</year>
+		<manufacturer>Retro.Refactor</manufacturer>
+		<rom name="Street Fighter Alpha v0.979 (2026)(Retro.Refactor).sfc" size="8388608" crc="76e8ffab"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="sfalpha2e" cloneof="sfalpha2" romof="sfalpha2" sourcefile="snes/d_snes.cpp">
 		<comment>S-DD1 enhancement chip</comment>
 		<description>Street Fighter Alpha 2 (Euro)</description>
@@ -17415,10 +17441,10 @@
 	</game>
 	<game name="sfalpha2lff" cloneof="sfalpha2" romof="sfalpha2" sourcefile="snes/d_snes.cpp">
 		<comment>Hack, S-DD1 enhancement chip</comment>
-		<description>Street Fighter Alpha 2 (Lightweight Freeze Fix) (Hack)</description>
+		<description>Street Fighter Alpha 2 (Hack, Lightweight Freeze Fix)</description>
 		<year>2026</year>
 		<manufacturer>Gizaha &amp; Grom</manufacturer>
-		<rom name="Street Fighter Alpha 2 (Lightweight Freeze Fix) (2026)(Gizaha &amp; Grom).sfc" size="4194304" crc="7ea8cf67"/>
+		<rom name="Street Fighter Alpha 2 (Lightweight Freeze Fix)(2026)(Gizaha &amp; Grom).sfc" size="4194304" crc="7ea8cf67"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -19988,10 +20014,10 @@
 	</game>
 	<game name="ssf2turbo" cloneof="ssf2" romof="ssf2" sourcefile="snes/d_snes.cpp">
 		<comment>Homebrew</comment>
-		<description>Super Street Fighter II Turbo (Hack, v1.2)</description>
+		<description>Super Street Fighter II Turbo (Hack, v1.3)</description>
 		<year>2026</year>
 		<manufacturer>richpimp</manufacturer>
-		<rom name="Super Street Fighter II Turbo v1.2 (2026)(richpimp).sfc" size="8388608" crc="4f18b96c"/>
+		<rom name="Super Street Fighter II Turbo v1.3 (2026)(richpimp).sfc" size="8388608" crc="412e6d7f"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -20263,10 +20289,10 @@
 	</game>
 	<game name="supvirtuafight" sourcefile="snes/d_snes.cpp">
 		<comment>Homebrew, Super FX GSU-2 enhancement chip</comment>
-		<description>Super Virtua Fighter (HB)</description>
+		<description>Super Virtua Fighter (HB, v2.1)</description>
 		<year>2026</year>
 		<manufacturer>Retro Lab</manufacturer>
-		<rom name="Super Virtua Fighter (2026)(Retro Lab).sfc" size="2097152" crc="662e2596"/>
+		<rom name="Super Virtua Fighter v2.1 (2026)(Retro Lab).sfc" size="2097152" crc="f7f07820"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -21266,6 +21292,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="tokiac" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Toki - Arcade Conversion (HB)</description>
+		<year>2026</year>
+		<manufacturer>MaGic GaMes</manufacturer>
+		<rom name="Toki - Arcade Conversion (2026)(MaGic GaMes).sfc" size="4194304" crc="7cd33f27"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="tokimemo" cloneof="heartmemo" romof="heartmemo" sourcefile="snes/d_snes.cpp">
 		<description>Tokimeki Memorial: Densetsu no Ki no Shita de (Japan, Rev. 1)</description>
 		<year>1996</year>
@@ -21482,8 +21517,35 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="trialsmanaen" sourcefile="snes/d_snes.cpp">
+		<comment>Collection of Mana</comment>
+		<description>Trials of Mana (English) (World, Rev. 1)</description>
+		<year>1995-2019</year>
+		<manufacturer>Square</manufacturer>
+		<rom name="Trials of Mana (W, EN)(Rev 1)(1995-2019)(Square).sfc" size="6291456" crc="173e6097"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="trialsmanafr" cloneof="trialsmanaen" romof="trialsmanaen" sourcefile="snes/d_snes.cpp">
+		<comment>Collection of Mana</comment>
+		<description>Trials of Mana (French) (World, Rev. 1)</description>
+		<year>1995-2019</year>
+		<manufacturer>Square</manufacturer>
+		<rom name="Trials of Mana (W, FR)(Rev 1)(1995-2019)(Square).sfc" size="6291456" crc="3d09832a"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="trialsmanade" cloneof="trialsmanaen" romof="trialsmanaen" sourcefile="snes/d_snes.cpp">
+		<comment>Collection of Mana</comment>
+		<description>Trials of Mana (German) (World, Rev. 1)</description>
+		<year>1995-2019</year>
+		<manufacturer>Square</manufacturer>
+		<rom name="Trials of Mana (W, DE)(Rev 1)(1995-2019)(Square).sfc" size="6291456" crc="534df838"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="trialsmanatp" cloneof="trialsmanaen" romof="trialsmanaen" sourcefile="snes/d_snes.cpp">
-		<comment>Hack</comment>
+		<comment>Hack, Collection of Mana</comment>
 		<description>Trials of Mana (Hack, Portuguese v1.03)</description>
 		<year>2024</year>
 		<manufacturer>Dindo</manufacturer>
@@ -21491,35 +21553,12 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="trialsmanaen" sourcefile="snes/d_snes.cpp">
-		<description>Trials of Mana (World, English, Rev 1, Collection of Mana)</description>
-		<year>1995-2019</year>
-		<manufacturer>Square Enix</manufacturer>
-		<rom name="Trials of Mana (W, English, Rev 1)(1995-2019)(Square Enix).sfc" size="6291456" crc="173e6097"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
-	<game name="trialsmanafr" cloneof="trialsmanaen" romof="trialsmanaen" sourcefile="snes/d_snes.cpp">
-		<description>Trials of Mana (World, French, Rev 1, Collection of Mana)</description>
-		<year>1995-2019</year>
-		<manufacturer>Square Enix</manufacturer>
-		<rom name="Trials of Mana (W, French, Rev 1)(1995-2019)(Square Enix).sfc" size="6291456" crc="3d09832a"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
-	<game name="trialsmanade" cloneof="trialsmanaen" romof="trialsmanaen" sourcefile="snes/d_snes.cpp">
-		<description>Trials of Mana (World, German, Rev 1, Collection of Mana)</description>
-		<year>1995-2019</year>
-		<manufacturer>Square Enix</manufacturer>
-		<rom name="Trials of Mana (W, German, Rev 1)(1995-2019)(Square Enix).sfc" size="6291456" crc="534df838"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
 	<game name="trialsmanaes" cloneof="trialsmanaen" romof="trialsmanaen" sourcefile="snes/d_snes.cpp">
-		<description>Trials of Mana (World, Spanish, Rev 1, Collection of Mana)</description>
+		<comment>Collection of Mana</comment>
+		<description>Trials of Mana (Spanish) (World, Rev. 1)</description>
 		<year>1995-2019</year>
-		<manufacturer>Square Enix</manufacturer>
-		<rom name="Trials of Mana (W, Spanish, Rev 1)(1995-2019)(Square Enix).sfc" size="6291456" crc="593cd548"/>
+		<manufacturer>Square</manufacturer>
+		<rom name="Trials of Mana (W, ES)(Rev 1)(1995-2019)(Square).sfc" size="6291456" crc="593cd548"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -21625,6 +21664,15 @@
 		<year>1993</year>
 		<manufacturer>Absolute Entertainment</manufacturer>
 		<rom name="Turn and Burn - No-Fly Zone (U)(1993)(Absolute Entertainment).sfc" size="2097152" crc="87bfa0b8"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="turquoise" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Turquoise Weekend (HB)</description>
+		<year>2026</year>
+		<manufacturer>Gonzarufu</manufacturer>
+		<rom name="Turquoise Weekend (2026)(Gonzarufu).sfc" size="4194304" crc="969ecb20"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -22024,7 +22072,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="sepanxietye" cloneof="sepanxiety" romof="sepanxiety" sourcefile="snes/d_snes.cpp">
-		<description>Venom &amp; Spider-Man - Separation Anxiety (Euro)</description>
+		<description>Venom &amp; Spider-Man: Separation Anxiety (Euro)</description>
 		<year>1995</year>
 		<manufacturer>Acclaim Entertainment</manufacturer>
 		<rom name="Venom &amp; Spider-Man - Separation Anxiety (E)(1995)(Acclaim Entertainment).sfc" size="3145728" crc="cd274974"/>
@@ -22032,7 +22080,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="sepanxiety" sourcefile="snes/d_snes.cpp">
-		<description>Venom &amp; Spider-Man - Separation Anxiety (USA)</description>
+		<description>Venom &amp; Spider-Man: Separation Anxiety (USA)</description>
 		<year>1995</year>
 		<manufacturer>Acclaim Entertainment</manufacturer>
 		<rom name="Venom &amp; Spider-Man - Separation Anxiety (U)(1995)(Acclaim Entertainment).sfc" size="3145728" crc="919c509d"/>
@@ -23077,12 +23125,21 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="yuuyuutokutp" cloneof="yuuyuutoku" romof="yuuyuutoku" sourcefile="snes/d_snes.cpp">
+	<game name="yuuyuutokutp" cloneof="yuuyuutokute" romof="yuuyuutokute" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Yu Yu Hakusho: Edicao Especial (Hack, Portuguese v2.2)</description>
 		<year>2026</year>
 		<manufacturer>anondaniel</manufacturer>
 		<rom name="Yu Yu Hakusho - Edicao Especial PT-BR v2.2 (2026)(anondaniel).sfc" size="4194304" crc="26cd3e45"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="yuuyuutokute" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Yu Yu Hakusho: Special Edition (Hack, English v1.1)</description>
+		<year>2026</year>
+		<manufacturer>maioni</manufacturer>
+		<rom name="Yu Yu Hakusho - Special Edition T-Eng v1.1 (2026)(maioni).sfc" size="3678976" crc="735bbf45"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -23118,7 +23175,7 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="yuuyuutoku" sourcefile="snes/d_snes.cpp">
+	<game name="yuuyuutokuj" cloneof="yuuyuutokute" romof="yuuyuutokute" sourcefile="snes/d_snes.cpp">
 		<description>Yuu Yuu Hakusho: Tokubetsu Hen (Japan)</description>
 		<year>1994</year>
 		<manufacturer>Namcot</manufacturer>
@@ -23217,8 +23274,16 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="zoolj" cloneof="zool" romof="zool" sourcefile="snes/d_snes.cpp">
+		<description>Zool no Yume Bouken (Japan)</description>
+		<year>1993</year>
+		<manufacturer>Infocom - Gremlin Graphics</manufacturer>
+		<rom name="Zool no Yume Bouken (J)(1993)(Infocom - Gremlin Graphics).sfc" size="1048576" crc="5c2a701d"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="zoole" cloneof="zool" romof="zool" sourcefile="snes/d_snes.cpp">
-		<description>Zool - Ninja of the Nth Dimension (Euro)</description>
+		<description>Zool: Ninja of the Nth Dimension (Euro)</description>
 		<year>1993</year>
 		<manufacturer>Gremlin Graphics</manufacturer>
 		<rom name="Zool - Ninja of the Nth Dimension (E)(1993)(Gremlin Graphics).sfc" size="1048576" crc="1188c64e"/>
@@ -23226,18 +23291,10 @@
 		<driver status="good"/>
 	</game>
 	<game name="zool" sourcefile="snes/d_snes.cpp">
-		<description>Zool - Ninja of the Nth Dimension (USA)</description>
+		<description>Zool: Ninja of the Nth Dimension (USA)</description>
 		<year>1993</year>
 		<manufacturer>GameTek - Gremlin Graphics</manufacturer>
 		<rom name="Zool - Ninja of the Nth Dimension (U)(1993)(GameTek - Gremlin Graphics).sfc" size="1048576" crc="3c10daf1"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
-	<game name="zoolj" cloneof="zool" romof="zool" sourcefile="snes/d_snes.cpp">
-		<description>Zool no Yume Bouken (Japan)</description>
-		<year>1993</year>
-		<manufacturer>Infocom - Gremlin Graphics</manufacturer>
-		<rom name="Zool no Yume Bouken (J)(1993)(Infocom - Gremlin Graphics).sfc" size="1048576" crc="5c2a701d"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>

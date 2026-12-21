@@ -850,26 +850,26 @@
 		<driver status="good"/>
 	</game>
 	<game name="cosmicco" sourcefile="atari/d_atari2600.cpp">
-		<description>Cosmic Commuter</description>
+		<description>Cosmic Commuter (USA)</description>
 		<year>1984</year>
 		<manufacturer>Activision</manufacturer>
-		<rom name="Cosmic Commuter (1984)(Activision).bin" size="4096" crc="4939ba40"/>
+		<rom name="Cosmic Commuter (USA)(1984)(Activision).bin" size="4096" crc="4939ba40"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="cosmcorr" sourcefile="atari/d_atari2600.cpp">
-		<description>Cosmic Corridor</description>
+		<description>Cosmic Corridor (USA)</description>
 		<year>1983</year>
-		<manufacturer>Vidco</manufacturer>
-		<rom name="Cosmic Corridor (1983)(Vidco).bin" size="4096" crc="2511afc4"/>
+		<manufacturer>ZiMAG</manufacturer>
+		<rom name="Cosmic Corridor (USA)(1983)(ZiMAG).bin" size="4096" crc="2511afc4"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="cosmcrep" sourcefile="atari/d_atari2600.cpp">
-		<description>Cosmic Creeps</description>
+		<description>Cosmic Creeps (USA)</description>
 		<year>1982</year>
 		<manufacturer>Telesys</manufacturer>
-		<rom name="Cosmic Creeps (1982)(Telesys).bin" size="4096" crc="47aaa2dd"/>
+		<rom name="Cosmic Creeps (USA)(1982)(Telesys).bin" size="4096" crc="47aaa2dd"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1026,6 +1026,15 @@
 		<year>1982</year>
 		<manufacturer>Imagic</manufacturer>
 		<rom name="Demon Attack (USA)(1982)(Imagic).bin" size="4096" crc="818927c1"/>
+		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="demonatkdx" sourcefile="atari/d_atari2600.cpp">
+		<comment>Homebrew</comment>
+		<description>Demon Attack - Deluxe Edition (HB)</description>
+		<year>2026</year>
+		<manufacturer>Alfredtdk</manufacturer>
+		<rom name="Demon Attack - Deluxe Edition (2026)(Alfredtdk).bin" size="16384" crc="ef746957"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1190,34 +1199,42 @@
 		<driver status="good"/>
 	</game>
 	<game name="hazzard" sourcefile="atari/d_atari2600.cpp">
-		<description>Dukes of Hazzard</description>
+		<description>Dukes of Hazzard (USA)</description>
 		<year>1983</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="Dukes of Hazzard (1983)(Atari).bin" size="16384" crc="2db406dc"/>
+		<rom name="Dukes of Hazzard (USA)(1983)(Atari).bin" size="16384" crc="2db406dc"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="et" sourcefile="atari/d_atari2600.cpp">
-		<description>E.T. - The Extra-Terrestrial</description>
+		<description>E.T. - The Extra-Terrestrial (USA)</description>
 		<year>1982</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="E.T. - The Extra-Terrestrial (1982)(Atari).bin" size="8192" crc="6d0a475f"/>
+		<rom name="E.T. - The Extra-Terrestrial (USA)(1982)(Atari).bin" size="8192" crc="6d0a475f"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="earthatt" sourcefile="atari/d_atari2600.cpp">
-		<description>Earth Attack</description>
+		<description>Earth Attack (Canade, Unl)</description>
 		<year>19??</year>
 		<manufacturer>Zellers</manufacturer>
-		<rom name="Earth Attack (19xx)(Zellers).bin" size="4096" crc="82b2f050"/>
+		<rom name="Earth Attack (Canade, Unl)(19xx)(Zellers).bin" size="4096" crc="82b2f050"/>
+		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="earthdie" sourcefile="atari/d_atari2600.cpp">
+		<description>Earth Dies Screaming, The (USA)</description>
+		<year>1983</year>
+		<manufacturer>20th Century Fox</manufacturer>
+		<rom name="Earth Dies Screaming, The (USA)(1983)(20th Century Fox).bin" size="4096" crc="8a6c65f0"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="eggomani" sourcefile="atari/d_atari2600.cpp">
-		<description>Eggomania</description>
+		<description>Eggomania (USA)</description>
 		<year>1982</year>
 		<manufacturer>U.S. Games Corporation</manufacturer>
-		<rom name="Eggomania (1982)(U.S. Games Corporation).bin" size="4096" crc="c78ec927"/>
+		<rom name="Eggomania (USA)(1982)(U.S. Games Corporation).bin" size="4096" crc="c78ec927"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1231,18 +1248,18 @@
 		<driver status="good"/>
 	</game>
 	<game name="eliladdr" sourcefile="atari/d_atari2600.cpp">
-		<description>Eli's Ladder</description>
+		<description>Eli's Ladder (USA)</description>
 		<year>1982</year>
 		<manufacturer>Simage</manufacturer>
-		<rom name="Eli's Ladder (1982)(Simage).bin" size="4096" crc="2c5e6932"/>
+		<rom name="Eli's Ladder (USA)(1982)(Simage).bin" size="4096" crc="2c5e6932"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="encountr" sourcefile="atari/d_atari2600.cpp">
-		<description>Encounter at L-5</description>
+		<description>Encounter at L-5 (USA)</description>
 		<year>1982</year>
 		<manufacturer>Data Age</manufacturer>
-		<rom name="Encounter at L-5 (1982)(Data Age).bin" size="4096" crc="e78fe552"/>
+		<rom name="Encounter at L-5 (USA)(1982)(Data Age).bin" size="4096" crc="e78fe552"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1586,18 +1603,18 @@
 		<driver status="good"/>
 	</game>
 	<game name="ghostman" sourcefile="atari/d_atari2600.cpp">
-		<description>Ghost Manor</description>
+		<description>Ghost Manor (USA)</description>
 		<year>1983</year>
 		<manufacturer>Xonox</manufacturer>
-		<rom name="Ghost Manor (1983)(Xonox).bin" size="8192" crc="6fc46219"/>
+		<rom name="Ghost Manor (USA)(1983)(Xonox).bin" size="8192" crc="6fc46219"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="ghostbst" sourcefile="atari/d_atari2600.cpp">
-		<description>Ghostbusters</description>
+		<description>Ghostbusters (USA)</description>
 		<year>1985</year>
 		<manufacturer>Activision</manufacturer>
-		<rom name="Ghostbusters (1985)(Activision).bin" size="8192" crc="45443d13"/>
+		<rom name="Ghostbusters (USA)(1985)(Activision).bin" size="8192" crc="45443d13"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1611,18 +1628,18 @@
 		<driver status="good"/>
 	</game>
 	<game name="glacierp" sourcefile="atari/d_atari2600.cpp">
-		<description>Glacier Patrol</description>
+		<description>Glacier Patrol (USA)</description>
 		<year>1989</year>
 		<manufacturer>Telegames</manufacturer>
-		<rom name="Glacier Patrol (1989)(Telegames).bin" size="4096" crc="44e77fd6"/>
+		<rom name="Glacier Patrol (USA)(1989)(Telegames).bin" size="4096" crc="44e77fd6"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="glib" sourcefile="atari/d_atari2600.cpp">
-		<description>Glib - Video Word Game</description>
+		<description>Glib: Video Word Game (USA)</description>
 		<year>1983</year>
 		<manufacturer>Selchow &amp; Righter</manufacturer>
-		<rom name="Glib - Video Word Game (1983)(Selchow &amp; Righter).bin" size="4096" crc="50bb03a4"/>
+		<rom name="Glib - Video Word Game (USA)(1983)(Selchow &amp; Righter).bin" size="4096" crc="50bb03a4"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1685,43 +1702,43 @@
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="grandprz" sourcefile="atari/d_atari2600.cpp">
-		<description>Grand Prize</description>
+	<game name="grandprz" cloneof="enduro" romof="enduro" sourcefile="atari/d_atari2600.cpp">
+		<description>Grand Prize (USA, Unl)</description>
 		<year>19??</year>
 		<manufacturer>Funvision</manufacturer>
-		<rom name="Grand Prize (19xx)(Funvision).bin" size="4096" crc="5108d36d"/>
+		<rom name="Grand Prize (USA, Unl)(19xx)(Funvision).bin" size="4096" crc="5108d36d"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="gravitar" sourcefile="atari/d_atari2600.cpp">
-		<description>Gravitar</description>
+		<description>Gravitar (USA)</description>
 		<year>1983</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="Gravitar (1983)(Atari).bin" size="8192" crc="c87fccbe"/>
+		<rom name="Gravitar (USA)(1983)(Atari).bin" size="8192" crc="c87fccbe"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="greatesc" sourcefile="atari/d_atari2600.cpp">
-		<description>Great Escape</description>
+		<description>Great Escape (USA)</description>
 		<year>1983</year>
-		<manufacturer>&lt;unknown&gt;</manufacturer>
-		<rom name="Great Escape (1983)(Unknown).bin" size="4096" crc="99c240c1"/>
+		<manufacturer>Bomb</manufacturer>
+		<rom name="Great Escape (USA)(1983)(Bomb).bin" size="4096" crc="99c240c1"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="gremlins" sourcefile="atari/d_atari2600.cpp">
-		<description>Gremlins</description>
+		<description>Gremlins (USA)</description>
 		<year>1984</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="Gremlins (1984)(Atari).bin" size="8192" crc="48d5991f"/>
+		<rom name="Gremlins (USA)(1984)(Atari).bin" size="8192" crc="48d5991f"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="guardian" sourcefile="atari/d_atari2600.cpp">
-		<description>Guardian</description>
+		<description>Guardian (USA)</description>
 		<year>1982</year>
 		<manufacturer>Apollo</manufacturer>
-		<rom name="Guardian (1982)(Apollo).bin" size="4096" crc="121738f5"/>
+		<rom name="Guardian (USA)(1982)(Apollo).bin" size="4096" crc="121738f5"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1783,74 +1800,84 @@
 		<driver status="good"/>
 	</game>
 	<game name="holehunt" sourcefile="atari/d_atari2600.cpp">
-		<description>Hole Hunter</description>
+		<description>Hole Hunter (Taiwan, Unl)</description>
 		<year>19??</year>
-		<manufacturer>Ariola</manufacturer>
-		<rom name="Hole Hunter (19xx)(Ariola).bin" size="4096" crc="66d5ce67"/>
+		<manufacturer>&lt;unknown&gt;</manufacturer>
+		<rom name="Hole Hunter (Taiwan, Unl)(19xx)(Unknown).bin" size="4096" crc="66d5ce67"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="homerun" sourcefile="atari/d_atari2600.cpp">
-		<description>Home Run - Baseball</description>
+		<description>Home Run (USA)</description>
 		<year>1978</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="Home Run (1978)(Atari).bin" size="2048" crc="45ace998"/>
+		<rom name="Home Run (USA)(1978)(Atari).bin" size="2048" crc="45ace998"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="humancan" sourcefile="atari/d_atari2600.cpp">
-		<description>Human Cannonball - Cannon Man</description>
-		<year>1979</year>
+		<description>Human Cannonball (USA)</description>
+		<year>1978</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="Human Cannonball (1979)(Atari).bin" size="2048" crc="f05a41e1"/>
+		<rom name="Human Cannonball (USA)(1978)(Atari).bin" size="2048" crc="f05a41e1"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="iwantmom" sourcefile="atari/d_atari2600.cpp">
-		<description>I Want My Mommy</description>
+		<description>I Want My Mommy (USA)</description>
 		<year>1983</year>
 		<manufacturer>ZiMAG</manufacturer>
-		<rom name="I Want My Mommy (1983)(ZiMAG).bin" size="4096" crc="57908550"/>
+		<rom name="I Want My Mommy (USA)(1983)(ZiMAG).bin" size="4096" crc="57908550"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="icehock" sourcefile="atari/d_atari2600.cpp">
-		<description>Ice Hockey - Le Hockey Sur Glace</description>
+		<description>Ice Hockey (USA)</description>
 		<year>1981</year>
 		<manufacturer>Activision</manufacturer>
-		<rom name="Ice Hockey (1981)(Activision).bin" size="4096" crc="adab8cdf"/>
+		<rom name="Ice Hockey (USA)(1981)(Activision).bin" size="4096" crc="adab8cdf"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="ikari" sourcefile="atari/d_atari2600.cpp">
-		<description>Ikari Warriors</description>
+		<description>Ikari Warriors (USA)</description>
 		<year>1989</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="Ikari Warriors (1989)(Atari).bin" size="16384" crc="5b7ce555"/>
+		<rom name="Ikari Warriors (USA)(1989)(Atari).bin" size="16384" crc="5b7ce555"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="imagicsl" sourcefile="atari/d_atari2600.cpp">
-		<description>Imagic Selector ROM</description>
+		<comment>Demo</comment>
+		<description>Imagic Selector ROM (USA)</description>
 		<year>1982</year>
 		<manufacturer>Imagic</manufacturer>
-		<rom name="Imagic Selector ROM (1982)(Imagic).bin" size="4096" crc="552e3b21"/>
+		<rom name="Imagic Selector ROM (USA)(1982)(Imagic).bin" size="4096" crc="552e3b21"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="immiesag" sourcefile="atari/d_atari2600.cpp">
-		<description>Immies &amp; Aggies</description>
+	<game name="immiesag" cloneof="immiesagp" romof="immiesagp" sourcefile="atari/d_atari2600.cpp">
+		<description>Immies &amp; Aggies (Brazil, Unl)</description>
 		<year>1983</year>
 		<manufacturer>CCE</manufacturer>
-		<rom name="Immies &amp; Aggies (1983)(CCE).bin" size="4096" crc="bfd8c8f9"/>
+		<rom name="Immies &amp; Aggies (Brazil, Unl)(1983)(CCE).bin" size="4096" crc="bfd8c8f9"/>
+		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="immiesagp" sourcefile="atari/d_atari2600.cpp">
+		<comment>Prototype</comment>
+		<description>Immies &amp; Aggies (USA, Prototype)</description>
+		<year>1983</year>
+		<manufacturer>ZiMAG</manufacturer>
+		<rom name="Immies &amp; Aggies (USA, Proto)(1983)(ZiMAG).bin" size="4096" crc="86244c24"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="incagold" sourcefile="atari/d_atari2600.cpp">
-		<description>Inca Gold</description>
+		<description>Inca Gold (Canada, Unl)</description>
 		<year>19??</year>
 		<manufacturer>Zellers</manufacturer>
-		<rom name="Inca Gold (19xx)(Zellers).bin" size="4096" crc="f06e8235"/>
+		<rom name="Inca Gold (Canada, Unl)(19xx)(Zellers).bin" size="4096" crc="f06e8235"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1888,18 +1915,18 @@
 		<driver status="good"/>
 	</game>
 	<game name="jbond" sourcefile="atari/d_atari2600.cpp">
-		<description>James Bond 007</description>
+		<description>James Bond 007 (USA)</description>
 		<year>1983</year>
 		<manufacturer>Parker Brothers</manufacturer>
-		<rom name="James Bond 007 (1983)(Parker Brothers).bin" size="8192" crc="34d3ffc8"/>
+		<rom name="James Bond 007 (USA)(1983)(Parker Brothers).bin" size="8192" crc="34d3ffc8"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="jawbreak" sourcefile="atari/d_atari2600.cpp">
-		<description>Jawbreaker</description>
+		<description>Jawbreaker (USA)</description>
 		<year>1982</year>
 		<manufacturer>Tigervision</manufacturer>
-		<rom name="Jawbreaker (1982)(Tigervision).bin" size="4096" crc="fc11bf67"/>
+		<rom name="Jawbreaker (USA)(1982)(Tigervision).bin" size="4096" crc="fc11bf67"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1913,18 +1940,18 @@
 		<driver status="good"/>
 	</game>
 	<game name="journey" sourcefile="atari/d_atari2600.cpp">
-		<description>Journey Escape</description>
+		<description>Journey Escape (USA)</description>
 		<year>1982</year>
 		<manufacturer>Data Age</manufacturer>
-		<rom name="Journey Escape (1982)(Data Age).bin" size="4096" crc="52ff8027"/>
+		<rom name="Journey Escape (USA)(1982)(Data Age).bin" size="4096" crc="52ff8027"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="joust" sourcefile="atari/d_atari2600.cpp">
-		<description>Joust</description>
+		<description>Joust (USA)</description>
 		<year>1983</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="Joust (1983)(Atari).bin" size="8192" crc="a07b3304"/>
+		<rom name="Joust (USA)(1983)(Atari).bin" size="8192" crc="a07b3304"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -2010,6 +2037,15 @@
 		<year>1983</year>
 		<manufacturer>Activision</manufacturer>
 		<rom name="Keystone Kapers (USA)(1983)(Activision).bin" size="4096" crc="3e55f3a1"/>
+		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="keykaperenh" sourcefile="atari/d_atari2600.cpp">
+		<comment>Homebrew, SARA Superchip (128 bytes extra RAM)</comment>
+		<description>Keystone Kapers Enhanced (HB)</description>
+		<year>2026</year>
+		<manufacturer>Alfredtdk</manufacturer>
+		<rom name="Keystone Kapers Enhanced (2026)(Alfredtdk).bin" size="32768" crc="9d112b03"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -2281,8 +2317,8 @@
 	<game name="megafrce" sourcefile="atari/d_atari2600.cpp">
 		<description>Mega Force (USA)</description>
 		<year>1982</year>
-		<manufacturer>20th Century Fox Video Games</manufacturer>
-		<rom name="Mega Force (USA)(1982)(20th Century Fox Video Games).bin" size="4096" crc="9e6ae8c2"/>
+		<manufacturer>20th Century Fox</manufacturer>
+		<rom name="Mega Force (USA)(1982)(20th Century Fox).bin" size="4096" crc="9e6ae8c2"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -2376,58 +2412,67 @@
 		<driver status="good"/>
 	</game>
 	<game name="montezum" sourcefile="atari/d_atari2600.cpp">
-		<description>Montezuma's Revenge - Featuring Panama Joe</description>
+		<description>Montezuma's Revenge ~ Featuring Panama Joe (USA)</description>
 		<year>1984</year>
 		<manufacturer>Parker Brothers</manufacturer>
-		<rom name="Montezuma's Revenge - Featuring Panama Joe (1984)(Parker Brothers).bin" size="8192" crc="e680a1c9"/>
+		<rom name="Montezuma's Revenge - Featuring Panama Joe (USA)(1984)(Parker Brothers).bin" size="8192" crc="e680a1c9"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="mpatrol" sourcefile="atari/d_atari2600.cpp">
-		<description>Moon Patrol</description>
+		<description>Moon Patrol (USA)</description>
 		<year>1983</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="Moon Patrol (1983)(Atari).bin" size="8192" crc="d641ef2d"/>
+		<rom name="Moon Patrol (USA)(1983)(Atari).bin" size="8192" crc="d641ef2d"/>
+		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="mpatrolenh" sourcefile="atari/d_atari2600.cpp">
+		<comment>Homebrew</comment>
+		<description>Moon Patrol Enhanced (HB)</description>
+		<year>2026</year>
+		<manufacturer>Alfredtdk</manufacturer>
+		<rom name="Moon Patrol Enhanced (2026)(Alfredtdk).bin" size="32768" crc="4426f287"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="moonswep" sourcefile="atari/d_atari2600.cpp">
-		<description>Moonsweeper</description>
+		<description>Moonsweeper (USA)</description>
 		<year>1983</year>
 		<manufacturer>Imagic</manufacturer>
-		<rom name="Moonsweeper (1983)(Imagic).bin" size="8192" crc="450b5c57"/>
+		<rom name="Moonsweeper (USA)(1983)(Imagic).bin" size="8192" crc="450b5c57"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="motolasr" sourcefile="atari/d_atari2600.cpp">
-		<description>Moto Laser</description>
+	<game name="motolasr" cloneof="megafrce" romof="megafrce" sourcefile="atari/d_atari2600.cpp">
+		<description>Moto Laser (Brazil, Unl)</description>
 		<year>19??</year>
 		<manufacturer>Star Game</manufacturer>
-		<rom name="Moto Laser (19xx)(Star Game).bin" size="4096" crc="c71bc0d3"/>
+		<rom name="Moto Laser (Brazil, Unl)(19xx)(Star Game).bin" size="4096" crc="c71bc0d3"/>
+		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="motocrs" cloneof="motoxrac" romof="motoxrac" sourcefile="atari/d_atari2600.cpp">
+		<description>Motocross (Brazil, Unl)</description>
+		<year>19??</year>
+		<manufacturer>Joystik</manufacturer>
+		<rom name="Motocross (Brazil, Unl)(19xx)(Joystik).bin" size="8192" crc="1bd58e61"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="motoxrac" sourcefile="atari/d_atari2600.cpp">
-		<description>Motocross Racer</description>
-		<year>1983</year>
+		<description>Motocross Racer (USA)</description>
+		<year>1984</year>
 		<manufacturer>Xonox</manufacturer>
-		<rom name="Motocross Racer (1983)(Xonox).bin" size="8192" crc="0d1bc1cb"/>
-		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
-	<game name="motocrs" sourcefile="atari/d_atari2600.cpp">
-		<description>Motocross</description>
-		<year>19??</year>
-		<manufacturer>Joystik</manufacturer>
-		<rom name="Motocross (19xx)(Joystik).bin" size="8192" crc="1bd58e61"/>
+		<rom name="Motocross Racer (USA)(1984)(Xonox).bin" size="8192" crc="0d1bc1cb"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="motorod" sourcefile="atari/d_atari2600.cpp">
-		<description>MotoRodeo</description>
+		<description>MotoRodeo (USA)</description>
 		<year>1990</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="MotoRodeo (1990)(Atari).bin" size="16384" crc="89998e29"/>
+		<rom name="MotoRodeo (USA)(1990)(Atari).bin" size="16384" crc="89998e29"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -2985,18 +3030,18 @@
 		<driver status="good"/>
 	</game>
 	<game name="ramit" sourcefile="atari/d_atari2600.cpp">
-		<description>Ram It</description>
+		<description>Ram It (USA)</description>
 		<year>1982</year>
 		<manufacturer>Telesys</manufacturer>
-		<rom name="Ram It (1982)(Telesys).bin" size="4096" crc="582d5b62"/>
+		<rom name="Ram It (USA)(1982)(Telesys).bin" size="4096" crc="582d5b62"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="rampage" sourcefile="atari/d_atari2600.cpp">
-		<description>Rampage!</description>
+		<description>Rampage! (USA)</description>
 		<year>1989</year>
 		<manufacturer>Activision</manufacturer>
-		<rom name="Rampage! (1989)(Activision).bin" size="16384" crc="f0b446ac"/>
+		<rom name="Rampage! (USA)(1989)(Activision).bin" size="16384" crc="f0b446ac"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -3009,50 +3054,50 @@
 		<driver status="good"/>
 	</game>
 	<game name="rsbaseb" sourcefile="atari/d_atari2600.cpp">
-		<description>RealSports Baseball</description>
+		<description>RealSports Baseball (USA)</description>
 		<year>1982</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="RealSports Baseball (1982)(Atari).bin" size="8192" crc="3c5a1b5f"/>
+		<rom name="RealSports Baseball (USA)(1982)(Atari).bin" size="8192" crc="3c5a1b5f"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="rsboxing" sourcefile="atari/d_atari2600.cpp">
-		<description>RealSports Boxing</description>
+		<description>RealSports Boxing (USA)</description>
 		<year>1987</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="RealSports Boxing (1987)(Atari).bin" size="16384" crc="3398a1b2"/>
+		<rom name="RealSports Boxing (USA)(1987)(Atari).bin" size="16384" crc="3398a1b2"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="rsfootb" sourcefile="atari/d_atari2600.cpp">
-		<description>RealSports Football</description>
+		<description>RealSports Football (USA)</description>
 		<year>1982</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="RealSports Football (1982)(Atari).bin" size="8192" crc="f89f64ef"/>
+		<rom name="RealSports Football (USA)(1982)(Atari).bin" size="8192" crc="f89f64ef"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="rssoccer" sourcefile="atari/d_atari2600.cpp">
-		<description>RealSports Soccer - Football - RealSports Soccer</description>
+		<description>RealSports Soccer (USA)</description>
 		<year>1983</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="RealSports Soccer (1983)(Atari).bin" size="8192" crc="02d89819"/>
+		<rom name="RealSports Soccer (USA)(1983)(Atari).bin" size="8192" crc="02d89819"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="rstennis" sourcefile="atari/d_atari2600.cpp">
-		<description>RealSports Tennis</description>
+		<description>RealSports Tennis (USA)</description>
 		<year>1983</year>
-		<manufacturer>&lt;unknown&gt;</manufacturer>
-		<rom name="RealSports Tennis (1983)(Unknown).bin" size="8192" crc="379001a0"/>
+		<manufacturer>Atari</manufacturer>
+		<rom name="RealSports Tennis (USA)(1983)(Atari).bin" size="8192" crc="379001a0"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="rsvolley" sourcefile="atari/d_atari2600.cpp">
-		<description>RealSports Volleyball</description>
+		<description>RealSports Volleyball (USA)</description>
 		<year>1982</year>
 		<manufacturer>Atari</manufacturer>
-		<rom name="RealSports Volleyball (1982)(Atari).bin" size="4096" crc="54fc9eb2"/>
+		<rom name="RealSports Volleyball (USA)(1982)(Atari).bin" size="4096" crc="54fc9eb2"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -3066,42 +3111,42 @@
 		<driver status="good"/>
 	</game>
 	<game name="rescuete" sourcefile="atari/d_atari2600.cpp">
-		<description>Rescue Terra I</description>
+		<description>Rescue Terra I (USA)</description>
 		<year>1982</year>
 		<manufacturer>VentureVision</manufacturer>
-		<rom name="Rescue Terra I (1982)(VentureVision).bin" size="4096" crc="a509ad53"/>
+		<rom name="Rescue Terra I (USA)(1982)(VentureVision).bin" size="4096" crc="a509ad53"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="resgate" sourcefile="atari/d_atari2600.cpp">
-		<description>Resgate Espacial</description>
+	<game name="resgate" cloneof="moonswep" romof="moonswep" sourcefile="atari/d_atari2600.cpp">
+		<description>Resgate Espacial (Brazil, Unl)</description>
 		<year>19??</year>
 		<manufacturer>CCE</manufacturer>
-		<rom name="Resgate Espacial (19xx)(CCE).bin" size="8192" crc="0c139bb8"/>
+		<rom name="Resgate Espacial (Brazil, Unl)(19xx)(CCE).bin" size="8192" crc="0c139bb8"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="beeftom" sourcefile="atari/d_atari2600.cpp">
-		<description>Revenge of the Beefsteak Tomatoes</description>
+		<description>Revenge of the Beefsteak Tomatoes (USA)</description>
 		<year>1982</year>
-		<manufacturer>20th Century Fox Video Games</manufacturer>
-		<rom name="Revenge of the Beefsteak Tomatoes (1982)(20th Century Fox Video Games).bin" size="4096" crc="243a36df"/>
+		<manufacturer>20th Century Fox</manufacturer>
+		<rom name="Revenge of the Beefsteak Tomatoes (USA)(1982)(20th Century Fox).bin" size="4096" crc="243a36df"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="rsphinx" sourcefile="atari/d_atari2600.cpp">
-		<description>Riddle of the Sphinx</description>
+		<description>Riddle of the Sphinx (USA)</description>
 		<year>1982</year>
 		<manufacturer>Imagic</manufacturer>
-		<rom name="Riddle of the Sphinx (1982)(Imagic).bin" size="4096" crc="183a87e3"/>
+		<rom name="Riddle of the Sphinx (USA)(1982)(Imagic).bin" size="4096" crc="183a87e3"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="rpatrol" sourcefile="atari/d_atari2600.cpp">
-		<description>River Patrol</description>
+		<description>River Patrol (USA)</description>
 		<year>1984</year>
 		<manufacturer>Tigervision</manufacturer>
-		<rom name="River Patrol (1984)(Tigervision).bin" size="8192" crc="c820bd75"/>
+		<rom name="River Patrol (USA)(1984)(Tigervision).bin" size="8192" crc="c820bd75"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -3205,6 +3250,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="rubikcub3d" sourcefile="atari/d_atari2600.cpp">
+		<comment>Prototype</comment>
+		<description>Rubik's Cube 3-D (USA, Prototype)</description>
+		<year>1982</year>
+		<manufacturer>Atari</manufacturer>
+		<rom name="Rubik's Cube 3-D (USA, Proto)(1982)(Atari).bin" size="4096" crc="47bfd42c"/>
+		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="rubyq" sourcefile="atari/d_atari2600.cpp">
 		<comment>Homebrew, CDFJ coprocessor</comment>
 		<description>rubyQ (HB)</description>
@@ -3297,6 +3351,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="secretag" sourcefile="atari/d_atari2600.cpp">
+		<comment>Prototype</comment>
+		<description>Secret Agent (USA, Proto)</description>
+		<year>1983</year>
+		<manufacturer>Data Age</manufacturer>
+		<rom name="Secret Agent (USA, Proto)(1983)(Data Age).bin" size="4096" crc="d16c45f9"/>
+		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="squest" sourcefile="atari/d_atari2600.cpp">
 		<comment>SARA Superchip (128 bytes extra RAM)</comment>
 		<description>Secret Quest (USA)</description>
@@ -3324,34 +3387,34 @@
 		<driver status="good"/>
 	</game>
 	<game name="shooting" sourcefile="atari/d_atari2600.cpp">
-		<description>Shootin' Gallery</description>
+		<description>Shootin' Gallery (USA)</description>
 		<year>1982</year>
 		<manufacturer>Imagic</manufacturer>
-		<rom name="Shootin' Gallery (1982)(Imagic).bin" size="4096" crc="b89aff8b"/>
+		<rom name="Shootin' Gallery (USA)(1982)(Imagic).bin" size="4096" crc="b89aff8b"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="shuttlor" sourcefile="atari/d_atari2600.cpp">
-		<description>Shuttle Orbiter</description>
+		<description>Shuttle Orbiter (USA)</description>
 		<year>1983</year>
 		<manufacturer>Avalon Hill</manufacturer>
-		<rom name="Shuttle Orbiter (1983)(Avalon Hill).bin" size="4096" crc="253d6396"/>
+		<rom name="Shuttle Orbiter (USA)(1983)(Avalon Hill).bin" size="4096" crc="253d6396"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="sirlance" sourcefile="atari/d_atari2600.cpp">
-		<description>Sir Lancelot</description>
+		<description>Sir Lancelot (USA)</description>
 		<year>1983</year>
 		<manufacturer>Xonox</manufacturer>
-		<rom name="Sir Lancelot (1983)(Xonox).bin" size="8192" crc="eb792891"/>
+		<rom name="Sir Lancelot (USA)(1983)(Xonox).bin" size="8192" crc="eb792891"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="skateb" sourcefile="atari/d_atari2600.cpp">
-		<description>Skate Boardin'</description>
+		<description>Skate Boardin' (USA)</description>
 		<year>1987</year>
 		<manufacturer>Absolute Entertainment</manufacturer>
-		<rom name="Skate Boardin' (1987)(Absolute Entertainment).bin" size="8192" crc="6ee721f7"/>
+		<rom name="Skate Boardin' (USA)(1987)(Absolute Entertainment).bin" size="8192" crc="6ee721f7"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -4190,14 +4253,6 @@
 		<year>1983</year>
 		<manufacturer>Wizard Video Games</manufacturer>
 		<rom name="Texas Chainsaw Massacre, The (USA)(1983)(Wizard Video Games).bin" size="4096" crc="ec389caa"/>
-		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
-	<game name="earthdie" sourcefile="atari/d_atari2600.cpp">
-		<description>The Earth Dies Screaming</description>
-		<year>1983</year>
-		<manufacturer>20th Century Fox Video Games</manufacturer>
-		<rom name="The Earth Dies Screaming (1983)(20th Century Fox Video Games).bin" size="4096" crc="8a6c65f0"/>
 		<video type="raster" orientation="horizontal" width="320" height="456" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>

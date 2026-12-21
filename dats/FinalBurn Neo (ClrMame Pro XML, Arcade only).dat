@@ -35546,6 +35546,56 @@
 		<video type="raster" orientation="vertical" width="224" height="260" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
+	<game name="cchasm" sourcefile="pre90s/d_cchasm.cpp">
+		<description>Cosmic Chasm (set 1)</description>
+		<year>1983</year>
+		<manufacturer>Cinematronics / GCE</manufacturer>
+		<rom name="chasm.u4" size="4096" crc="19244f25"/>
+		<rom name="chasm.u12" size="4096" crc="5d702c7d"/>
+		<rom name="chasm.u8" size="4096" crc="56a7ce8a"/>
+		<rom name="chasm.u16" size="4096" crc="2e192db0"/>
+		<rom name="chasm.u3" size="4096" crc="9c71c600"/>
+		<rom name="chasm.u11" size="4096" crc="a4eb59a5"/>
+		<rom name="chasm.u7" size="4096" crc="8308dd6e"/>
+		<rom name="chasm.u15" size="4096" crc="9d3abf97"/>
+		<rom name="u2" size="4096" crc="4e076ae7"/>
+		<rom name="u10" size="4096" crc="cc9e19ca"/>
+		<rom name="chasm.u6" size="4096" crc="a96525d2"/>
+		<rom name="chasm.u14" size="4096" crc="8e426628"/>
+		<rom name="u1" size="4096" crc="88b71027"/>
+		<rom name="chasm.u9" size="4096" crc="d90c9773"/>
+		<rom name="chasm.u5" size="4096" crc="e4a58b7d"/>
+		<rom name="chasm.u13" size="4096" crc="877e849c"/>
+		<rom name="2732.bin" size="4096" crc="715adc4a"/>
+		<rom name="pal12l6.u76" size="52" crc="a30e02b7"/>
+		<rom name="pal12l6.u77" size="52" crc="458b9cdb"/>
+		<video type="vector" orientation="vertical" width="480" height="640" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="cchasm1" cloneof="cchasm" romof="cchasm" sourcefile="pre90s/d_cchasm.cpp">
+		<description>Cosmic Chasm (set 2)</description>
+		<year>1983</year>
+		<manufacturer>Cinematronics / GCE</manufacturer>
+		<rom name="chasm.u4" merge="chasm.u4" size="4096" crc="19244f25"/>
+		<rom name="chasm.u12" merge="chasm.u12" size="4096" crc="5d702c7d"/>
+		<rom name="chasm.u8" merge="chasm.u8" size="4096" crc="56a7ce8a"/>
+		<rom name="chasm.u16" merge="chasm.u16" size="4096" crc="2e192db0"/>
+		<rom name="chasm.u3" merge="chasm.u3" size="4096" crc="9c71c600"/>
+		<rom name="chasm.u11" merge="chasm.u11" size="4096" crc="a4eb59a5"/>
+		<rom name="chasm.u7" merge="chasm.u7" size="4096" crc="8308dd6e"/>
+		<rom name="chasm.u15" merge="chasm.u15" size="4096" crc="9d3abf97"/>
+		<rom name="chasm.u2" size="4096" crc="008b26ef"/>
+		<rom name="chasm.u10" size="4096" crc="c2c532a3"/>
+		<rom name="chasm.u6" merge="chasm.u6" size="4096" crc="a96525d2"/>
+		<rom name="chasm.u14" merge="chasm.u14" size="4096" crc="8e426628"/>
+		<rom name="chasm.u1" size="4096" crc="e02293f8"/>
+		<rom name="chasm.u9" merge="chasm.u9" size="4096" crc="d90c9773"/>
+		<rom name="chasm.u5" merge="chasm.u5" size="4096" crc="e4a58b7d"/>
+		<rom name="chasm.u13" merge="chasm.u13" size="4096" crc="877e849c"/>
+		<rom name="2732.bin" merge="2732.bin" size="4096" crc="715adc4a"/>
+		<video type="vector" orientation="vertical" width="480" height="640" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
 	<game name="cosmccop" sourcefile="irem/d_m72.cpp">
 		<description>Cosmic Cop (World)</description>
 		<year>1991</year>
@@ -121189,51 +121239,51 @@
 	</game>
 	<game name="mk3trlgy" cloneof="umk3" romof="umk3" sourcefile="midway/d_wunit.cpp">
 		<comment>Hack</comment>
-		<description>Mortal Kombat Trilogy (Hack, Backport RC1)</description>
+		<description>Mortal Kombat Trilogy (Hack, Backport RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="mk3trlgy.u54" size="1048576" crc="e9d50273"/>
-		<rom name="mk3trlgy.u63" size="1048576" crc="881ed5db"/>
-		<rom name="l2.0_mortal_kombat_3_u2_ultimate.u2" size="1048576" crc="0785c589"/>
+		<rom name="mk3trlgy.u54" size="1048576" crc="b4af27b0"/>
+		<rom name="mk3trlgy.u63" size="1048576" crc="f8bc5fda"/>
+		<rom name="l2.0_mortal_kombat_3_u2_ultimate.u2" size="1048576" crc="4bcc5351"/>
 		<rom name="l1_mortal_kombat_3_u3_music_spch.u3" merge="l1_mortal_kombat_3_u3_music_spch.u3" size="1048576" crc="856fe411"/>
 		<rom name="l1_mortal_kombat_3_u4_music_spch.u4" merge="l1_mortal_kombat_3_u4_music_spch.u4" size="1048576" crc="428a406f"/>
 		<rom name="l1_mortal_kombat_3_u5_music_spch.u5" merge="l1_mortal_kombat_3_u5_music_spch.u5" size="1048576" crc="3b98a09f"/>
-		<rom name="mk3trlgy.u6" size="1048576" crc="3fae9bf2"/>
-		<rom name="mk3trlgy.u7" size="1048576" crc="df1e314d"/>
+		<rom name="mk3trlgy.u6" size="1048576" crc="74450131"/>
+		<rom name="mk3trlgy.u7" size="1048576" crc="4636f7e8"/>
 		<rom name="mk3trlgy.u8" size="1048576" crc="b2df249d"/>
 		<rom name="mk3trlgy.u9" size="1048576" crc="956bac74"/>
 		<rom name="l1_mortal_kombat_3_u133_game_rom.u133" merge="l1_mortal_kombat_3_u133_game_rom.u133" size="1048576" crc="79b94667"/>
 		<rom name="l1_mortal_kombat_3_u132_game_rom.u132" merge="l1_mortal_kombat_3_u132_game_rom.u132" size="1048576" crc="13e95228"/>
 		<rom name="l1_mortal_kombat_3_u131_game_rom.u131" merge="l1_mortal_kombat_3_u131_game_rom.u131" size="1048576" crc="41001e30"/>
 		<rom name="l1_mortal_kombat_3_u130_game_rom.u130" merge="l1_mortal_kombat_3_u130_game_rom.u130" size="1048576" crc="49379dd7"/>
-		<rom name="l1_mortal_kombat_3_u129_game_rom.u129" size="1048576" crc="ccce19cf"/>
-		<rom name="l1_mortal_kombat_3_u128_game_rom.u128" size="1048576" crc="7ea44cdf"/>
-		<rom name="l1_mortal_kombat_3_u127_game_rom.u127" size="1048576" crc="b152aefc"/>
-		<rom name="l1_mortal_kombat_3_u126_game_rom.u126" size="1048576" crc="a524170f"/>
-		<rom name="l1_mortal_kombat_3_u125_game_rom.u125" size="1048576" crc="2eafc5ed"/>
-		<rom name="l1_mortal_kombat_3_u124_game_rom.u124" size="1048576" crc="7d81d3ee"/>
-		<rom name="l1_mortal_kombat_3_u123_game_rom.u123" size="1048576" crc="4d99019e"/>
-		<rom name="l1_mortal_kombat_3_u122_game_rom.u122" size="1048576" crc="3c9a55c8"/>
-		<rom name="umk-u121.bin" size="1048576" crc="6aa9e6a2"/>
-		<rom name="umk-u120.bin" size="1048576" crc="ddacb697"/>
-		<rom name="umk-u119.bin" size="1048576" crc="19d63c9b"/>
-		<rom name="umk-u118.bin" size="1048576" crc="26091470"/>
-		<rom name="umk-u113.bin" size="1048576" crc="a375fff3"/>
-		<rom name="umk-u112.bin" size="1048576" crc="a9181612"/>
-		<rom name="umk-u111.bin" size="1048576" crc="cb0fa37d"/>
-		<rom name="umk-u110.bin" size="1048576" crc="6d9beb26"/>
-		<rom name="mk3trlgy.u109" size="1048576" crc="3c4143f2"/>
-		<rom name="mk3trlgy.u108" size="1048576" crc="a15c6cc6"/>
-		<rom name="mk3trlgy.u107" size="1048576" crc="badcb45e"/>
-		<rom name="mk3trlgy.u106" size="1048576" crc="eca04917"/>
-		<rom name="mk3trlgy.u105" size="1048576" crc="8fb7bf4e"/>
-		<rom name="mk3trlgy.u104" size="1048576" crc="a1604083"/>
-		<rom name="mk3trlgy.u103" size="1048576" crc="e114be49"/>
-		<rom name="mk3trlgy.u102" size="1048576" crc="77fc3f35"/>
-		<rom name="mk3trlgy.u117" size="1048576" crc="cf2963f1"/>
-		<rom name="mk3trlgy.u116" size="1048576" crc="df05537e"/>
-		<rom name="mk3trlgy.u115" size="1048576" crc="cf593896"/>
-		<rom name="mk3trlgy.u114" size="1048576" crc="7c928441"/>
+		<rom name="l1_mortal_kombat_3_u129_game_rom.u129" merge="l1_mortal_kombat_3_u129_game_rom.u129" size="1048576" crc="a8b41803"/>
+		<rom name="l1_mortal_kombat_3_u128_game_rom.u128" merge="l1_mortal_kombat_3_u128_game_rom.u128" size="1048576" crc="b410d72f"/>
+		<rom name="l1_mortal_kombat_3_u127_game_rom.u127" merge="l1_mortal_kombat_3_u127_game_rom.u127" size="1048576" crc="bd985be7"/>
+		<rom name="l1_mortal_kombat_3_u126_game_rom.u126" merge="l1_mortal_kombat_3_u126_game_rom.u126" size="1048576" crc="e7c32cf4"/>
+		<rom name="l1_mortal_kombat_3_u125_game_rom.u125" merge="l1_mortal_kombat_3_u125_game_rom.u125" size="1048576" crc="9a52227e"/>
+		<rom name="l1_mortal_kombat_3_u124_game_rom.u124" merge="l1_mortal_kombat_3_u124_game_rom.u124" size="1048576" crc="5c750ebc"/>
+		<rom name="l1_mortal_kombat_3_u123_game_rom.u123" merge="l1_mortal_kombat_3_u123_game_rom.u123" size="1048576" crc="f0ab88a8"/>
+		<rom name="l1_mortal_kombat_3_u122_game_rom.u122" merge="l1_mortal_kombat_3_u122_game_rom.u122" size="1048576" crc="9b87cdac"/>
+		<rom name="umk-u121.bin" merge="umk-u121.bin" size="1048576" crc="cc4b95db"/>
+		<rom name="umk-u120.bin" merge="umk-u120.bin" size="1048576" crc="1c8144cd"/>
+		<rom name="umk-u119.bin" merge="umk-u119.bin" size="1048576" crc="5f10c543"/>
+		<rom name="umk-u118.bin" merge="umk-u118.bin" size="1048576" crc="de0c4488"/>
+		<rom name="umk-u113.bin" merge="umk-u113.bin" size="1048576" crc="99d74a1e"/>
+		<rom name="umk-u112.bin" merge="umk-u112.bin" size="1048576" crc="b5a46488"/>
+		<rom name="umk-u111.bin" merge="umk-u111.bin" size="1048576" crc="a87523c8"/>
+		<rom name="umk-u110.bin" merge="umk-u110.bin" size="1048576" crc="0038f205"/>
+		<rom name="mk3trlgy.u109" size="1048576" crc="cba21901"/>
+		<rom name="mk3trlgy.u108" size="1048576" crc="3865b501"/>
+		<rom name="mk3trlgy.u107" size="1048576" crc="ce026271"/>
+		<rom name="mk3trlgy.u106" size="1048576" crc="61b0e9da"/>
+		<rom name="mk3trlgy.u105" size="1048576" crc="bd7b9467"/>
+		<rom name="mk3trlgy.u104" size="1048576" crc="5160673f"/>
+		<rom name="mk3trlgy.u103" size="1048576" crc="16b519a5"/>
+		<rom name="mk3trlgy.u102" size="1048576" crc="389e6c48"/>
+		<rom name="mk3trlgy.u117" size="1048576" crc="685f439b"/>
+		<rom name="mk3trlgy.u116" size="1048576" crc="c01ad967"/>
+		<rom name="mk3trlgy.u115" size="1048576" crc="690c7ee9"/>
+		<rom name="mk3trlgy.u114" size="1048576" crc="03833589"/>
 		<rom name="463_mk3_ultimate.u64" merge="463_mk3_ultimate.u64" size="4105" crc="4f425218"/>
 		<video type="raster" orientation="horizontal" width="400" height="254" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -181219,18 +181269,18 @@
 	</game>
 	<game name="sfa3max" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha 3 MAX (Hack, USA RC3)</description>
+		<description>Street Fighter Alpha 3 MAX (Hack, USA RC4)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3max.03c" size="524288" crc="22a62117"/>
-		<rom name="sz3max.04c" size="524288" crc="f4d0fe94"/>
+		<rom name="sz3max.03c" size="524288" crc="b7884652"/>
+		<rom name="sz3max.04c" size="524288" crc="8b09bdef"/>
 		<rom name="sz3max.05c" size="524288" crc="49e2fce9"/>
 		<rom name="sz3up.06c" size="524288" crc="5d665555"/>
 		<rom name="sz3up.07c" size="524288" crc="1c11e502"/>
 		<rom name="sz3upu.08c" size="524288" crc="5b028e0b"/>
-		<rom name="sz3max.09c" size="524288" crc="a0c83505"/>
-		<rom name="sz3max.10b" size="524288" crc="c46f3acc"/>
-		<rom name="sz3max.prg" size="4194304" crc="f69a6a06"/>
+		<rom name="sz3max.09c" size="524288" crc="47403a26"/>
+		<rom name="sz3max.10b" size="524288" crc="30f386d5"/>
+		<rom name="sz3max.prg" size="4194304" crc="fbdef53a"/>
 		<rom name="sz3max.win" size="4194304" crc="0370c96c"/>
 		<rom name="sz3max.13m" size="4194304" crc="2d5ed1b2"/>
 		<rom name="sz3max.15m" size="4194304" crc="eb4a5ad4"/>
@@ -181240,10 +181290,10 @@
 		<rom name="sz3upu.16m" size="4194304" crc="9c27b2d3"/>
 		<rom name="sz3upu.18m" size="4194304" crc="a9b270ee"/>
 		<rom name="sz3upu.20m" size="4194304" crc="cfd45e7b"/>
-		<rom name="sz3max.21m" size="4194304" crc="f7f45b98"/>
-		<rom name="sz3max.23m" size="4194304" crc="35a03889"/>
-		<rom name="sz3max.25m" size="4194304" crc="dce5c4e4"/>
-		<rom name="sz3max.27m" size="4194304" crc="966eb695"/>
+		<rom name="sz3max.21m" size="4194304" crc="9bf0a33d"/>
+		<rom name="sz3max.23m" size="4194304" crc="23ae1095"/>
+		<rom name="sz3max.25m" size="4194304" crc="c43d6378"/>
+		<rom name="sz3max.27m" size="4194304" crc="420e7ed2"/>
 		<rom name="sz3max.22m" size="4194304" crc="f5bf8e13"/>
 		<rom name="sz3max.24m" size="4194304" crc="7ea40f8e"/>
 		<rom name="sz3max.26m" size="4194304" crc="7ed7e691"/>
@@ -181289,18 +181339,18 @@
 	</game>
 	<game name="sfa3up" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha 3 Upper (Hack, USA RC6)</description>
+		<description>Street Fighter Alpha 3 Upper (Hack, USA RC7)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3upu.03c" size="524288" crc="1e67bf34"/>
-		<rom name="sz3upu.04c" size="524288" crc="59701a51"/>
+		<rom name="sz3upu.03c" size="524288" crc="40262829"/>
+		<rom name="sz3upu.04c" size="524288" crc="e5505514"/>
 		<rom name="sz3up.05c" size="524288" crc="e88579d0"/>
 		<rom name="sz3up.06c" size="524288" crc="5d665555"/>
 		<rom name="sz3up.07c" size="524288" crc="1c11e502"/>
 		<rom name="sz3upu.08c" size="524288" crc="5b028e0b"/>
-		<rom name="sz3upu.09c" size="524288" crc="8bed7469"/>
-		<rom name="sz3upu.10b" size="524288" crc="bb152862"/>
-		<rom name="sz3upu.prg" size="4194304" crc="6e3bd219"/>
+		<rom name="sz3upu.09c" size="524288" crc="509f3e83"/>
+		<rom name="sz3upu.10b" size="524288" crc="4f89947b"/>
+		<rom name="sz3upu.prg" size="4194304" crc="cbe65e62"/>
 		<rom name="sz3upu.13m" size="4194304" crc="d3cbe69c"/>
 		<rom name="sz3upu.15m" size="4194304" crc="778c5719"/>
 		<rom name="sz3upu.17m" size="4194304" crc="fc86e7c5"/>
@@ -181309,10 +181359,10 @@
 		<rom name="sz3upu.16m" size="4194304" crc="9c27b2d3"/>
 		<rom name="sz3upu.18m" size="4194304" crc="a9b270ee"/>
 		<rom name="sz3upu.20m" size="4194304" crc="cfd45e7b"/>
-		<rom name="sz3upu.21m" size="4194304" crc="63b53797"/>
-		<rom name="sz3upu.23m" size="4194304" crc="02d4eabf"/>
-		<rom name="sz3upu.25m" size="4194304" crc="256cb836"/>
-		<rom name="sz3upu.27m" size="4194304" crc="8d7bbdb0"/>
+		<rom name="sz3upu.21m" size="4194304" crc="0fb1cf32"/>
+		<rom name="sz3upu.23m" size="4194304" crc="14dac2a3"/>
+		<rom name="sz3upu.25m" size="4194304" crc="3db41faa"/>
+		<rom name="sz3upu.27m" size="4194304" crc="591b75f7"/>
 		<rom name="sz3upu.22m" size="4194304" crc="f975df46"/>
 		<rom name="sz3upu.24m" size="4194304" crc="2574fc48"/>
 		<rom name="sz3upu.26m" size="4194304" crc="af231ea1"/>
@@ -189032,18 +189082,18 @@
 	</game>
 	<game name="sfz3dup" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero 3 Double Upper (Hack, Japan RC3)</description>
+		<description>Street Fighter Zero 3 Double Upper (Hack, Japan RC4)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3dup.03c" size="524288" crc="f77a65dc"/>
-		<rom name="sz3dup.04c" size="524288" crc="22f83c3e"/>
+		<rom name="sz3dup.03c" size="524288" crc="281fb0f7"/>
+		<rom name="sz3dup.04c" size="524288" crc="b3831004"/>
 		<rom name="sz3max.05c" size="524288" crc="49e2fce9"/>
 		<rom name="sz3up.06c" size="524288" crc="5d665555"/>
 		<rom name="sz3up.07c" size="524288" crc="1c11e502"/>
 		<rom name="sz3upj.08c" size="524288" crc="9cb37289"/>
-		<rom name="sz3dup.09c" size="524288" crc="bffaaf9a"/>
-		<rom name="sz3dup.10b" size="524288" crc="677eb559"/>
-		<rom name="sz3dup.prg" size="4194304" crc="6be91b61"/>
+		<rom name="sz3dup.09c" size="524288" crc="5872a0b9"/>
+		<rom name="sz3dup.10b" size="524288" crc="2f77fd4f"/>
+		<rom name="sz3dup.prg" size="4194304" crc="da0d3f20"/>
 		<rom name="sz3dup.win" size="4194304" crc="d022de43"/>
 		<rom name="sz3dup.13m" size="4194304" crc="67a8f4ce"/>
 		<rom name="sz3dup.15m" size="4194304" crc="a0d73278"/>
@@ -189053,10 +189103,10 @@
 		<rom name="sz3upj.16m" size="4194304" crc="30aebde8"/>
 		<rom name="sz3upj.18m" size="4194304" crc="4baa5f38"/>
 		<rom name="sz3upj.20m" size="4194304" crc="eae82f1b"/>
-		<rom name="sz3dup.21m" size="4194304" crc="5117f304"/>
-		<rom name="sz3dup.23m" size="4194304" crc="3552a915"/>
-		<rom name="sz3dup.25m" size="4194304" crc="8fa88547"/>
-		<rom name="sz3dup.27m" size="4194304" crc="41db5fa6"/>
+		<rom name="sz3dup.21m" size="4194304" crc="3d130ba1"/>
+		<rom name="sz3dup.23m" size="4194304" crc="235c8109"/>
+		<rom name="sz3dup.25m" size="4194304" crc="977022db"/>
+		<rom name="sz3dup.27m" size="4194304" crc="95bb97e1"/>
 		<rom name="sz3dup.22m" size="4194304" crc="9da6b3ea"/>
 		<rom name="sz3dup.24m" size="4194304" crc="e6f80654"/>
 		<rom name="sz3dup.26m" size="4194304" crc="1329066b"/>
@@ -189189,18 +189239,18 @@
 	</game>
 	<game name="sfz3up" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero 3 Upper (Hack, Japan RC6)</description>
+		<description>Street Fighter Zero 3 Upper (Hack, Japan RC7)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3upj.03c" size="524288" crc="b232beaa"/>
-		<rom name="sz3upj.04c" size="524288" crc="61fbeaf3"/>
+		<rom name="sz3upj.03c" size="524288" crc="a6389bd9"/>
+		<rom name="sz3upj.04c" size="524288" crc="3379caf7"/>
 		<rom name="sz3up.05c" size="524288" crc="e88579d0"/>
 		<rom name="sz3up.06c" size="524288" crc="5d665555"/>
 		<rom name="sz3up.07c" size="524288" crc="1c11e502"/>
 		<rom name="sz3upj.08c" size="524288" crc="9cb37289"/>
-		<rom name="sz3upj.09c" size="524288" crc="21d926fc"/>
-		<rom name="sz3upj.10b" size="524288" crc="4d7ad596"/>
-		<rom name="sz3upj.prg" size="4194304" crc="ced02c01"/>
+		<rom name="sz3upj.09c" size="524288" crc="faab6c16"/>
+		<rom name="sz3upj.10b" size="524288" crc="05739d80"/>
+		<rom name="sz3upj.prg" size="4194304" crc="6b0da07a"/>
 		<rom name="sz3upj.13m" size="4194304" crc="ed5e62fb"/>
 		<rom name="sz3upj.15m" size="4194304" crc="89251b96"/>
 		<rom name="sz3upj.17m" size="4194304" crc="8bb3e155"/>
@@ -189209,10 +189259,10 @@
 		<rom name="sz3upj.16m" size="4194304" crc="30aebde8"/>
 		<rom name="sz3upj.18m" size="4194304" crc="4baa5f38"/>
 		<rom name="sz3upj.20m" size="4194304" crc="eae82f1b"/>
-		<rom name="sz3upj.21m" size="4194304" crc="210a1cb1"/>
-		<rom name="sz3upj.23m" size="4194304" crc="cbfe5038"/>
-		<rom name="sz3upj.25m" size="4194304" crc="83fe4775"/>
-		<rom name="sz3upj.27m" size="4194304" crc="f0dfe015"/>
+		<rom name="sz3upj.21m" size="4194304" crc="4d0ee414"/>
+		<rom name="sz3upj.23m" size="4194304" crc="ddf07824"/>
+		<rom name="sz3upj.25m" size="4194304" crc="9b26e0e9"/>
+		<rom name="sz3upj.27m" size="4194304" crc="24bf2852"/>
 		<rom name="sz3upj.22m" size="4194304" crc="f55d1427"/>
 		<rom name="sz3upj.24m" size="4194304" crc="99bab603"/>
 		<rom name="sz3upj.26m" size="4194304" crc="aec99853"/>
@@ -243084,20 +243134,20 @@
 	</game>
 	<game name="xmvsfplus" cloneof="xmvsf" romof="xmvsf" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>X-Men vs Street Fighter PLUS (Europe 961004, v1.0, Hack)</description>
+		<description>X-Men vs Street Fighter PLUS (Europe 961004, v1.5, Hack)</description>
 		<year>2026</year>
 		<manufacturer>rob2d</manufacturer>
-		<rom name="xvsplus.03f" size="524288" crc="5ad5cbcc"/>
-		<rom name="xvsplus.04f" size="524288" crc="8f54364f"/>
-		<rom name="xvsplus.05a" size="524288" crc="37043f19"/>
-		<rom name="xvs.06a" merge="xvs.06a" size="524288" crc="e8e2c75c"/>
+		<rom name="xvsplus.03f" size="524288" crc="387a5855"/>
+		<rom name="xvsplus.04f" size="524288" crc="2cdf254d"/>
+		<rom name="xvsplus.05a" size="524288" crc="e167fd0c"/>
+		<rom name="xvs.06a" size="524288" crc="ce2f9ed1"/>
 		<rom name="xvs.07" merge="xvs.07" size="524288" crc="08f0abed"/>
-		<rom name="xvsplus.08" size="524288" crc="755bc53a"/>
-		<rom name="xvsplus.09" size="524288" crc="1e356679"/>
-		<rom name="xvsplus.13m" size="4194304" crc="4cc93228"/>
-		<rom name="xvsplus.15m" size="4194304" crc="64681ae8"/>
-		<rom name="xvsplus.17m" size="4194304" crc="2693a030"/>
-		<rom name="xvsplus.19m" size="4194304" crc="1754a1bf"/>
+		<rom name="xvsplus.08" size="524288" crc="5654270f"/>
+		<rom name="xvsplus.09" size="524288" crc="157e452a"/>
+		<rom name="xvsplus.13m" size="4194304" crc="655125e8"/>
+		<rom name="xvsplus.15m" size="4194304" crc="bd3562d2"/>
+		<rom name="xvsplus.17m" size="4194304" crc="dcaf0ec4"/>
+		<rom name="xvsplus.19m" size="4194304" crc="ee89c22c"/>
 		<rom name="xvs.14m" merge="xvs.14m" size="4194304" crc="bcac2e41"/>
 		<rom name="xvs.16m" merge="xvs.16m" size="4194304" crc="ea04a272"/>
 		<rom name="xvs.18m" merge="xvs.18m" size="4194304" crc="b0def86a"/>
