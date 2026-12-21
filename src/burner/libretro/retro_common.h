@@ -276,6 +276,10 @@ void set_neo_system_bios();
 void set_neogeo_bios_availability(char *szName, uint32_t crc, bool ignoreCrc);
 void evaluate_neogeo_bios_mode(const char* drvname);
 void set_environment();
+#ifdef FBNEO_CPS_SOUNDTRACK
+void apply_soundtrack(bool initial = false);
+void publish_soundtrack();
+#endif
 void check_variables(void);
 int HandleMessage(enum retro_log_level level, TCHAR* szFormat, ...);
 char* strqtoken(char* s, const char* delims);

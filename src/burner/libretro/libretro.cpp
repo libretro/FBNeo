@@ -9,6 +9,9 @@
 #include "aud_dsp.h"
 
 #include "retro_common.h"
+#ifdef FBNEO_CPS_SOUNDTRACK
+#include "burn_cpsplus.h"
+#endif
 #include "retro_input.h"
 #include "retro_memory.h"
 #include "ugui_tools.h"
@@ -1431,6 +1434,9 @@ static void VideoBufferInit()
 
 void retro_run()
 {
+#ifdef FBNEO_CPS_SOUNDTRACK
+	publish_soundtrack();
+#endif
 	bool bEnableVideo  = true;
 	bool bEmulateAudio = true;
 	bool bPresentAudio = true;
@@ -1568,7 +1574,9 @@ void retro_run()
 		UINT32 old_nNewHeight = nNewHeight;
 
 		check_variables();
-
+#ifdef FBNEO_CPS_SOUNDTRACK
+		apply_soundtrack();
+#endif
 		apply_dipswitches_from_variables();
 		apply_cheats_from_variables();
 
@@ -2182,6 +2190,10 @@ static bool retro_load_game_common()
 
 	// Initialize OST path
 	snprintf_nowarn (szAppOstPath, sizeof(szAppOstPath), "%s%cfbneo%cost%c", g_system_dir, PATH_DEFAULT_SLASH_C(), PATH_DEFAULT_SLASH_C(), PATH_DEFAULT_SLASH_C());
+#ifdef FBNEO_CPS_SOUNDTRACK
+	// CPS+ 2.0 packs live next to the OST packs
+	snprintf_nowarn (szCpsPlusPath, sizeof(szCpsPlusPath), "%ssoundtracks", szAppOstPath);
+#endif
 
 	// Initialize artwork path
 	snprintf_nowarn (szAppArtworkPath, sizeof(szAppArtworkPath), "%s%cfbneo%cartwork%c", g_system_dir, PATH_DEFAULT_SLASH_C(), PATH_DEFAULT_SLASH_C(), PATH_DEFAULT_SLASH_C());
@@ -2448,6 +2460,13 @@ static bool retro_load_game_common()
 		}
 #endif
 
+#ifdef FBNEO_CPS_SOUNDTRACK
+		// CPS+ packs are known once the driver started: offer their options.
+		if (CpsPlusActive()) {
+			set_environment();
+			apply_soundtrack(true);
+		}
+#endif
 		// Now we know real game fps, let's initialize sound buffer again
 		AudioBufferInit(nBurnSoundRate, nBurnFPS);
 		HandleMessage(RETRO_LOG_INFO, "[FBNeo] Adjusted audio buffer to match driver's refresh rate (%f Hz)\n", (nBurnFPS/100.0));

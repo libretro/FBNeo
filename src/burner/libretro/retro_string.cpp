@@ -178,7 +178,11 @@ static const char* multi_language_strings[MAX_LANGUAGES][NUM_STRING] = {
 		"_pN_ and end with .pg2 or .bin",
 		"You are trying to run FBNeo in Neo-Geo CD emulation mode.\nBut the file you are trying to load is neither a .cue nor a .ccd.",
 		"Enable recompiler framework",
-		"Enable dynarec(s) when available. Not as thoroughly tested as interpreters, use at your own risk."
+		"Enable dynarec(s) when available. Not as thoroughly tested as interpreters, use at your own risk.",
+		"Soundtrack",
+		"Choose the music for this game. CPS+ packs go in system/fbneo/ost/soundtracks.",
+		"Pack Volume",
+		"Level of CPS+ soundtrack recordings."
 	},
 	{	// Simplified Chinese
 		"\u5c3d\u53ef\u80fd\u4f7f\u7528 32 \u4f4d\u8272\u6df1",
@@ -353,7 +357,11 @@ static const char* multi_language_strings[MAX_LANGUAGES][NUM_STRING] = {
 		"_p\u73a9\u5bb6\u7f16\u53f7_' \u5f00\u5934\uff0c\u4ee5 '.pg2' \u6216 '.bin' \u7ed3\u5c3e",
 		"\u4f60\u6b63\u5728\u5c1d\u8bd5\u4ee5 Neo-Geo CD \u6a21\u62df\u6a21\u5f0f\u8fd0\u884c FBNeo\u3002\u4f46\u4f60\u5c1d\u8bd5\u52a0\u8f7d\u7684\u6587\u4ef6\u65e2\u4e0d\u662f .cue \u4e5f\u4e0d\u662f .ccd\u3002",
 		"Enable recompiler framework",
-		"Enable dynarec(s) when available. Not as thoroughly tested as interpreters, use at your own risk."
+		"Enable dynarec(s) when available. Not as thoroughly tested as interpreters, use at your own risk.",
+		"Soundtrack",
+		"Choose the music for this game. CPS+ packs go in system/fbneo/ost/soundtracks.",
+		"Pack Volume",
+		"Level of CPS+ soundtrack recordings."
 	},
 	{	// Traditional Chinese
 		"\u76e1\u53ef\u80fd\u4f7f\u7528 32 \u4f4d\u8272\u6df1",
@@ -528,7 +536,11 @@ static const char* multi_language_strings[MAX_LANGUAGES][NUM_STRING] = {
 		"_p\u73a9\u5bb6\u7de8\u865f_' \u958b\u982d\uff0c\u4e26\u4ee5 '.pg2' \u6216 '.bin' \u7d50\u5c3e",
 		"\u4f60\u6b63\u5728\u5617\u8a66\u4ee5 Neo-Geo CD \u6a21\u64ec\u6a21\u5f0f\u904b\u884c FBNeo\u3002\u4f46\u4f60\u5617\u8a66\u8f09\u5165\u7684\u6a94\u6848\u65e2\u4e0d\u662f .cue \u4e5f\u4e0d\u662f .ccd\u3002",
 		"Enable recompiler framework",
-		"Enable dynarec(s) when available. Not as thoroughly tested as interpreters."
+		"Enable dynarec(s) when available. Not as thoroughly tested as interpreters.",
+		"Soundtrack",
+		"Choose the music for this game. CPS+ packs go in system/fbneo/ost/soundtracks.",
+		"Pack Volume",
+		"Level of CPS+ soundtrack recordings."
 	}
 };
 

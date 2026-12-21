@@ -1,4 +1,7 @@
 #include "retro_common.h"
+#ifdef FBNEO_CPS_SOUNDTRACK
+#include "burn_cpsplus.h"
+#endif
 #include "retro_input.h"
 #ifdef BUILD_PGM2
 #include "retro_pgm2_cards.h"
@@ -966,6 +969,82 @@ void evaluate_neogeo_bios_mode(const char* drvname)
 }
 #endif
 
+#ifdef FBNEO_CPS_SOUNDTRACK
+// CPS+ 2.0: per set, one option with Original and each admitted pack in menu
+// order, and one Pack Volume option. A value names the recording ("original",
+// "r<ID>"), so a saved choice stays put when another pack is installed.
+static retro_core_option_v2_definition soundtrack = {
+	NULL, NULL, NULL, NULL,
+	NULL, "audio", {{0}}, NULL
+};
+static retro_core_option_v2_definition pack_volume = {
+	NULL, NULL, NULL, NULL,
+	NULL, "audio",
+	{
+		{ "100", "100%" },
+		{ "125", "125%" },
+		{ "150", "150%" },
+		{ "75", "75%" },
+		{ NULL, NULL },
+	},
+	"100"
+};
+static char soundtrackKey[128];
+static char packVolumeKey[128];
+enum { SOUNDTRACK_VALUES = 32 };	// Original and up to 31 packs
+static char soundtrackValues[SOUNDTRACK_VALUES][12];
+// Some frontends can read core options but cannot update them from the game.
+static int gameRecording = -1;
+static int frontendRecording = -1;
+
+static int SelectedRecording() { return CpsPlusChoiceRecording(CpsPlusSelectedIndex()); }
+
+static const char *RecordingValue(int recording)
+{
+	for (int i = 0; i < CpsPlusChoiceCount() && i < SOUNDTRACK_VALUES; ++i)
+		if (CpsPlusChoiceRecording(i) == recording) return soundtrackValues[i];
+	return soundtrackValues[0];
+}
+
+static int ValueRecording(const char *value)
+{
+	return value[0] == 'r' ? atoi(value + 1) : 0;
+}
+
+// The game may choose a soundtrack itself (Audio 1.x). Show its choice.
+void publish_soundtrack()
+{
+	if (!CpsPlusChoiceCount()) return;
+	const int selected = SelectedRecording();
+	if (selected == gameRecording) return;
+	gameRecording = selected;
+	retro_variable value = { soundtrack.key, RecordingValue(selected) };
+	if (environ_cb(RETRO_ENVIRONMENT_SET_VARIABLE, &value))
+		frontendRecording = selected;
+}
+
+void apply_soundtrack(bool initial)
+{
+	if (!CpsPlusActive()) return;
+	if (initial) {
+		gameRecording = frontendRecording = -1;
+		CpsPlusSetPackVolume(100);
+	}
+	retro_variable volume = { pack_volume.key, NULL };
+	if (environ_cb(RETRO_ENVIRONMENT_GET_VARIABLE, &volume) && volume.value)
+		CpsPlusSetPackVolume(atoi(volume.value));
+	if (!CpsPlusChoiceCount()) return;
+	retro_variable choice = { soundtrack.key, NULL };
+	if (!environ_cb(RETRO_ENVIRONMENT_GET_VARIABLE, &choice) || !choice.value) return;
+	const int recording = ValueRecording(choice.value);
+	if (recording != frontendRecording) {
+		CpsPlusSelectRecording(recording);
+		frontendRecording = recording;
+		gameRecording = SelectedRecording();
+	}
+}
+#endif
+
 void set_environment()
 {
 	std::vector<const retro_core_option_v2_definition*> vars_systems;
@@ -1015,6 +1094,30 @@ void set_environment()
 	}
 
 	// Add the audio core options
+#ifdef FBNEO_CPS_SOUNDTRACK
+	if (CpsPlusActive()) {
+		snprintf(packVolumeKey, sizeof(packVolumeKey), "fbneo-pack-volume-%s", BurnDrvGetTextA(DRV_NAME));
+		pack_volume.key = packVolumeKey;
+		pack_volume.desc = RETRO_PACK_VOLUME_DESC;
+		pack_volume.info = RETRO_PACK_VOLUME_INFO;
+		vars_systems.push_back(&pack_volume);
+	}
+	if (CpsPlusChoiceCount()) {
+		snprintf(soundtrackKey, sizeof(soundtrackKey), "fbneo-soundtrack-%s", BurnDrvGetTextA(DRV_NAME));
+		soundtrack.key = soundtrackKey;
+		soundtrack.desc = RETRO_SOUNDTRACK_DESC;
+		soundtrack.info = RETRO_SOUNDTRACK_INFO;
+		memset(soundtrack.values, 0, sizeof(soundtrack.values));
+		for (int i = 0; i < CpsPlusChoiceCount() && i < SOUNDTRACK_VALUES; ++i) {
+			if (i) snprintf(soundtrackValues[i], sizeof(soundtrackValues[i]), "r%d", CpsPlusChoiceRecording(i));
+			else snprintf(soundtrackValues[i], sizeof(soundtrackValues[i]), "original");
+			soundtrack.values[i].value = soundtrackValues[i];
+			soundtrack.values[i].label = CpsPlusChoiceName(i);
+		}
+		soundtrack.default_value = RecordingValue(SelectedRecording());
+		vars_systems.push_back(&soundtrack);
+	}
+#endif
 	if (nGameType != RETRO_GAME_TYPE_NEOCD)
 	{
 		var_fbneo_samplerate.desc = RETRO_SAMPLERATE_DEF_DESC;
@@ -1421,6 +1524,7 @@ void set_environment()
 	if (version >= 2)
 	{
 		environ_cb(RETRO_ENVIRONMENT_SET_CORE_OPTIONS_V2, &options_us);
+		free(option_defs_us); // The frontend keeps its own copy.
 	}
 	else
 	{

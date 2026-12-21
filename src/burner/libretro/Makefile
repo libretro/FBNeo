@@ -550,6 +550,15 @@ CXX_SYSTEM = g++
 include Makefile.common
 include $(INCLUDED_MAKEFILE)
 
+ifeq ($(filter-out cps12,$(SUBSET)),)
+	# CPS+ 2.0 soundtrack packs (src/burn/snd/burn_cpsplus.cpp)
+	FBNEO_DEFINES += -DFBNEO_CPS_SOUNDTRACK
+ifeq (,$(findstring msvc,$(platform)))
+	# Only the CPS+ 2.0 library uses C++11.
+$(FBNEO_BURN_SND_DIR)/burn_cpsplus.o: CXXFLAGS += -std=gnu++11
+endif
+endif
+
 FBNEO_CXXOBJ := $(SOURCES_CXX:.cpp=.o)
 FBNEO_COBJ := $(SOURCES_C:.c=.o)
 FBNEO_SOBJ := $(SOURCES_S:.S=.o)
