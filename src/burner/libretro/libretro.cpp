@@ -685,11 +685,6 @@ static TCHAR* nl_remover(TCHAR* str)
 
 static int create_variables_from_cheats()
 {
-	// Load cheats so that we can turn them into core options, it needs to
-	// be done early because libretro won't accept a variable number of core
-	// options, and some core options need to be known before BurnDrvInit is called...
-	ConfigCheatLoad();
-
 	cheat_core_options.clear();
 	const char * drvname = BurnDrvGetTextA(DRV_NAME);
 
@@ -760,9 +755,6 @@ static int reset_cheats_from_variables()
 
 static int apply_cheats_from_variables()
 {
-	// It is also required to load cheats after BurnDrvInit is called,
-	// so there might be no way to avoid having 2 calls to this function...
-	ConfigCheatLoad();
 	bCheatsAllowed = true;
 
 	struct retro_variable var = {0};
@@ -2448,6 +2440,8 @@ static bool retro_load_game_common()
 #endif
 
 		// Create cheats core options
+		bCheatsPretend = true;
+		ConfigCheatLoad();
 		create_variables_from_cheats();
 
 		// Create ipses core options
@@ -2537,7 +2531,7 @@ static bool retro_load_game_common()
 
 		// Initialize game driver
 		bBurnDrvInitCalled = true;
-		if(BurnDrvInit() == 0)
+		if (BurnDrvInit() == 0)
 			HandleMessage(RETRO_LOG_INFO, "[FBNeo] Initialized driver for %s\n", g_driver_name);
 		else
 		{
@@ -2546,6 +2540,10 @@ static bool retro_load_game_common()
 			HandleMessage(RETRO_LOG_ERROR, "[FBNeo] This is unexpected, you should probably report it.\n");
 			goto end;
 		}
+
+		// driver is initialized, let's load the cheats for real
+		bCheatsPretend = false;
+		ConfigCheatLoad();
 
 #ifdef BUILD_NEOGEO
 		// MemCard has to be inserted after emulation is started
