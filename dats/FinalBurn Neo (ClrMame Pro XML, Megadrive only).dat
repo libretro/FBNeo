@@ -830,10 +830,10 @@
 	</game>
 	<game name="altbeastrt" cloneof="altbeast" romof="altbeast" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Hack</comment>
-		<description>Altered Beast - ReToned (Hack, v1.16)</description>
-		<year>2025</year>
+		<description>Altered Beast - ReToned (Hack, v2.53g)</description>
+		<year>2026</year>
 		<manufacturer>Byros</manufacturer>
-		<rom name="Altered Beast - ReToned v1.16 (2025)(Byros).bin" size="524288" crc="40173c07"/>
+		<rom name="Altered Beast - ReToned v2.53g (2026)(Byros).bin" size="4194304" crc="114c2b26"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1196,11 +1196,11 @@
 		<driver status="good"/>
 	</game>
 	<game name="astebros" sourcefile="megadrive/d_megadrive.cpp">
-		<comment>Homebrew</comment>
-		<description>Astebros (HB)</description>
+		<comment>Homebrew, 128 Mbit (16 MB) ROM</comment>
+		<description>Astebros (M8) (HB)</description>
 		<year>2023</year>
 		<manufacturer>NeoFID Studios</manufacturer>
-		<rom name="Astebros (2023)(NeoFID Studios).bin" size="15466496" crc="0833390c"/>
+		<rom name="Astebros M8 (2023)(NeoFID Studios).bin" size="15466496" crc="0833390c"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1529,7 +1529,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="badapple" sourcefile="megadrive/d_megadrive.cpp">
-		<comment>Demo, Homebrew, 64 Mbit (8MB) cartridge</comment>
+		<comment>Demo, Homebrew, 64 Mbit (8MB) ROM</comment>
 		<description>Bad Apple (HB, Tech-Demo)</description>
 		<year>2012</year>
 		<manufacturer>Stef_D</manufacturer>
@@ -2410,6 +2410,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="blazlazers" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Blazing Lazers (HB)</description>
+		<year>2026</year>
+		<manufacturer>TaradinoC</manufacturer>
+		<rom name="Blazing Lazers (2026)(TaradinoC).bin" size="2359296" crc="74a9c823"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="blkemsckem" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
 		<description>Block'em Sock'em (HB)</description>
@@ -2471,10 +2480,10 @@
 	</game>
 	<game name="blueandr" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Blue And Red - Fight The Robots! (HB, v1.7 NTSC)</description>
+		<description>Blue And Red: Fight The Robots! (HB, v1.7)</description>
 		<year>2026</year>
 		<manufacturer>Kaiju Wasp</manufacturer>
-		<rom name="Blue And Red - Fight The Robots! v1.7 NTSC (2026)(Kaiju Wasp).bin" size="2359296" crc="a3bef481"/>
+		<rom name="Blue And Red - Fight the Robots! v1.7 (2026)(Kaiju Wasp).bin" size="2359296" crc="a3bef481"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -2590,6 +2599,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="bonksadv" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Bonk's Adventure (HB)</description>
+		<year>2026</year>
+		<manufacturer>TaradinoC</manufacturer>
+		<rom name="Bonk's Adventure (2026)(TaradinoC).bin" size="4194304" crc="1affaea7"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="bonkers" sourcefile="megadrive/d_megadrive.cpp">
 		<description>Bonkers (Euro, USA)</description>
 		<year>1994</year>
@@ -2646,6 +2664,15 @@
 		<year>1993</year>
 		<manufacturer>Visco</manufacturer>
 		<rom name="Boogie Woogie Bowling (Japan)(1993)(Visco).bin" size="524288" crc="ccf52828"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="bosconmd" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Bosconian MD (HB)</description>
+		<year>2026</year>
+		<manufacturer>R. Ivy</manufacturer>
+		<rom name="Bosconian MD (2026)(R. Ivy).bin" size="1966080" crc="a7aa0ea9"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -4605,7 +4632,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="daemonclaw" sourcefile="megadrive/d_megadrive.cpp">
-		<comment>Homebrew</comment>
+		<comment>Homebrew, 74 Mbit (9.25 MB) ROM</comment>
 		<description>Daemon Claw: Origins of Nnar (HB)</description>
 		<year>2025</year>
 		<manufacturer>Neofid Studios, BitBeam Cannon</manufacturer>
@@ -4694,6 +4721,15 @@
 		<year>1994</year>
 		<manufacturer>Koei</manufacturer>
 		<rom name="Daikoukai Jidai II (Japan)(1994)(Koei).bin" size="2097152" crc="e040f0da"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="dandy" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Dandy MD (HB)</description>
+		<year>2026</year>
+		<manufacturer>Icarus Lab</manufacturer>
+		<rom name="Dandy MD (2026)(Icarus Lab).bin" size="2228224" crc="9378c68f"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -5077,20 +5113,20 @@
 		<driver status="good"/>
 	</game>
 	<game name="asteborg10" cloneof="asteborg" romof="asteborg" sourcefile="megadrive/d_megadrive.cpp">
-		<comment>Homebrew</comment>
-		<description>Demons of Asteborg (HB, v1.0)</description>
+		<comment>Homebrew, 128 Mbit (16 MB) ROM</comment>
+		<description>Demons of Asteborg (M6) (HB, v1.0)</description>
 		<year>2021</year>
 		<manufacturer>NeoFID Studios</manufacturer>
-		<rom name="Demons of Asteborg v1.0 (2021)(NEOfit Studios).bin" size="15397620" crc="67283fbe"/>
+		<rom name="Demons of Asteborg M6 v1.0 (2021)(NEOfit Studios).bin" size="15397620" crc="67283fbe"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="asteborg" sourcefile="megadrive/d_megadrive.cpp">
-		<comment>Homebrew</comment>
-		<description>Demons of Asteborg (HB, v1.1)</description>
+		<comment>Homebrew, 128 Mbit (16 MB) ROM</comment>
+		<description>Demons of Asteborg (M6) (HB, v1.1)</description>
 		<year>2021</year>
 		<manufacturer>NeoFID Studios</manufacturer>
-		<rom name="Demons of Asteborg v1.1 (2021)(NEOfit Studios).bin" size="15335424" crc="aacb216e"/>
+		<rom name="Demons of Asteborg M6 v1.1 (2021)(NEOfit Studios).bin" size="15335424" crc="aacb216e"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -6131,6 +6167,15 @@
 		<year>1990</year>
 		<manufacturer>Sega</manufacturer>
 		<rom name="Dynamite Duke (World, Rev A)(1990)(Sega).bin" size="524288" crc="246f0bda"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="dynamitedux" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Dynamite Dux - Arcade Conversion (HB)</description>
+		<year>2026</year>
+		<manufacturer>ShinobiZ</manufacturer>
+		<rom name="Dynamite Dux - Arcade Conversion (2026)(ShinobiZ).bin" size="4194304" crc="daf3bd56"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -7853,7 +7898,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="fxunyuki" sourcefile="megadrive/d_megadrive.cpp">
-		<comment>48 Mbit (6MB) cartridge</comment>
+		<comment>48 Mbit (6MB) ROM</comment>
 		<description>FX Unit Yuki - The Henshin Engine (World) (Unl)</description>
 		<year>2018</year>
 		<manufacturer>Sarupro</manufacturer>
@@ -8925,10 +8970,10 @@
 	</game>
 	<game name="hangon" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Hang-On (HB, v1.12)</description>
+		<description>Hang-On - Arcade Conversion (HB, v2.0)</description>
 		<year>2026</year>
 		<manufacturer>ShinobiZ</manufacturer>
-		<rom name="Hang-On v1.12 (2026)(ShinobiZ).bin" size="4194304" crc="20709eac"/>
+		<rom name="Hang-On - Arcade Conversion v2.0 (2026)(ShinobiZ).bin" size="4194304" crc="0483cb2b"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -9192,6 +9237,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="hokuto2pe" cloneof="lastbtle" romof="lastbtle" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Hack, Homebrew</comment>
+		<description>Hokuto no Ken 2: Perfect Edition (M3) (GlobalHack, v1.6)</description>
+		<year>2026</year>
+		<manufacturer>Metodico</manufacturer>
+		<rom name="Hokuto no Ken 2 - Perfect Edition M3 v1.6 (2026)(Metodico).bin" size="4194304" crc="b4d28a49"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="hokuto" cloneof="lastbtle" romof="lastbtle" sourcefile="megadrive/d_megadrive.cpp">
 		<description>Hokuto no Ken: Shin Seikimatsu Kyuuseishu Densetsu (Japan)</description>
 		<year>1989</year>
@@ -9331,6 +9385,15 @@
 		<year>1994</year>
 		<manufacturer>Sega</manufacturer>
 		<rom name="Hybrid Front, The (Japan)(1994)(Sega).bin" size="2097152" crc="a1f1cfe7"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="hydracast" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Hydra Castle Labyrinth MD (English/Japanese) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Junkatana</manufacturer>
+		<rom name="Hydra Castle Labyrinth MD (2026)(Junkatana).bin" size="3014656" crc="c967b670"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -11451,23 +11514,23 @@
 		<driver status="good"/>
 	</game>
 	<game name="majian" sourcefile="megadrive/d_megadrive.cpp">
-		<description>Ma Jiang Qing Ren - Ji Ma Jiang Zhi (China) (Unl)</description>
-		<year>199?</year>
-		<manufacturer>&lt;unknown&gt;</manufacturer>
-		<rom name="Ma Jiang Qing Ren - Ji Ma Jiang Zhi (China)(Unl)(199x).bin" size="1048576" crc="ddd02ba4"/>
+		<description>Ma Jiang Qing Ren: Ji Ma Jiang Zhi (Taiwan) (Unl)</description>
+		<year>1995</year>
+		<manufacturer>Creaton Softech</manufacturer>
+		<rom name="Ma Jiang Qing Ren - Ji Ma Jiang Zhi (Taiwan)(Unl)(1995)(Creaton Softech).bin" size="1048576" crc="ddd02ba4"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="majiana" cloneof="majian" romof="majian" sourcefile="megadrive/d_megadrive.cpp">
-		<description>Ma Jiang Qing Ren - Ji Ma Jiang Zhi (China, Alt) (Unl)</description>
-		<year>199?</year>
-		<manufacturer>&lt;unknown&gt;</manufacturer>
-		<rom name="Ma Jiang Qing Ren - Ji Ma Jiang Zhi (China, Alt)(Unl)(199x).bin" size="1048576" crc="f6c2cff2"/>
+		<description>Ma Jiang Qing Ren: Ji Ma Jiang Zhi (Taiwan, Alt) (Unl)</description>
+		<year>1995</year>
+		<manufacturer>Creaton Softech</manufacturer>
+		<rom name="Ma Jiang Qing Ren - Ji Ma Jiang Zhi (Taiwan, Alt)(Unl)(1995)(Creaton Softech).bin" size="1048576" crc="f6c2cff2"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="maqiao" sourcefile="megadrive/d_megadrive.cpp">
-		<description>Ma Qiao E Mo Ta - Devilish Mahjong Tower (Taiwan) (Unl)</description>
+		<description>Ma Qiao E Mo Ta: Devilish Mahjong Tower (Taiwan) (Unl)</description>
 		<year>1994</year>
 		<manufacturer>C&amp;E Inc.</manufacturer>
 		<rom name="Ma Qiao E Mo Ta - Devilish Mahjong Tower (Taiwan)(Unl)(1994)(C&amp;E Inc.).bin" size="1048576" crc="12e35994"/>
@@ -13439,6 +13502,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="myhero" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>My Hero - Arcade Conversion (M3) (HB)</description>
+		<year>2026</year>
+		<manufacturer>ShinobiZ</manufacturer>
+		<rom name="My Hero - Arcade Conversion M3 (2026)(ShinobiZ).bin" size="2097152" crc="b65f0f0a"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="mystdefa" cloneof="mystdef" romof="mystdef" sourcefile="megadrive/d_megadrive.cpp">
 		<description>Mystic Defender (Euro, USA)</description>
 		<year>1989</year>
@@ -13855,14 +13927,6 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="n3dgpebb" cloneof="pebble" romof="pebble" sourcefile="megadrive/d_megadrive.cpp">
-		<description>New 3D Golf Simulation - Pebble Beach no Hatou (Japan)</description>
-		<year>1993</year>
-		<manufacturer>Sega</manufacturer>
-		<rom name="New 3D Golf Simulation - Pebble Beach no Hatou (Japan)(1993)(Sega).bin" size="1572864" crc="96ed2e5d"/>
-		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
 	<game name="n3dgdevi" sourcefile="megadrive/d_megadrive.cpp">
 		<description>New 3D Golf Simulation: Devil's Course (Japan)</description>
 		<year>1994</year>
@@ -13876,6 +13940,14 @@
 		<year>1993</year>
 		<manufacturer>T&amp;E Soft</manufacturer>
 		<rom name="New 3D Golf Simulation - Harukanaru Augusta (Japan)(1993)(T&amp;E Soft).bin" size="1572864" crc="d2a9bf92"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="n3dgpebb" cloneof="pebble" romof="pebble" sourcefile="megadrive/d_megadrive.cpp">
+		<description>New 3D Golf Simulation: Pebble Beach no Hatou (Japan)</description>
+		<year>1993</year>
+		<manufacturer>Sega</manufacturer>
+		<rom name="New 3D Golf Simulation - Pebble Beach no Hatou (Japan)(1993)(Sega).bin" size="1572864" crc="96ed2e5d"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -14203,6 +14275,15 @@
 		<year>1995</year>
 		<manufacturer>Sega</manufacturer>
 		<rom name="Nightmare Circus (Proto)(1995)(Sega).bin" size="4194304" crc="ee96f1b8"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="nightsmd" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Nights Score Attack MD (HB)</description>
+		<year>2026</year>
+		<manufacturer>DevBugToo</manufacturer>
+		<rom name="Nights Score Attack MD (2026)(DevBugToo).bin" size="524288" crc="1a299252"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -15543,7 +15624,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="psolar" romof="segacd" sourcefile="megadrive/d_megadrive.cpp">
-		<comment>Homebrew, 64 Mbit (8MB) cartridge, Enhanced Soundtrack Disc with the Mega CD</comment>
+		<comment>Homebrew, 64 Mbit (8MB) ROM, Enhanced Soundtrack Disc with the Mega CD</comment>
 		<description>Pier Solar and the Great Architects (World, Rev. C) (HB)</description>
 		<year>2010</year>
 		<manufacturer>WaterMelon</manufacturer>
@@ -16075,6 +16156,15 @@
 		<year>2017</year>
 		<manufacturer>Wave</manufacturer>
 		<rom name="Probotector T-Spa (2017)(Wave).bin" size="2097152" crc="47abdaa3"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="profanation2" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew, Porting of Amstrad CPC version</comment>
+		<description>Profanation 2 MD (English/Spanish) (HB)</description>
+		<year>2026</year>
+		<manufacturer>KAPitostes</manufacturer>
+		<rom name="Profanation 2 MD (2026)(KAPitostes).bin" size="524288" crc="4fa89f8f"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -16710,6 +16800,15 @@
 		<year>2024</year>
 		<manufacturer>Rheo Gamer</manufacturer>
 		<rom name="Real Bout Fatal Fury Genesis Lite v2.0 (2024)(Rheo Gamer).bin" size="5242880" crc="9a751878"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="redheat4mb" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Red Heat (HB, RC5)</description>
+		<year>2026</year>
+		<manufacturer>Nightwolf Games</manufacturer>
+		<rom name="Red Heat MD RC5-4MB (2026)(Nightwolf Games).bin" size="4194304" crc="149975f6"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -18100,6 +18199,15 @@
 		<year>1990</year>
 		<manufacturer>Sage's Creation</manufacturer>
 		<rom name="Shadow Blasters (USA)(1990)(Sage's Creation).bin" size="524288" crc="713d377b"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="shdancerad" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew, 64 Mbit (8MB) ROM</comment>
+		<description>Shadow Dancer - Arcade Deluxe (HB)</description>
+		<year>2026</year>
+		<manufacturer>Hen Rain</manufacturer>
+		<rom name="Shadow Dancer - Arcade Deluxe (2026)(Hen Rain).bin" size="8388608" crc="a35dde10"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -20070,12 +20178,12 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="squarebrothers" sourcefile="megadrive/d_megadrive.cpp">
+	<game name="squarebros" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
 		<description>Square Brothers (HB)</description>
 		<year>2025</year>
-		<manufacturer>Ratalaika Games, 9Ratones, Two Black Cats</manufacturer>
-		<rom name="Square Brothers (2025)(Ratalaika Games, 9Ratones, Two Black Cats).bin" size="1048576" crc="3e866383"/>
+		<manufacturer>Ratalaika Games</manufacturer>
+		<rom name="Square Brothers (2025)(Ratalaika Games).bin" size="1048576" crc="3e866383"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -21356,9 +21464,18 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="smgp2019" cloneof="smgp" romof="smgp" sourcefile="megadrive/d_megadrive.cpp">
+	<game name="smgprt" cloneof="smgp" romof="smgp" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Hack</comment>
-		<description>Super Monaco GP 2019 - HE Returns (Hack, Improvement)</description>
+		<description>Super Monaco GP - ReToned (Hack, v2.58)</description>
+		<year>2026</year>
+		<manufacturer>Byros</manufacturer>
+		<rom name="Super Monaco GP - ReToned v2.58 (2026)(Byros).bin" size="4194304" crc="daa49ea9"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="smgp2019" cloneof="smgp" romof="smgp" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Hack, 30th Anniversary Edition</comment>
+		<description>Super Monaco GP 2019 - HE Returns (Hack)</description>
 		<year>2019</year>
 		<manufacturer>TA_Marcos_Translations</manufacturer>
 		<rom name="Super_Monaco GP 2019 - HE Returns (2029)(TA_Marcos_Translations).bin" size="524288" crc="12bcabb6"/>
@@ -22331,10 +22448,10 @@
 	</game>
 	<game name="teenqueen" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Teenage Queen The Demo (HB)</description>
+		<description>Teenage Queen - The Demo (HB)</description>
 		<year>2006</year>
 		<manufacturer>Spoutnick Team</manufacturer>
-		<rom name="teenage queen demo (2006)(spoutnick team).bin" size="393216" crc="f0971d8a"/>
+		<rom name="Teenage Queen Demo (2006)(Spoutnick Team).bin" size="393216" crc="f0971d8a"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -22490,10 +22607,10 @@
 	</game>
 	<game name="tetrisarc" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Tetris - Atari Games Arcade Port (HB, v1.04)</description>
+		<description>Tetris - Arcade Conversion (HB, v1.1)</description>
 		<year>2026</year>
 		<manufacturer>ShinobiZ</manufacturer>
-		<rom name="Tetris - Atari Games Arcade Port v1.04 (2026)(ShinobiZ).bin" size="2097152" crc="1aad8339"/>
+		<rom name="Tetris - Arcade Conversion v1.1 (2026)(ShinobiZ).bin" size="2097152" crc="db3ae419"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -22511,7 +22628,7 @@
 		<description>The 8 (HB, Public Demo 1.0)</description>
 		<year>2026</year>
 		<manufacturer>Le Phil du Temps</manufacturer>
-		<rom name="The 8 Public Demo 1.0 (2026)(Le Phil du Temps).bin" size="1966080" crc="3fa96d14"/>
+		<rom name="The 8 - Public Demo 1.0 (2026)(Le Phil du Temps).bin" size="1966080" crc="3fa96d14"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -22537,6 +22654,15 @@
 		<year>2025</year>
 		<manufacturer>fabiof17</manufacturer>
 		<rom name="Three Stooges, The v1.02 (2025)(fabiof17).bin" size="3407872" crc="7bb29ea9"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="tf1md" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>Thunder Force I MD (HB)</description>
+		<year>2026</year>
+		<manufacturer>Hen Rain</manufacturer>
+		<rom name="Thunder Force I MD (2026)(Hen Rain).bin" size="2097152" crc="b247746c"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -23873,6 +23999,15 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="vtennis" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>Homebrew</comment>
+		<description>V-Tennis MD (M4) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Retroreal Games</manufacturer>
+		<rom name="V-Tennis MD M4 (2026)(Retroreal Games).bin" size="4194304" crc="8873eb0f"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="valiss" cloneof="valis" romof="valis" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Hack</comment>
 		<description>Valis (Hack, Spanish v2.0)</description>
@@ -23952,10 +24087,10 @@
 	</game>
 	<game name="varg" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>VARG (HB, Summer '26 Demo)</description>
+		<description>VARG - Summer '26 Demo (HB)</description>
 		<year>2026</year>
 		<manufacturer>Schwefelholger</manufacturer>
-		<rom name="VARG Summer '26 Demo (2026)(Schwefelholger).bin" size="524288" crc="4bca0133"/>
+		<rom name="VARG - Summer '26 Demo (2026)(Schwefelholger).bin" size="524288" crc="4bca0133"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -24122,6 +24257,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="vr" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>SVP (Sega Virtua Processor) enhancement chip</comment>
 		<description>Virtua Racing (Euro)</description>
 		<year>1994</year>
 		<manufacturer>Sega</manufacturer>
@@ -24130,6 +24266,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="vrj" cloneof="vr" romof="vr" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>SVP (Sega Virtua Processor) enhancement chip</comment>
 		<description>Virtua Racing (Japan)</description>
 		<year>1994</year>
 		<manufacturer>Sega</manufacturer>
@@ -24138,6 +24275,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="vru" cloneof="vr" romof="vr" sourcefile="megadrive/d_megadrive.cpp">
+		<comment>SVP (Sega Virtua Processor) enhancement chip</comment>
 		<description>Virtua Racing (USA)</description>
 		<year>1994</year>
 		<manufacturer>Sega</manufacturer>
@@ -24665,10 +24803,10 @@
 	</game>
 	<game name="wboyarc" sourcefile="megadrive/d_megadrive.cpp">
 		<comment>Homebrew</comment>
-		<description>Wonder Boy - Arcade Port (HB, v2.1)</description>
+		<description>Wonder Boy - Arcade Conversion (HB, v2.3)</description>
 		<year>2026</year>
 		<manufacturer>ShinobiZ</manufacturer>
-		<rom name="Wonder Boy - Arcade Port v2.1 (2026)(ShinobiZ).bin" size="2097152" crc="4699d472"/>
+		<rom name="Wonder Boy - Arcade Conversion v2.3 (2026)(ShinobiZ).bin" size="2097152" crc="138ba164"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>

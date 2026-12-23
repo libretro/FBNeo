@@ -248726,6 +248726,7 @@
 		<manufacturer>Sony</manufacturer>
 		<rom name="scph1001.bin" size="524288" crc="37157331"/>
 		<rom name="psxonpsp660.bin" size="524288" crc="5660f34f"/>
+		<rom name="scph5502.bin" size="524288" crc="d786f0b9"/>
 	</game>
 	<game isbios="yes" name="skns" sourcefile="pst90s/d_suprnova.cpp">
 		<comment>BIOS only</comment>
