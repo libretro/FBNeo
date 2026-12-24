@@ -844,8 +844,8 @@
 		<comment>Homebrew</comment>
 		<description>Batman (HB)</description>
 		<year>2026</year>
-		<manufacturer>Magic Games</manufacturer>
-		<rom name="Batman (2026)(Magic Games).sms" size="4194304" crc="a5d296e1"/>
+		<manufacturer>MaGic GaMes</manufacturer>
+		<rom name="Batman (2026)(MaGic GaMes).sms" size="4194304" crc="a5d296e1"/>
 		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1684,8 +1684,8 @@
 		<comment>Homebrew</comment>
 		<description>Data Storm (HB)</description>
 		<year>2016</year>
-		<manufacturer>haroldoop</manufacturer>
-		<rom name="Data Storm (2016)(haroldoop).sms" size="32768" crc="37b775d6"/>
+		<manufacturer>haroldo-ok</manufacturer>
+		<rom name="Data Storm (2016)(haroldo-ok).sms" size="32768" crc="37b775d6"/>
 		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -1930,6 +1930,15 @@
 		<year>2017-2021</year>
 		<manufacturer>GW's Workshop</manufacturer>
 		<rom name="Draconic Throne (2021)(GW's Workshop).sms" size="49152" crc="e31ecd44"/>
+		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="dragblaster" sourcefile="sms/d_sms.cpp">
+		<comment>Homebrew</comment>
+		<description>Dragon Blaster (HB)</description>
+		<year>2026</year>
+		<manufacturer>haroldo-ok</manufacturer>
+		<rom name="Dragon Blaster (2026)(haroldo-ok).sms" size="147456" crc="6e44aa43"/>
 		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -3273,6 +3282,15 @@
 		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="hypervalley" sourcefile="sms/d_sms.cpp">
+		<comment>Homebrew</comment>
+		<description>Hyper Valley (HB, v4)</description>
+		<year>2026</year>
+		<manufacturer>Bad Computer</manufacturer>
+		<rom name="Hyper Valley v4 (2026)(Bad Computer).sms" size="32768" crc="caa7fdb5"/>
+		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="iceforce" sourcefile="sms/d_sms.cpp">
 		<comment>Homebrew</comment>
 		<description>Ice Force (HB)</description>
@@ -3474,6 +3492,15 @@
 		<year>2018</year>
 		<manufacturer>Wave</manufacturer>
 		<rom name="Jungle Book, The T-Spa (2018)(Wave).sms" size="262144" crc="dfa31d13"/>
+		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="junofirst" sourcefile="sms/d_sms.cpp">
+		<comment>Homebrew</comment>
+		<description>Juno First (HB, v1.4.2)</description>
+		<year>2026</year>
+		<manufacturer>haroldo-ok</manufacturer>
+		<rom name="Juno First v1.4.2 (2026)(haroldo-ok).sms" size="65536" crc="376618f5"/>
 		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -3850,8 +3877,8 @@
 		<comment>Homebrew</comment>
 		<description>Mad Mix Game R (HB)</description>
 		<year>2026</year>
-		<manufacturer>Magic Games</manufacturer>
-		<rom name="Mad Mix Game R (2026)(Magic Games).sms" size="4194304" crc="01fd018a"/>
+		<manufacturer>MaGic GaMes</manufacturer>
+		<rom name="Mad Mix Game R (2026)(MaGic GaMes).sms" size="4194304" crc="01fd018a"/>
 		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -4299,6 +4326,15 @@
 		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="msnampac" sourcefile="sms/d_sms.cpp">
+		<comment>Homebrew</comment>
+		<description>Ms. Nam-Pac (HB, v0.5)</description>
+		<year>2026</year>
+		<manufacturer>jordi</manufacturer>
+		<rom name="Ms. Nam-Pac v0.5 (2026)(jordi).sms" size="65536" crc="ab01aac3"/>
+		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="mspacman" sourcefile="sms/d_sms.cpp">
 		<description>Ms. Pac-Man (Euro, Brazil)</description>
 		<year>1991</year>
@@ -4345,8 +4381,17 @@
 		<comment>Homebrew</comment>
 		<description>NanoWars 8k (HB, v0.7)</description>
 		<year>2006</year>
-		<manufacturer>haroldoop</manufacturer>
-		<rom name="NanoWars8k v0.7 (2006)(haroldoop).sms" size="32768" crc="a06d065c"/>
+		<manufacturer>haroldo-ok</manufacturer>
+		<rom name="NanoWars8k v0.7 (2006)(haroldo-ok).sms" size="32768" crc="a06d065c"/>
+		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="navyseals" sourcefile="sms/d_sms.cpp">
+		<comment>Homebrew</comment>
+		<description>Navy Seals (HB)</description>
+		<year>2026</year>
+		<manufacturer>MaGic GaMes</manufacturer>
+		<rom name="Navy Seals (2026)(MaGic GaMes).sms" size="2097152" crc="054e0323"/>
 		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -5324,6 +5369,15 @@
 		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="scarf" sourcefile="sms/d_sms.cpp">
+		<comment>Homebrew</comment>
+		<description>SCARF (English/Spanish) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Foko Games</manufacturer>
+		<rom name="SCARF (2026)(Foko Games).sms" size="524288" crc="7a8297f9"/>
+		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="scope" sourcefile="sms/d_sms.cpp">
 		<comment>Homebrew</comment>
 		<description>Scope (HB, v1.2)</description>
@@ -6088,8 +6142,8 @@
 		<comment>Homebrew</comment>
 		<description>Stalactites (HB, v0.7)</description>
 		<year>2026</year>
-		<manufacturer>haroldoop</manufacturer>
-		<rom name="Stalactites v0.7 (2026)(haroldoop).sms" size="32768" crc="f28cd77c"/>
+		<manufacturer>haroldo-ok</manufacturer>
+		<rom name="Stalactites v0.7 (2026)(haroldo-ok).sms" size="32768" crc="f28cd77c"/>
 		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -6197,8 +6251,8 @@
 		<comment>Homebrew</comment>
 		<description>Sub Rescue (HB, v0.3)</description>
 		<year>2021</year>
-		<manufacturer>haroldoop</manufacturer>
-		<rom name="Sub Rescue v0.3 (2021)(haroldoop).sms" size="32768" crc="06a41efd"/>
+		<manufacturer>haroldo-ok</manufacturer>
+		<rom name="Sub Rescue v0.3 (2021)(haroldo-ok).sms" size="32768" crc="06a41efd"/>
 		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>

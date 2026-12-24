@@ -17370,6 +17370,50 @@
 		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="bkungfu" sampleof="tr606drumkit" sourcefile="irem/d_bkungfu.cpp">
+		<description>Beyond Kung-Fu</description>
+		<year>1987</year>
+		<manufacturer>Irem</manufacturer>
+		<rom name="km-a.4e" size="16384" crc="083632aa"/>
+		<rom name="km-a.4d" size="16384" crc="08b14684"/>
+		<rom name="km-z.7j" size="16384" crc="2bd2aa83"/>
+		<rom name="km-a.3a" size="16384" crc="bb709dd6"/>
+		<rom name="km-a.3d" size="16384" crc="ef8551cb"/>
+		<rom name="km-a.3f" size="16384" crc="bec93bdc"/>
+		<rom name="km-z.4h" size="32768" crc="252bb4a9"/>
+		<rom name="km-z.3d" size="32768" crc="a8007429"/>
+		<rom name="km-z.3c" size="32768" crc="a99be837"/>
+		<rom name="km-z.3a" size="32768" crc="0bb7fda0"/>
+		<rom name="km-b.4k" size="16384" crc="7e8bec97"/>
+		<rom name="km-b.4f" size="16384" crc="3a75305b"/>
+		<rom name="km-b.4l" size="16384" crc="fe746127"/>
+		<rom name="km-b.4h" size="16384" crc="f322c5dd"/>
+		<rom name="km-b.3n" size="16384" crc="b88a4d16"/>
+		<rom name="km-b.4n" size="16384" crc="f92be992"/>
+		<rom name="km-b.4m" size="16384" crc="53623913"/>
+		<rom name="km-b.3m" size="16384" crc="1d1ec6f2"/>
+		<rom name="km-b.4c" size="16384" crc="31cb5b98"/>
+		<rom name="km-b.4e" size="16384" crc="942e60fc"/>
+		<rom name="km-b.4d" size="16384" crc="90a03502"/>
+		<rom name="km-b.4a" size="16384" crc="018509c2"/>
+		<rom name="km-z-1j" size="256" crc="1da0ad7f"/>
+		<rom name="km-z-1h" size="256" crc="23a217c0"/>
+		<rom name="km-z-1f" size="256" crc="ec9df4f2"/>
+		<rom name="km-b.1m" size="256" crc="73638418"/>
+		<rom name="km-b.1n" size="256" crc="7967dfdf"/>
+		<rom name="km-b.1l" size="256" crc="4f44ef5c"/>
+		<rom name="km-b.5p" size="32" crc="33409e90"/>
+		<rom name="km-b.6f" size="256" crc="82c20d12"/>
+		<sample name="TR606 - Hat" />
+		<sample name="TR606 - Snare" />
+		<sample name="TR606 - Kick" />
+		<sample name="TR606 - Open Hat" />
+		<sample name="TR606 - High Tom" />
+		<sample name="TR606 - Low Tom" />
+		<sample name="TR606 - Cymbal" />
+		<video type="raster" orientation="horizontal" width="256" height="256" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="punisherbz" cloneof="punisher" romof="punisher" sourcefile="capcom/d_cps1.cpp">
 		<comment>Bootleg</comment>
 		<description>Biaofeng Zhanjing (Chinese bootleg of The Punisher)</description>
@@ -131087,6 +131131,66 @@
 		<video type="raster" orientation="vertical" width="240" height="256" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
+	<game name="olysoc92" cloneof="cupsoc" romof="cupsoc" sourcefile="pst90s/d_legionna.cpp">
+		<description>Olympic Soccer '92 (set 1)</description>
+		<year>1992</year>
+		<manufacturer>Seibu Kaihatsu</manufacturer>
+		<rom name="u025.1" size="262144" crc="a94e7780"/>
+		<rom name="u024.2" size="262144" crc="cb5f0748"/>
+		<rom name="u026.3" size="262144" crc="f71cc626"/>
+		<rom name="u023.4" size="262144" crc="2ba10e6c"/>
+		<rom name="seibu7.8a" merge="seibu7.8a" size="65536" crc="f63329f9"/>
+		<rom name="seibu6.7x" size="65536" crc="21c1e1b8"/>
+		<rom name="seibu5.7y" size="65536" crc="955d9fd7"/>
+		<rom name="obj.8c" merge="obj.8c" size="1048576" crc="e2377895"/>
+		<rom name="back-1.4y" merge="back-1.4y" size="1048576" crc="3dfea0ec"/>
+		<rom name="back-2.6y" merge="back-2.6y" size="524288" crc="e07712af"/>
+		<rom name="seibu8.7a" merge="seibu8.7a" size="262144" crc="6f594808"/>
+		<rom name="copx-d1.bin" merge="copx-d1.bin" size="524288" crc="029bc402"/>
+		<rom name="soc07.u0910" size="512" status="nodump"/>
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="olysoc92a" cloneof="cupsoc" romof="cupsoc" sourcefile="pst90s/d_legionna.cpp">
+		<description>Olympic Soccer '92 (set 2)</description>
+		<year>1992</year>
+		<manufacturer>Seibu Kaihatsu</manufacturer>
+		<rom name="1.u025" size="262144" crc="5191e895"/>
+		<rom name="2.u024" size="262144" crc="6c566f43"/>
+		<rom name="3.u026" size="262144" crc="e75bc773"/>
+		<rom name="4.u023" size="262144" crc="6c2b037e"/>
+		<rom name="seibu7.8a" merge="seibu7.8a" size="65536" crc="f63329f9"/>
+		<rom name="6_7x.bin" size="65536" crc="7981366e"/>
+		<rom name="5_7y.bin" size="65536" crc="26cbfaf0"/>
+		<rom name="obj.8c" merge="obj.8c" size="1048576" crc="e2377895"/>
+		<rom name="back-1.4y" merge="back-1.4y" size="1048576" crc="3dfea0ec"/>
+		<rom name="back-2.6y" merge="back-2.6y" size="524288" crc="e07712af"/>
+		<rom name="seibu8.7a" merge="seibu8.7a" size="262144" crc="6f594808"/>
+		<rom name="copx-d1.bin" merge="copx-d1.bin" size="524288" crc="029bc402"/>
+		<rom name="soc07.u0910" size="512" status="nodump"/>
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="olysoc92b" cloneof="cupsoc" romof="cupsoc" sourcefile="pst90s/d_legionna.cpp">
+		<description>Olympic Soccer '92 (set 3)</description>
+		<year>1992</year>
+		<manufacturer>Seibu Kaihatsu</manufacturer>
+		<rom name="1" size="262144" crc="d4f37bf2"/>
+		<rom name="2" size="262144" crc="6967d6f9"/>
+		<rom name="3" size="262144" crc="226f65f9"/>
+		<rom name="4" size="262144" crc="8ff16a9e"/>
+		<rom name="7" merge="seibu7.8a" size="65536" crc="f63329f9"/>
+		<rom name="6" size="65536" crc="7edb1700"/>
+		<rom name="5" size="65536" crc="ec21c8dc"/>
+		<rom name="obj.8c" merge="obj.8c" size="1048576" crc="e2377895"/>
+		<rom name="back-1.4y" merge="back-1.4y" size="1048576" crc="3dfea0ec"/>
+		<rom name="back-2.6y" merge="back-2.6y" size="524288" crc="e07712af"/>
+		<rom name="8" merge="seibu8.7a" size="262144" crc="6f594808"/>
+		<rom name="copx-d1.bin" merge="copx-d1.bin" size="524288" crc="029bc402"/>
+		<rom name="soc07.u0910" size="512" status="nodump"/>
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="omegab" cloneof="theend" romof="theend" sourcefile="galaxian/d_galaxian.cpp">
 		<comment>Bootleg</comment>
 		<description>Omega (bootleg?)</description>
@@ -143323,6 +143427,147 @@
 		<rom name="bpsm.u47" merge="bpsm.u47" size="524288" crc="0f2901b9"/>
 		<rom name="sailormn_usa.nv" size="128" crc="3915abe3"/>
 		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="primrage20" cloneof="primrage" romof="primrage" sourcefile="atari/d_atarigt.cpp">
+		<description>Primal Rage (version 2.0)</description>
+		<year>1994</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="136102-0044b.29l" size="524288" crc="26139575"/>
+		<rom name="136102-0043b.28l" size="524288" crc="928d2447"/>
+		<rom name="136102-0042b.27l" size="524288" crc="cd6062b9"/>
+		<rom name="136102-0041b.25l" size="524288" crc="3008f6f0"/>
+		<rom name="136102-0078a.11a" size="524288" crc="91df8d8f"/>
+		<rom name="136102-0075" size="2097152" crc="b685a88e"/>
+		<rom name="136102-0077" size="2097152" crc="3283cea8"/>
+		<rom name="136102-0050a.25n" merge="rage_136102-0050a_pf0l.25n" size="524288" crc="66896e8f"/>
+		<rom name="136102-0051a.27n" merge="rage_136102-0051a_pf0m.27n" size="524288" crc="fb5b3e7b"/>
+		<rom name="136102-0052a.28n" merge="rage_136102-0052a_pf0h.28n" size="524288" crc="cbe38670"/>
+		<rom name="136102-0045a.23p" size="131072" crc="c8b39b1c"/>
+		<rom name="136102-0100a.2v" size="524288" crc="5299fb2a"/>
+		<rom name="136102-0101a.2w" size="524288" crc="3e234711"/>
+		<rom name="136102-0332.mol1.0" merge="136102-0332.mol1.0" size="1048576" crc="610cfcb4"/>
+		<rom name="136102-0333.moh1.0" merge="136102-0333.moh1.0" size="1048576" crc="3320448e"/>
+		<rom name="136102-0334.mol1.1" merge="136102-0334.mol1.1" size="1048576" crc="be3acb6f"/>
+		<rom name="136102-0335.moh1.1" merge="136102-0335.moh1.1" size="1048576" crc="e4f6e87a"/>
+		<rom name="136102-0336.mol1.2" merge="136102-0336.mol1.2" size="1048576" crc="a78a8525"/>
+		<rom name="136102-0337.moh1.2" merge="136102-0337.moh1.2" size="1048576" crc="73fdd050"/>
+		<rom name="136102-0338.mol1.3" merge="136102-0338.mol1.3" size="1048576" crc="fa19cae6"/>
+		<rom name="136102-0339.moh1.3" merge="136102-0339.moh1.3" size="1048576" crc="e0cd1393"/>
+		<rom name="136102-0316.mol0.0" merge="136102-0316.mol0.0" size="1048576" crc="9301c672"/>
+		<rom name="136102-0317.moh0.0" merge="136102-0317.moh0.0" size="1048576" crc="9e3b831a"/>
+		<rom name="136102-0318.mol0.1" merge="136102-0318.mol0.1" size="1048576" crc="8523db5d"/>
+		<rom name="136102-0319.moh0.1" merge="136102-0319.moh0.1" size="1048576" crc="42f22e4b"/>
+		<rom name="136102-0320.mol0.2" merge="136102-0320.mol0.2" size="1048576" crc="21369d13"/>
+		<rom name="136102-0321.moh0.2" merge="136102-0321.moh0.2" size="1048576" crc="3b7d498a"/>
+		<rom name="136102-0322.mol0.3" merge="136102-0322.mol0.3" size="1048576" crc="05e9f407"/>
+		<rom name="136102-0323.moh0.3" merge="136102-0323.moh0.3" size="1048576" crc="603f3bb6"/>
+		<rom name="136102-0324.mol0.4" merge="136102-0324.mol0.4" size="1048576" crc="3c37769f"/>
+		<rom name="136102-0325.moh0.4" merge="136102-0325.moh0.4" size="1048576" crc="f43321e3"/>
+		<rom name="136102-0326.mol0.5" merge="136102-0326.mol0.5" size="1048576" crc="63d4ccea"/>
+		<rom name="136102-0327.moh0.5" merge="136102-0327.moh0.5" size="1048576" crc="9f4806d5"/>
+		<rom name="136102-0328.mol0.6" merge="136102-0328.mol0.6" size="1048576" crc="a08d73e1"/>
+		<rom name="136102-0329.moh0.6" merge="136102-0329.moh0.6" size="1048576" crc="eff3d2cd"/>
+		<rom name="136102-0330.mol0.7" merge="136102-0330.mol0.7" size="1048576" crc="7bf6bb8f"/>
+		<rom name="136102-0331.moh0.7" merge="136102-0331.moh0.7" size="1048576" crc="c6a64dad"/>
+		<rom name="136094-0001a.13s" merge="136094-0001a.13s" size="512" crc="a70ade3f"/>
+		<rom name="136094-0002a.14s" merge="136094-0002a.14s" size="512" crc="f4768b4d"/>
+		<rom name="136094-0003a.15s" merge="136094-0003a.15s" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="primrageo" cloneof="primrage" romof="primrage" sourcefile="atari/d_atarigt.cpp">
+		<description>Primal Rage (version 2.3, Dec 1994)</description>
+		<year>1994</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="136102-1044b.29l" size="524288" crc="35c9c34b"/>
+		<rom name="136102-1043b.28l" size="524288" crc="86322829"/>
+		<rom name="136102-1042b.27l" size="524288" crc="750e8095"/>
+		<rom name="136102-1041b.25l" size="524288" crc="6a90d283"/>
+		<rom name="136102-1078a.11a" merge="rage_136102-1045b_dspsub.11a" size="524288" crc="0656435f"/>
+		<rom name="136102-0075" size="2097152" crc="b685a88e"/>
+		<rom name="136102-0077" size="2097152" crc="3283cea8"/>
+		<rom name="136102-0050a.25n" merge="rage_136102-0050a_pf0l.25n" size="524288" crc="66896e8f"/>
+		<rom name="136102-0051a.27n" merge="rage_136102-0051a_pf0m.27n" size="524288" crc="fb5b3e7b"/>
+		<rom name="136102-0052a.28n" merge="rage_136102-0052a_pf0h.28n" size="524288" crc="cbe38670"/>
+		<rom name="136102-1045b.23p" merge="rage_136102-1078a_alpha.22p" size="131072" crc="1d3260bf"/>
+		<rom name="136102-1100a.2v" size="524288" crc="6e9c80b5"/>
+		<rom name="136102-1101a.2w" size="524288" crc="bb7ee624"/>
+		<rom name="136102-0332.mol1.0" merge="136102-0332.mol1.0" size="1048576" crc="610cfcb4"/>
+		<rom name="136102-0333.moh1.0" merge="136102-0333.moh1.0" size="1048576" crc="3320448e"/>
+		<rom name="136102-0334.mol1.1" merge="136102-0334.mol1.1" size="1048576" crc="be3acb6f"/>
+		<rom name="136102-0335.moh1.1" merge="136102-0335.moh1.1" size="1048576" crc="e4f6e87a"/>
+		<rom name="136102-0336.mol1.2" merge="136102-0336.mol1.2" size="1048576" crc="a78a8525"/>
+		<rom name="136102-0337.moh1.2" merge="136102-0337.moh1.2" size="1048576" crc="73fdd050"/>
+		<rom name="136102-0338.mol1.3" merge="136102-0338.mol1.3" size="1048576" crc="fa19cae6"/>
+		<rom name="136102-0339.moh1.3" merge="136102-0339.moh1.3" size="1048576" crc="e0cd1393"/>
+		<rom name="136102-0316.mol0.0" merge="136102-0316.mol0.0" size="1048576" crc="9301c672"/>
+		<rom name="136102-0317.moh0.0" merge="136102-0317.moh0.0" size="1048576" crc="9e3b831a"/>
+		<rom name="136102-0318.mol0.1" merge="136102-0318.mol0.1" size="1048576" crc="8523db5d"/>
+		<rom name="136102-0319.moh0.1" merge="136102-0319.moh0.1" size="1048576" crc="42f22e4b"/>
+		<rom name="136102-0320.mol0.2" merge="136102-0320.mol0.2" size="1048576" crc="21369d13"/>
+		<rom name="136102-0321.moh0.2" merge="136102-0321.moh0.2" size="1048576" crc="3b7d498a"/>
+		<rom name="136102-0322.mol0.3" merge="136102-0322.mol0.3" size="1048576" crc="05e9f407"/>
+		<rom name="136102-0323.moh0.3" merge="136102-0323.moh0.3" size="1048576" crc="603f3bb6"/>
+		<rom name="136102-0324.mol0.4" merge="136102-0324.mol0.4" size="1048576" crc="3c37769f"/>
+		<rom name="136102-0325.moh0.4" merge="136102-0325.moh0.4" size="1048576" crc="f43321e3"/>
+		<rom name="136102-0326.mol0.5" merge="136102-0326.mol0.5" size="1048576" crc="63d4ccea"/>
+		<rom name="136102-0327.moh0.5" merge="136102-0327.moh0.5" size="1048576" crc="9f4806d5"/>
+		<rom name="136102-0328.mol0.6" merge="136102-0328.mol0.6" size="1048576" crc="a08d73e1"/>
+		<rom name="136102-0329.moh0.6" merge="136102-0329.moh0.6" size="1048576" crc="eff3d2cd"/>
+		<rom name="136102-0330.mol0.7" merge="136102-0330.mol0.7" size="1048576" crc="7bf6bb8f"/>
+		<rom name="136102-0331.moh0.7" merge="136102-0331.moh0.7" size="1048576" crc="c6a64dad"/>
+		<rom name="136094-0001a.13s" merge="136094-0001a.13s" size="512" crc="a70ade3f"/>
+		<rom name="136094-0002a.14s" merge="136094-0002a.14s" size="512" crc="f4768b4d"/>
+		<rom name="136094-0003a.15s" merge="136094-0003a.15s" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="primrage" sourcefile="atari/d_atarigt.cpp">
+		<description>Primal Rage (version 2.3, Jan 1995)</description>
+		<year>1994</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="rage_136102-2044a_pgmuu.29l" size="524288" crc="85556b91"/>
+		<rom name="rage_136102-2043a_pgmum.28l" size="524288" crc="4d3414d0"/>
+		<rom name="rage_136102-2042a_pgmlm.26l" size="524288" crc="6b91e8ea"/>
+		<rom name="rage_136102-2041a_pgmll.24l" size="524288" crc="9958f715"/>
+		<rom name="rage_136102-1045b_dspsub.11a" size="524288" crc="0656435f"/>
+		<rom name="136102-0075_dspsub.11c" size="2097152" crc="02448be6"/>
+		<rom name="136102-0077_dspsub.11e" size="2097152" crc="057aff9a"/>
+		<rom name="rage_136102-0050a_pf0l.25n" size="524288" crc="66896e8f"/>
+		<rom name="rage_136102-0051a_pf0m.27n" size="524288" crc="fb5b3e7b"/>
+		<rom name="rage_136102-0052a_pf0h.28n" size="524288" crc="cbe38670"/>
+		<rom name="rage_136102-1078a_alpha.22p" size="131072" crc="1d3260bf"/>
+		<rom name="136102-2100a_mol0.2v" size="524288" crc="433d4925"/>
+		<rom name="136102-2101a_moh0.2w" size="524288" crc="78c7bb2b"/>
+		<rom name="136102-0332.mol1.0" size="1048576" crc="610cfcb4"/>
+		<rom name="136102-0333.moh1.0" size="1048576" crc="3320448e"/>
+		<rom name="136102-0334.mol1.1" size="1048576" crc="be3acb6f"/>
+		<rom name="136102-0335.moh1.1" size="1048576" crc="e4f6e87a"/>
+		<rom name="136102-0336.mol1.2" size="1048576" crc="a78a8525"/>
+		<rom name="136102-0337.moh1.2" size="1048576" crc="73fdd050"/>
+		<rom name="136102-0338.mol1.3" size="1048576" crc="fa19cae6"/>
+		<rom name="136102-0339.moh1.3" size="1048576" crc="e0cd1393"/>
+		<rom name="136102-0316.mol0.0" size="1048576" crc="9301c672"/>
+		<rom name="136102-0317.moh0.0" size="1048576" crc="9e3b831a"/>
+		<rom name="136102-0318.mol0.1" size="1048576" crc="8523db5d"/>
+		<rom name="136102-0319.moh0.1" size="1048576" crc="42f22e4b"/>
+		<rom name="136102-0320.mol0.2" size="1048576" crc="21369d13"/>
+		<rom name="136102-0321.moh0.2" size="1048576" crc="3b7d498a"/>
+		<rom name="136102-0322.mol0.3" size="1048576" crc="05e9f407"/>
+		<rom name="136102-0323.moh0.3" size="1048576" crc="603f3bb6"/>
+		<rom name="136102-0324.mol0.4" size="1048576" crc="3c37769f"/>
+		<rom name="136102-0325.moh0.4" size="1048576" crc="f43321e3"/>
+		<rom name="136102-0326.mol0.5" size="1048576" crc="63d4ccea"/>
+		<rom name="136102-0327.moh0.5" size="1048576" crc="9f4806d5"/>
+		<rom name="136102-0328.mol0.6" size="1048576" crc="a08d73e1"/>
+		<rom name="136102-0329.moh0.6" size="1048576" crc="eff3d2cd"/>
+		<rom name="136102-0330.mol0.7" size="1048576" crc="7bf6bb8f"/>
+		<rom name="136102-0331.moh0.7" size="1048576" crc="c6a64dad"/>
+		<rom name="136094-0001a.13s" size="512" crc="a70ade3f"/>
+		<rom name="136094-0002a.14s" size="512" crc="f4768b4d"/>
+		<rom name="136094-0003a.15s" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="primrag2" romof="coh1000w" sourcefile="pst90s/d_zn.cpp">
@@ -166868,6 +167113,106 @@
 		<rom name="4e" merge="4e" size="256" crc="035f2c7b"/>
 		<rom name="16.18g" merge="16.18g" size="8192" crc="1d8d592b"/>
 		<video type="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="cupsoc" sourcefile="pst90s/d_legionna.cpp">
+		<description>Seibu Cup Soccer (set 1)</description>
+		<year>1992</year>
+		<manufacturer>Seibu Kaihatsu</manufacturer>
+		<rom name="scc_01.bin" size="262144" crc="c122203c"/>
+		<rom name="scc_02.bin" size="262144" crc="105511b4"/>
+		<rom name="scc_03.bin" size="262144" crc="2d23d78f"/>
+		<rom name="scc_04.bin" size="262144" crc="e8877461"/>
+		<rom name="seibu7.8a" size="65536" crc="f63329f9"/>
+		<rom name="scc_06.bin" size="65536" crc="f1a18ec6"/>
+		<rom name="scc_05.bin" size="65536" crc="c0358503"/>
+		<rom name="obj.8c" size="1048576" crc="e2377895"/>
+		<rom name="back-1.4y" size="1048576" crc="3dfea0ec"/>
+		<rom name="back-2.6y" size="524288" crc="e07712af"/>
+		<rom name="seibu8.7a" size="262144" crc="6f594808"/>
+		<rom name="copx-d1.bin" size="524288" crc="029bc402"/>
+		<rom name="soc07.u0910" size="512" status="nodump"/>
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="cupsoca" cloneof="cupsoc" romof="cupsoc" sourcefile="pst90s/d_legionna.cpp">
+		<description>Seibu Cup Soccer (set 2)</description>
+		<year>1992</year>
+		<manufacturer>Seibu Kaihatsu</manufacturer>
+		<rom name="soca_1.bin" size="262144" crc="d5f76bd6"/>
+		<rom name="soca_2.bin" size="262144" crc="34966aa1"/>
+		<rom name="soca_3.bin" size="262144" crc="2b7934ec"/>
+		<rom name="soca_4.bin" size="262144" crc="f4aa1d90"/>
+		<rom name="seibu7.8a" merge="seibu7.8a" size="65536" crc="f63329f9"/>
+		<rom name="soca_6.bin" size="65536" crc="a9e15910"/>
+		<rom name="soca_5.bin" size="65536" crc="73a3e024"/>
+		<rom name="obj.8c" merge="obj.8c" size="1048576" crc="e2377895"/>
+		<rom name="back-1.4y" merge="back-1.4y" size="1048576" crc="3dfea0ec"/>
+		<rom name="back-2.6y" merge="back-2.6y" size="524288" crc="e07712af"/>
+		<rom name="seibu8.7a" merge="seibu8.7a" size="262144" crc="6f594808"/>
+		<rom name="copx-d1.bin" merge="copx-d1.bin" size="524288" crc="029bc402"/>
+		<rom name="soc07.u0910" size="512" status="nodump"/>
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="cupsocb" cloneof="cupsoc" romof="cupsoc" sourcefile="pst90s/d_legionna.cpp">
+		<description>Seibu Cup Soccer (set 3)</description>
+		<year>1992</year>
+		<manufacturer>Seibu Kaihatsu</manufacturer>
+		<rom name="1-10n.bin" size="262144" crc="d4f37bf2"/>
+		<rom name="2-10q.bin" size="262144" crc="f06e8743"/>
+		<rom name="3-10f.bin" size="262144" crc="226f65f9"/>
+		<rom name="4-10k.bin" size="262144" crc="8ff16a9e"/>
+		<rom name="seibu7.8a" merge="seibu7.8a" size="65536" crc="f63329f9"/>
+		<rom name="soca_6.bin" size="65536" crc="a9e15910"/>
+		<rom name="soca_5.bin" size="65536" crc="73a3e024"/>
+		<rom name="obj.8c" merge="obj.8c" size="1048576" crc="e2377895"/>
+		<rom name="back-1.4y" merge="back-1.4y" size="1048576" crc="3dfea0ec"/>
+		<rom name="back-2.6y" merge="back-2.6y" size="524288" crc="e07712af"/>
+		<rom name="seibu8.7a" merge="seibu8.7a" size="262144" crc="6f594808"/>
+		<rom name="copx-d1.bin" merge="copx-d1.bin" size="524288" crc="029bc402"/>
+		<rom name="soc07.u0910" size="512" status="nodump"/>
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="cupsocs" cloneof="cupsoc" romof="cupsoc" sourcefile="pst90s/d_legionna.cpp">
+		<description>Seibu Cup Soccer :Selection: (set 1)</description>
+		<year>1992</year>
+		<manufacturer>Seibu Kaihatsu</manufacturer>
+		<rom name="1_10n.bin" size="262144" crc="b67835c5"/>
+		<rom name="2_10q.bin" size="262144" crc="de65509c"/>
+		<rom name="3_10f.bin" size="262144" crc="c0333f0c"/>
+		<rom name="4_10k.bin" size="262144" crc="288f11d4"/>
+		<rom name="seibu7.8a" merge="seibu7.8a" size="65536" crc="f63329f9"/>
+		<rom name="6_7x.bin" size="65536" crc="7981366e"/>
+		<rom name="5_7y.bin" size="65536" crc="26cbfaf0"/>
+		<rom name="obj.8c" merge="obj.8c" size="1048576" crc="e2377895"/>
+		<rom name="back-1.4y" merge="back-1.4y" size="1048576" crc="3dfea0ec"/>
+		<rom name="back-2.6y" merge="back-2.6y" size="524288" crc="e07712af"/>
+		<rom name="8_7a.bin" merge="seibu8.7a" size="262144" crc="6f594808"/>
+		<rom name="copx-d1.bin" merge="copx-d1.bin" size="524288" crc="029bc402"/>
+		<rom name="soc07.u0910" size="512" status="nodump"/>
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="cupsocs2" cloneof="cupsoc" romof="cupsoc" sourcefile="pst90s/d_legionna.cpp">
+		<description>Seibu Cup Soccer :Selection: (set 2)</description>
+		<year>1992</year>
+		<manufacturer>Seibu Kaihatsu</manufacturer>
+		<rom name="seibu1.10n" size="262144" crc="e91fdc95"/>
+		<rom name="seibu2.10q" size="262144" crc="7816df3c"/>
+		<rom name="seibu3.10f" size="262144" crc="3be8a330"/>
+		<rom name="seibu4.10k" size="262144" crc="f30167ea"/>
+		<rom name="seibu7.8a" merge="seibu7.8a" size="65536" crc="f63329f9"/>
+		<rom name="seibu6.7x" size="65536" crc="21c1e1b8"/>
+		<rom name="seibu5.7y" size="65536" crc="955d9fd7"/>
+		<rom name="obj.8c" merge="obj.8c" size="1048576" crc="e2377895"/>
+		<rom name="back-1.4y" merge="back-1.4y" size="1048576" crc="3dfea0ec"/>
+		<rom name="back-2.6y" merge="back-2.6y" size="524288" crc="e07712af"/>
+		<rom name="seibu8.7a" merge="seibu8.7a" size="262144" crc="6f594808"/>
+		<rom name="copx-d1.bin" merge="copx-d1.bin" size="524288" crc="029bc402"/>
+		<rom name="soc07.u0910" size="512" status="nodump"/>
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="seicross" sourcefile="pre90s/d_seicross.cpp">
@@ -198955,6 +199300,233 @@
 		<rom name="b51-17.bin" merge="b51-17.bin" size="524288" crc="d85096aa"/>
 		<rom name="b51-18.bin" merge="b51-18.bin" size="524288" crc="8b23ac83"/>
 		<video type="raster" orientation="horizontal" width="512" height="400" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="tmek20" cloneof="tmek" romof="tmek" sourcefile="atari/d_atarigt.cpp">
+		<comment>Prototype</comment>
+		<description>T-MEK (v2.0, prototype)</description>
+		<year>1994</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="pgm0" size="131072" crc="f5f7f7be"/>
+		<rom name="pgm1" size="131072" crc="284f7971"/>
+		<rom name="pgm2" size="131072" crc="ce9a77d4"/>
+		<rom name="pgm3" size="131072" crc="28b0e210"/>
+		<rom name="0078" size="524288" crc="314d736f"/>
+		<rom name="0077" merge="0077" size="2097152" crc="8f650f8b"/>
+		<rom name="2501a" merge="2501a" size="524288" crc="98e51103"/>
+		<rom name="2500a" merge="2500a" size="524288" crc="49c0136c"/>
+		<rom name="2503a" merge="2503a" size="524288" crc="4376f3eb"/>
+		<rom name="2502a" merge="2502a" size="524288" crc="a48e6a5f"/>
+		<rom name="0076" merge="0076" size="2097152" crc="74dffe2d"/>
+		<rom name="0074" merge="0074" size="2097152" crc="8dfc6ce0"/>
+		<rom name="0250" merge="0250" size="524288" crc="56bd9f25"/>
+		<rom name="0253a" merge="0253a" size="524288" crc="23e2f83d"/>
+		<rom name="0251" merge="0251" size="524288" crc="0d3b08f7"/>
+		<rom name="0254a" merge="0254a" size="524288" crc="448aea87"/>
+		<rom name="0252" merge="0252" size="524288" crc="95a1c23b"/>
+		<rom name="0255a" merge="0255a" size="524288" crc="f0fbb700"/>
+		<rom name="alpha" size="131072" crc="8f57a604"/>
+		<rom name="0300" merge="0300" size="1048576" crc="8367ddac"/>
+		<rom name="0301" merge="0301" size="1048576" crc="94524b5b"/>
+		<rom name="0302" merge="0302" size="1048576" crc="c03f1aa7"/>
+		<rom name="0303" merge="0303" size="1048576" crc="3ac5b24f"/>
+		<rom name="0304" merge="0304" size="1048576" crc="b053ef78"/>
+		<rom name="0305" merge="0305" size="1048576" crc="b012b8e9"/>
+		<rom name="0306" merge="0306" size="1048576" crc="d086f149"/>
+		<rom name="0307" merge="0307" size="1048576" crc="49c1a541"/>
+		<rom name="0308" merge="0308" size="1048576" crc="97033c8a"/>
+		<rom name="0309" merge="0309" size="1048576" crc="e095ecb3"/>
+		<rom name="0310" merge="0310" size="1048576" crc="e056a0c3"/>
+		<rom name="0311" merge="0311" size="1048576" crc="05afb2dc"/>
+		<rom name="0312" merge="0312" size="1048576" crc="cc224dae"/>
+		<rom name="0313" merge="0313" size="1048576" crc="a8cf049d"/>
+		<rom name="0314" merge="0314" size="1048576" crc="4f01db8d"/>
+		<rom name="0315" merge="0315" size="1048576" crc="28e97d06"/>
+		<rom name="0001a" merge="0001a" size="512" crc="a70ade3f"/>
+		<rom name="0001b" merge="0001b" size="512" crc="f4768b4d"/>
+		<rom name="0001c" merge="0001c" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="tmek44" cloneof="tmek" romof="tmek" sourcefile="atari/d_atarigt.cpp">
+		<description>T-MEK (v4.4)</description>
+		<year>1994</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="0044b" size="131072" crc="f7cc0590"/>
+		<rom name="0043b" size="131072" crc="9fb8e072"/>
+		<rom name="0042b" size="131072" crc="ce68a9b3"/>
+		<rom name="0041b" size="131072" crc="b71ec759"/>
+		<rom name="0078a" size="524288" crc="314d736f"/>
+		<rom name="0077" merge="0077" size="2097152" crc="8f650f8b"/>
+		<rom name="2501a" merge="2501a" size="524288" crc="98e51103"/>
+		<rom name="2500a" merge="2500a" size="524288" crc="49c0136c"/>
+		<rom name="2503a" merge="2503a" size="524288" crc="4376f3eb"/>
+		<rom name="2502a" merge="2502a" size="524288" crc="a48e6a5f"/>
+		<rom name="0076" merge="0076" size="2097152" crc="74dffe2d"/>
+		<rom name="0074" merge="0074" size="2097152" crc="8dfc6ce0"/>
+		<rom name="0250" merge="0250" size="524288" crc="56bd9f25"/>
+		<rom name="0253a" merge="0253a" size="524288" crc="23e2f83d"/>
+		<rom name="0251" merge="0251" size="524288" crc="0d3b08f7"/>
+		<rom name="0254a" merge="0254a" size="524288" crc="448aea87"/>
+		<rom name="0252" merge="0252" size="524288" crc="95a1c23b"/>
+		<rom name="0255a" merge="0255a" size="524288" crc="f0fbb700"/>
+		<rom name="0045a" merge="0045a" size="131072" crc="057a5304"/>
+		<rom name="0300" merge="0300" size="1048576" crc="8367ddac"/>
+		<rom name="0301" merge="0301" size="1048576" crc="94524b5b"/>
+		<rom name="0302" merge="0302" size="1048576" crc="c03f1aa7"/>
+		<rom name="0303" merge="0303" size="1048576" crc="3ac5b24f"/>
+		<rom name="0304" merge="0304" size="1048576" crc="b053ef78"/>
+		<rom name="0305" merge="0305" size="1048576" crc="b012b8e9"/>
+		<rom name="0306" merge="0306" size="1048576" crc="d086f149"/>
+		<rom name="0307" merge="0307" size="1048576" crc="49c1a541"/>
+		<rom name="0308" merge="0308" size="1048576" crc="97033c8a"/>
+		<rom name="0309" merge="0309" size="1048576" crc="e095ecb3"/>
+		<rom name="0310" merge="0310" size="1048576" crc="e056a0c3"/>
+		<rom name="0311" merge="0311" size="1048576" crc="05afb2dc"/>
+		<rom name="0312" merge="0312" size="1048576" crc="cc224dae"/>
+		<rom name="0313" merge="0313" size="1048576" crc="a8cf049d"/>
+		<rom name="0314" merge="0314" size="1048576" crc="4f01db8d"/>
+		<rom name="0315" merge="0315" size="1048576" crc="28e97d06"/>
+		<rom name="0001a" merge="0001a" size="512" crc="a70ade3f"/>
+		<rom name="0001b" merge="0001b" size="512" crc="f4768b4d"/>
+		<rom name="0001c" merge="0001c" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="tmek45" cloneof="tmek" romof="tmek" sourcefile="atari/d_atarigt.cpp">
+		<description>T-MEK (v4.5)</description>
+		<year>1994</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="0044c" size="131072" crc="6079fc3f"/>
+		<rom name="0043c" size="131072" crc="23d6388b"/>
+		<rom name="0042c" size="131072" crc="ba8745be"/>
+		<rom name="0041c" size="131072" crc="0285bc17"/>
+		<rom name="0078b" size="524288" crc="a952771c"/>
+		<rom name="0077" merge="0077" size="2097152" crc="8f650f8b"/>
+		<rom name="2501a" merge="2501a" size="524288" crc="98e51103"/>
+		<rom name="2500a" merge="2500a" size="524288" crc="49c0136c"/>
+		<rom name="2503a" merge="2503a" size="524288" crc="4376f3eb"/>
+		<rom name="2502a" merge="2502a" size="524288" crc="a48e6a5f"/>
+		<rom name="0076" merge="0076" size="2097152" crc="74dffe2d"/>
+		<rom name="0074" merge="0074" size="2097152" crc="8dfc6ce0"/>
+		<rom name="0250" merge="0250" size="524288" crc="56bd9f25"/>
+		<rom name="0253a" merge="0253a" size="524288" crc="23e2f83d"/>
+		<rom name="0251" merge="0251" size="524288" crc="0d3b08f7"/>
+		<rom name="0254a" merge="0254a" size="524288" crc="448aea87"/>
+		<rom name="0252" merge="0252" size="524288" crc="95a1c23b"/>
+		<rom name="0255a" merge="0255a" size="524288" crc="f0fbb700"/>
+		<rom name="0045a" merge="0045a" size="131072" crc="057a5304"/>
+		<rom name="0300" merge="0300" size="1048576" crc="8367ddac"/>
+		<rom name="0301" merge="0301" size="1048576" crc="94524b5b"/>
+		<rom name="0302" merge="0302" size="1048576" crc="c03f1aa7"/>
+		<rom name="0303" merge="0303" size="1048576" crc="3ac5b24f"/>
+		<rom name="0304" merge="0304" size="1048576" crc="b053ef78"/>
+		<rom name="0305" merge="0305" size="1048576" crc="b012b8e9"/>
+		<rom name="0306" merge="0306" size="1048576" crc="d086f149"/>
+		<rom name="0307" merge="0307" size="1048576" crc="49c1a541"/>
+		<rom name="0308" merge="0308" size="1048576" crc="97033c8a"/>
+		<rom name="0309" merge="0309" size="1048576" crc="e095ecb3"/>
+		<rom name="0310" merge="0310" size="1048576" crc="e056a0c3"/>
+		<rom name="0311" merge="0311" size="1048576" crc="05afb2dc"/>
+		<rom name="0312" merge="0312" size="1048576" crc="cc224dae"/>
+		<rom name="0313" merge="0313" size="1048576" crc="a8cf049d"/>
+		<rom name="0314" merge="0314" size="1048576" crc="4f01db8d"/>
+		<rom name="0315" merge="0315" size="1048576" crc="28e97d06"/>
+		<rom name="0001a" merge="0001a" size="512" crc="a70ade3f"/>
+		<rom name="0001b" merge="0001b" size="512" crc="f4768b4d"/>
+		<rom name="0001c" merge="0001c" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="tmek51p" cloneof="tmek" romof="tmek" sourcefile="atari/d_atarigt.cpp">
+		<comment>Prototype</comment>
+		<description>T-MEK (v5.1, prototype)</description>
+		<year>1994</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="prog0" size="131072" crc="df16ffc1"/>
+		<rom name="prog1" size="131072" crc="a5ab6b62"/>
+		<rom name="prog2" size="131072" crc="bdcf5942"/>
+		<rom name="prog3" size="131072" crc="7b59022a"/>
+		<rom name="0078c" merge="0078c" size="524288" crc="ff5b979a"/>
+		<rom name="0077" merge="0077" size="2097152" crc="8f650f8b"/>
+		<rom name="2501a" merge="2501a" size="524288" crc="98e51103"/>
+		<rom name="2500a" merge="2500a" size="524288" crc="49c0136c"/>
+		<rom name="2503a" merge="2503a" size="524288" crc="4376f3eb"/>
+		<rom name="2502a" merge="2502a" size="524288" crc="a48e6a5f"/>
+		<rom name="0076" merge="0076" size="2097152" crc="74dffe2d"/>
+		<rom name="0074" merge="0074" size="2097152" crc="8dfc6ce0"/>
+		<rom name="0250" merge="0250" size="524288" crc="56bd9f25"/>
+		<rom name="0253a" merge="0253a" size="524288" crc="23e2f83d"/>
+		<rom name="0251" merge="0251" size="524288" crc="0d3b08f7"/>
+		<rom name="0254a" merge="0254a" size="524288" crc="448aea87"/>
+		<rom name="0252" merge="0252" size="524288" crc="95a1c23b"/>
+		<rom name="0255a" merge="0255a" size="524288" crc="f0fbb700"/>
+		<rom name="0045a" merge="0045a" size="131072" crc="057a5304"/>
+		<rom name="0300" merge="0300" size="1048576" crc="8367ddac"/>
+		<rom name="0301" merge="0301" size="1048576" crc="94524b5b"/>
+		<rom name="0302" merge="0302" size="1048576" crc="c03f1aa7"/>
+		<rom name="0303" merge="0303" size="1048576" crc="3ac5b24f"/>
+		<rom name="0304" merge="0304" size="1048576" crc="b053ef78"/>
+		<rom name="0305" merge="0305" size="1048576" crc="b012b8e9"/>
+		<rom name="0306" merge="0306" size="1048576" crc="d086f149"/>
+		<rom name="0307" merge="0307" size="1048576" crc="49c1a541"/>
+		<rom name="0308" merge="0308" size="1048576" crc="97033c8a"/>
+		<rom name="0309" merge="0309" size="1048576" crc="e095ecb3"/>
+		<rom name="0310" merge="0310" size="1048576" crc="e056a0c3"/>
+		<rom name="0311" merge="0311" size="1048576" crc="05afb2dc"/>
+		<rom name="0312" merge="0312" size="1048576" crc="cc224dae"/>
+		<rom name="0313" merge="0313" size="1048576" crc="a8cf049d"/>
+		<rom name="0314" merge="0314" size="1048576" crc="4f01db8d"/>
+		<rom name="0315" merge="0315" size="1048576" crc="28e97d06"/>
+		<rom name="0001a" merge="0001a" size="512" crc="a70ade3f"/>
+		<rom name="0001b" merge="0001b" size="512" crc="f4768b4d"/>
+		<rom name="0001c" merge="0001c" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="tmek" sourcefile="atari/d_atarigt.cpp">
+		<description>T-MEK (v5.1, The Warlords)</description>
+		<year>1994</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="0044d" size="131072" crc="1cd62725"/>
+		<rom name="0043d" size="131072" crc="82185051"/>
+		<rom name="0042d" size="131072" crc="ef9feda4"/>
+		<rom name="0041d" size="131072" crc="179da056"/>
+		<rom name="0078c" size="524288" crc="ff5b979a"/>
+		<rom name="0077" size="2097152" crc="8f650f8b"/>
+		<rom name="2501a" size="524288" crc="98e51103"/>
+		<rom name="2500a" size="524288" crc="49c0136c"/>
+		<rom name="2503a" size="524288" crc="4376f3eb"/>
+		<rom name="2502a" size="524288" crc="a48e6a5f"/>
+		<rom name="0076" size="2097152" crc="74dffe2d"/>
+		<rom name="0074" size="2097152" crc="8dfc6ce0"/>
+		<rom name="0250" size="524288" crc="56bd9f25"/>
+		<rom name="0253a" size="524288" crc="23e2f83d"/>
+		<rom name="0251" size="524288" crc="0d3b08f7"/>
+		<rom name="0254a" size="524288" crc="448aea87"/>
+		<rom name="0252" size="524288" crc="95a1c23b"/>
+		<rom name="0255a" size="524288" crc="f0fbb700"/>
+		<rom name="0045a" size="131072" crc="057a5304"/>
+		<rom name="0300" size="1048576" crc="8367ddac"/>
+		<rom name="0301" size="1048576" crc="94524b5b"/>
+		<rom name="0302" size="1048576" crc="c03f1aa7"/>
+		<rom name="0303" size="1048576" crc="3ac5b24f"/>
+		<rom name="0304" size="1048576" crc="b053ef78"/>
+		<rom name="0305" size="1048576" crc="b012b8e9"/>
+		<rom name="0306" size="1048576" crc="d086f149"/>
+		<rom name="0307" size="1048576" crc="49c1a541"/>
+		<rom name="0308" size="1048576" crc="97033c8a"/>
+		<rom name="0309" size="1048576" crc="e095ecb3"/>
+		<rom name="0310" size="1048576" crc="e056a0c3"/>
+		<rom name="0311" size="1048576" crc="05afb2dc"/>
+		<rom name="0312" size="1048576" crc="cc224dae"/>
+		<rom name="0313" size="1048576" crc="a8cf049d"/>
+		<rom name="0314" size="1048576" crc="4f01db8d"/>
+		<rom name="0315" size="1048576" crc="28e97d06"/>
+		<rom name="0001a" size="512" crc="a70ade3f"/>
+		<rom name="0001b" size="512" crc="f4768b4d"/>
+		<rom name="0001c" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="tnk3b" cloneof="tnk3" romof="tnk3" sourcefile="pre90s/d_snk.cpp">

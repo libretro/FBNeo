@@ -1902,6 +1902,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="anillos" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Anillos Perdidos, Los (Spanish) (128K) (HB, v1.1)</description>
+		<year>2026</year>
+		<manufacturer>TXArlyBoy Games</manufacturer>
+		<rom name="Anillos Perdidos, Los ES v1.1 128K (2026)(TXArlyBoy Games).tap" size="88041" crc="ff85b19b"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="antattack" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<description>Ant Attack (48K)</description>
 		<year>1983</year>
@@ -5110,7 +5121,7 @@
 		<description>British Bob (48K-128K) (HB)</description>
 		<year>2026</year>
 		<manufacturer>FlunkyRetro &amp; Claude AI</manufacturer>
-		<rom name="British Bob 48K-128K (2026)(FlunkyRetro and Claude AI).tap" size="39860" crc="d79dd373"/>
+		<rom name="British Bob 48K-128K (2026)(FlunkyRetro &amp; Claude AI).tap" size="39860" crc="d79dd373"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -6605,10 +6616,10 @@
 	</game>
 	<game name="chromatixx" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
-		<description>Chromatixx (128K) (HB)</description>
+		<description>Chromatixx (128K) (HB, v2)</description>
 		<year>2026</year>
 		<manufacturer>Miguetelo</manufacturer>
-		<rom name="Chromatixx 128K (2026)(Miguetelo).tap" size="42883" crc="4c978e09"/>
+		<rom name="Chromatixx v2 128K (2026)(Miguetelo).tzx" size="42988" crc="ed0d7507"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -6774,6 +6785,26 @@
 		<rom name="CJ's Elephant Antics 48K-128K (1991)(Codemasters).tap" size="60962" crc="a44b3da6"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="claudclaw" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Claudies Claw (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>KTN Software</manufacturer>
+		<rom name="Claudies Claw 48K (2026)(KTN Software).tzx" size="20949" crc="159e0556"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="claudclawce" cloneof="claudclaw" romof="claudclaw" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Claudies Claw - Christmas Ed. (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>KTN Software</manufacturer>
+		<rom name="Claudies Claw - Christmas Ed. 48K (2026)(KTN Software).tzx" size="22008" crc="dcb69e7f"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -11344,6 +11375,28 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="eris37a1en" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>ERIS 37 - Act 1 (English) (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Glav Software</manufacturer>
+		<rom name="ERIS 37 - Act 1 EN 128K (2026)(Glav Software).tap" size="114440" crc="2829e2b0"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="eris37a1es" cloneof="eris37a1en" romof="eris37a1en" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>ERIS 37 - Act 1 (Spanish) (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Glav Software</manufacturer>
+		<rom name="ERIS 37 - Act 1 ES 128K (2026)(Glav Software).tap" size="114602" crc="3d4e7d53"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="escalerae" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
 		<description>Escalera, La (English) (48K) (HB)</description>
@@ -11681,8 +11734,8 @@
 		<comment>Hack</comment>
 		<description>Exolon - Zikimad Edition (48K-128K) (Hack)</description>
 		<year>2026</year>
-		<manufacturer>ZikiTrake</manufacturer>
-		<rom name="Exolon - Zikimad Edition 48K-128K (2026)(ZikiTrake).tap" size="43507" crc="4b0930d9"/>
+		<manufacturer>Zikimad</manufacturer>
+		<rom name="Exolon - Zikimad Edition 48K-128K (2026)(Zikimad).tap" size="43507" crc="4b0930d9"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -11800,6 +11853,17 @@
 		<year>1988</year>
 		<manufacturer>Fuxoft</manufacturer>
 		<rom name="FIRE 48K-128K (1988)(Fuxoft).tap" size="44960" crc="c11531d0"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="fabledevil" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Fable Devil (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Shrek128</manufacturer>
+		<rom name="Fable Devil 128K (2026)(Shrek128).tap" size="24698" crc="4d5cf8bb"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -14605,6 +14669,27 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="herozx128" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>H.E.R.O. ZX (128K) (HB, v1.1.1)</description>
+		<year>2026</year>
+		<manufacturer>Borkoran</manufacturer>
+		<rom name="HERO ZX v1.1.1 128K (2026)(Borkoran).tzx" size="112857" crc="82e3b984"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="herozx48" cloneof="herozx128" romof="herozx128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>H.E.R.O. ZX (48K) (HB, v1.1.1)</description>
+		<year>2026</year>
+		<manufacturer>Borkoran</manufacturer>
+		<rom name="HERO ZX v1.1.1 48K (2026)(Borkoran).tzx" size="49056" crc="fe6d8278"/>
+		<rom name="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="hadesnebula" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<description>Hades Nebula (48K)</description>
 		<year>1987</year>
@@ -14955,8 +15040,8 @@
 		<comment>Homebrew, Press SPACE to begin game</comment>
 		<description>Hard Hat Mack (48K) (HB, v1.0.1)</description>
 		<year>2026</year>
-		<manufacturer>ZikiTrake</manufacturer>
-		<rom name="Hard Hat Mack v1.0.1 48K (2026)(ZikiTrake).tap" size="48497" crc="d78f9b65"/>
+		<manufacturer>Zikimad</manufacturer>
+		<rom name="Hard Hat Mack v1.0.1 48K (2026)(Zikimad).tap" size="48497" crc="d78f9b65"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -17452,8 +17537,8 @@
 		<comment>Hack</comment>
 		<description>Jumping Jack - Enhanced (48K) (Hack)</description>
 		<year>1983-2026</year>
-		<manufacturer>FlunkyRetro &amp; Claude AI'26</manufacturer>
-		<rom name="Jumping Jack - Enhanced 48K-AY (1983-2026)(FlunkyRetro &amp; Claude AI'26).tap" size="21745" crc="97d0f8b9"/>
+		<manufacturer>FlunkyRetro &amp; Claude AI</manufacturer>
+		<rom name="Jumping Jack - Enhanced 48K-AY (1983-2026)(FlunkyRetro &amp; Claude AI).tap" size="21745" crc="97d0f8b9"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -17563,6 +17648,27 @@
 		<manufacturer>Mastertronic</manufacturer>
 		<rom name="Kane 48K (1986)(Mastertronic).tap" size="28191" crc="1772b8dc"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="karatech128" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Karate Champ (128K) (HB, RC1)</description>
+		<year>2026</year>
+		<manufacturer>ZXPort Factory</manufacturer>
+		<rom name="Karate Champ RC1 128K (2026)(ZXPort Factory).tap" size="101027" crc="0b82a947"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="karatech48" cloneof="karatech128" romof="karatech128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Karate Champ (48K) (HB, RC1)</description>
+		<year>2026</year>
+		<manufacturer>ZXPort Factory</manufacturer>
+		<rom name="Karate Champ RC1 48K (2026)(ZXPort Factory).tap" size="44894" crc="626445bd"/>
+		<rom name="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -17997,6 +18103,17 @@
 		<manufacturer>Climacus</manufacturer>
 		<rom name="Knightmare 2 ZX 48K (2015)(Climacus).tap" size="54725" crc="c0b2638a"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="knightdx" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Knightmare DX (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Guardi Rock</manufacturer>
+		<rom name="Knightmare DX 128K (2026)(Guardi Rock).tap" size="74388" crc="448b9ff9"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -20248,6 +20365,27 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="matmania128" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Mat Mania (128K) (HB, RC1)</description>
+		<year>2026</year>
+		<manufacturer>ZXPort Factory</manufacturer>
+		<rom name="Mat Mania RC1 128K (2026)(ZXPort Factory).tap" size="126915" crc="7614bf95"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="matmania48" cloneof="matmania128" romof="matmania128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Mat Mania (48K) (HB, RC1)</description>
+		<year>2026</year>
+		<manufacturer>ZXPort Factory</manufacturer>
+		<rom name="Mat Mania RC1 48K (2026)(ZXPort Factory).tap" size="44969" crc="09a992da"/>
+		<rom name="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="match3" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew, Set '3. Control : 67890' to use controller</comment>
 		<description>Match 3 (128K) (HB)</description>
@@ -20711,6 +20849,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="meninos" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Meninos do Buraco Negro, Os (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Sarronco</manufacturer>
+		<rom name="Meninos do Buraco Negro, Os 128K (2026)(Sarronco).z80" size="131182" crc="d5206b82"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="mercs" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<description>Mercs (48K-128K)</description>
 		<year>1991</year>
@@ -20915,6 +21064,16 @@
 		<year>1986</year>
 		<manufacturer>Ocean</manufacturer>
 		<rom name="Miami Vice 48K (1986)(Ocean).tzx" size="50155" crc="05ef644e"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="micemen" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Mice Men (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Zikimad</manufacturer>
+		<rom name="Mice Men 48K (2026)(Zikimad).tap" size="21503" crc="2cd9f8d8"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -21249,6 +21408,15 @@
 		<year>1983</year>
 		<manufacturer>Quicksilva</manufacturer>
 		<rom name="Mined Out 48K (1983)(Quicksilva).tzx" size="23253" crc="3e577060"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="mingommy" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<description>Miner Gommy (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>RetroWorks</manufacturer>
+		<rom name="Miner Gommy 48K (2026)(RetroWorks).tzx" size="48261" crc="a3154fc0"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -21997,6 +22165,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="motocross" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Motocross (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Shrek128</manufacturer>
+		<rom name="Motocross 128K (2026)(Shrek128).tap" size="66189" crc="f5921446"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="motomncs" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
 		<description>Motocross Maniacs (128K) (HB)</description>
@@ -22215,8 +22394,8 @@
 		<comment>Homebrew</comment>
 		<description>Mugsy DX (English/Spanish) (128K) (HB)</description>
 		<year>1984-2026</year>
-		<manufacturer>FlunkyRetro, Claude AI'26</manufacturer>
-		<rom name="Mugsy DX 128K (1984-2026)(FlunkyRetro, Claude AI'26).tap" size="100205" crc="d3e894b2"/>
+		<manufacturer>FlunkyRetro &amp; Claude AI</manufacturer>
+		<rom name="Mugsy DX 128K (1984-2026)(FlunkyRetro &amp; Claude AI).tap" size="100205" crc="d3e894b2"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -23212,6 +23391,27 @@
 		<manufacturer>Gremlin Graphics</manufacturer>
 		<rom name="North Star 48K (1988)(Gremlin Graphics).tzx" size="49698" crc="04f03cc8"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="nosferatu" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Set '4 Sinclair Interface 2' to use controller</comment>
+		<description>Nosferatu the Vampyre (48K)</description>
+		<year>1986</year>
+		<manufacturer>Piranha Software</manufacturer>
+		<rom name="Nosferatu the Vampyre 48K (1986)(Piranha).tap" size="56251" crc="c27fdc62"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="nosferatu128mod" cloneof="nosferatu" romof="nosferatu" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Hack</comment>
+		<description>Nosferatu the Vampyre 128K MOD (128K) (Hack, v1.2)</description>
+		<year>2026</year>
+		<manufacturer>FlunkyRetro &amp; Claude AI</manufacturer>
+		<rom name="Nosferatu the Vampyre 128K MOD v1.2 (1986-2026)(FlunkyRetro &amp; Claude AI).tap" size="74290" crc="99fc762a"/>
+		<rom name="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -25084,6 +25284,17 @@
 		<year>2026</year>
 		<manufacturer>namco/nexgen</manufacturer>
 		<rom name="Pinball Action 128K (2026)(namco-nexgen).tap" size="105439" crc="18489b50"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="pinbgator" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Pinball Gator (128K) (HB, v1.1)</description>
+		<year>2026</year>
+		<manufacturer>MmmPT</manufacturer>
+		<rom name="Pinball Gator v1.1 128K (2026)(MmmPT).tap" size="121908" crc="ab14c8e6"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -27203,6 +27414,17 @@
 		<year>2024</year>
 		<manufacturer>MicroChops</manufacturer>
 		<rom name="Retro Robbins in Micro-Blitz 48K-128K (2024)(MicroChops).tap" size="62533" crc="6a5b6842"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="retrorobbinsmme" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Retro Robbins Micro-Blitz - Merry Mayhem Edition (48K-128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>MicroChops</manufacturer>
+		<rom name="Retro Robbins Micro-Blitz - Merry Mayhem Edition 48K-128K (2026)(MicroChops).tap" size="50996" crc="ed42d8a6"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -30398,10 +30620,10 @@
 	</game>
 	<game name="solomonee" cloneof="solomon" romof="solomon" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Hack</comment>
-		<description>Solomon's Key - Extended Edition 48K</description>
+		<description>Solomon's Key - Extended Edition (48K) (Hack)</description>
 		<year>2026</year>
-		<manufacturer>ZikiTrake</manufacturer>
-		<rom name="Solomon's Key - Extended Edition 48K (2026)(ZikiTrake).tap" size="49270" crc="291df706"/>
+		<manufacturer>Zikimad</manufacturer>
+		<rom name="Solomon's Key - Extended Edition 48K (2026)(Zikimad).tap" size="49270" crc="291df706"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>

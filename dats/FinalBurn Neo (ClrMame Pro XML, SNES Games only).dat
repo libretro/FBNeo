@@ -15988,7 +15988,7 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="seikdens3te" sourcefile="snes/d_snes.cpp">
+	<game name="seikdens3te" cloneof="trialsmanaen" romof="trialsmanaen" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Seiken Densetsu 3 (Hack, English v1.01)</description>
 		<year>2000</year>
@@ -15997,7 +15997,7 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="seikdens3ttc" cloneof="seikdens3te" romof="seikdens3te" sourcefile="snes/d_snes.cpp">
+	<game name="seikdens3ttc" cloneof="trialsmanaen" romof="trialsmanaen" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Seiken Densetsu 3 (Hack, Traditional Chinese v1.0)</description>
 		<year>2012</year>
@@ -16006,7 +16006,7 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="seikdens3j" cloneof="seikdens3te" romof="seikdens3te" sourcefile="snes/d_snes.cpp">
+	<game name="seikdens3j" cloneof="trialsmanaen" romof="trialsmanaen" sourcefile="snes/d_snes.cpp">
 		<description>Seiken Densetsu 3 (Japan)</description>
 		<year>1993</year>
 		<manufacturer>Squaresoft</manufacturer>
@@ -16014,7 +16014,7 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="seikdens3ts" cloneof="seikdens3te" romof="seikdens3te" sourcefile="snes/d_snes.cpp">
+	<game name="seikdens3ts" cloneof="trialsmanaen" romof="trialsmanaen" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Seiken Densetsu 3 ~ Secret of Mana 2 (Hack, Spanish)</description>
 		<year>2013</year>
