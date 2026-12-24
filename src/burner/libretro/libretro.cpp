@@ -2564,7 +2564,7 @@ static bool retro_load_game_common()
 
 		// Loading minimal savestate (handle some machine settings)
 #if HAS_CDEMU
-		snprintf_nowarn (g_autofs_path, sizeof(g_autofs_path), "%s%cfbneo%c%s.fs", g_save_dir, PATH_DEFAULT_SLASH_C(), PATH_DEFAULT_SLASH_C(), (IsCDGame() ? CDInfo_GamePrefix() : BurnDrvGetText(DRV_NAME)));
+		snprintf_nowarn (g_autofs_path, sizeof(g_autofs_path), "%s%cfbneo%c%s.fs", g_save_dir, PATH_DEFAULT_SLASH_C(), PATH_DEFAULT_SLASH_C(), (IsCDGame() ? CDInfo_NVRAMPrefix() : BurnDrvGetText(DRV_NAME)));
 #else
 		snprintf_nowarn (g_autofs_path, sizeof(g_autofs_path), "%s%cfbneo%c%s.fs", g_save_dir, PATH_DEFAULT_SLASH_C(), PATH_DEFAULT_SLASH_C(), BurnDrvGetText(DRV_NAME));
 #endif
