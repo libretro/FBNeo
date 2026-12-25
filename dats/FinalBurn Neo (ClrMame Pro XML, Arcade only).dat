@@ -35873,6 +35873,26 @@
 		<video type="raster" orientation="vertical" width="224" height="260" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
+	<game name="cosmos" sourcefile="pre90s/d_cvs.cpp">
+		<description>Cosmos</description>
+		<year>1981</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="cs-gp1.bin" size="4096" crc="7eb96ddf"/>
+		<rom name="cs-gp2.bin" size="4096" crc="6975a8f7"/>
+		<rom name="cs-gp3.bin" size="4096" crc="76904b13"/>
+		<rom name="cs-gp4.bin" size="4096" crc="bdc89719"/>
+		<rom name="cs-gp5.bin" size="4096" crc="94be44ea"/>
+		<rom name="cs-sdp1.bin" size="2048" crc="b385b669"/>
+		<rom name="cs-sp1.bin" size="4096" crc="3c7fe86d"/>
+		<rom name="cs-cp1.bin" size="2048" crc="6a48c898"/>
+		<rom name="cs-cp2.bin" size="2048" crc="db0dfd8c"/>
+		<rom name="cs-cp3.bin" size="2048" crc="01eee875"/>
+		<rom name="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
 	<game name="cottong" cloneof="locomotn" romof="locomotn" sourcefile="pre90s/d_rallyx.cpp">
 		<comment>Bootleg</comment>
 		<description>Cotocoto Cottong</description>
@@ -41798,6 +41818,26 @@
 		<video type="raster" orientation="horizontal" width="256" height="240" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="darkwar" sourcefile="pre90s/d_cvs.cpp">
+		<description>Dark Warrior</description>
+		<year>1981</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="dw-gp1.bin" size="4096" crc="f10ccf24"/>
+		<rom name="dw-gp2.bin" size="4096" crc="b77d0483"/>
+		<rom name="dw-gp3.bin" size="4096" crc="c01c3281"/>
+		<rom name="dw-gp4.bin" size="4096" crc="0b0bffaf"/>
+		<rom name="dw-gp5.bin" size="4096" crc="7fdbcaff"/>
+		<rom name="dw-sdp1.bin" size="2048" crc="b385b669"/>
+		<rom name="dw-sp1.bin" size="4096" crc="ce815074"/>
+		<rom name="dw-cp1.bin" size="2048" crc="7a0f9f3e"/>
+		<rom name="dw-cp2.bin" size="2048" crc="232e5120"/>
+		<rom name="dw-cp3.bin" size="2048" crc="573e0a17"/>
+		<rom name="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
 	<game name="dstlkcex" cloneof="vsav2" romof="vsav2" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
 		<description>Darkstalkers Chronicle EX (Hack, USA RC1)</description>
@@ -42591,6 +42631,26 @@
 		<rom name="epr-14869b.25" merge="epr-14869b.25" size="65536" crc="2d093304"/>
 		<rom name="epr-14869c.25" merge="epr-14869c.25" size="65536" crc="24b68e64"/>
 		<video type="raster" orientation="horizontal" width="496" height="384" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="dazzler" sourcefile="pre90s/d_cvs.cpp">
+		<description>Dazzler</description>
+		<year>1982</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="dz-gp1.bin" size="4096" crc="2c5d75de"/>
+		<rom name="dz-gp2.bin" size="4096" crc="d0db80d6"/>
+		<rom name="dz-gp3.bin" size="4096" crc="d5f07796"/>
+		<rom name="dz-gp4.bin" size="4096" crc="84e41a46"/>
+		<rom name="dz-gp5.bin" size="4096" crc="2ae59c41"/>
+		<rom name="dz-sdp1.bin" size="4096" crc="89847352"/>
+		<rom name="dz-sp1.bin" size="2048" crc="25da1fc1"/>
+		<rom name="dz-cp1.bin" size="2048" crc="0a8a9034"/>
+		<rom name="dz-cp2.bin" size="2048" crc="3868dd82"/>
+		<rom name="dz-cp3.bin" size="2048" crc="755d9ed2"/>
+		<rom name="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
 	<game name="deadang" sourcefile="pre90s/d_deadang.cpp">
@@ -44805,6 +44865,26 @@
 		<rom name="d2x-7.5k" size="256" crc="1525a4d1"/>
 		<rom name="d21-3.3m" merge="d21-3.3m" size="256" crc="e0074ee2"/>
 		<video type="raster" orientation="vertical" width="224" height="288" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="diggerc" sourcefile="pre90s/d_cvs.cpp">
+		<description>Digger (CVS)</description>
+		<year>1982</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="dig-gp1.bin" size="4096" crc="6a67662f"/>
+		<rom name="dig-gp2.bin" size="4096" crc="aa9f93b5"/>
+		<rom name="dig-gp3.bin" size="4096" crc="4aa4c87c"/>
+		<rom name="dig-gp4.bin" size="4096" crc="127e6520"/>
+		<rom name="dig-gp5.bin" size="4096" crc="76786827"/>
+		<rom name="dig-sdp1.bin" size="4096" crc="f82e51f0"/>
+		<rom name="dig-sp1.bin" size="2048" crc="db526ee1"/>
+		<rom name="dig-cp1.bin" size="2048" crc="ca30fb97"/>
+		<rom name="dig-cp2.bin" size="2048" crc="bed2334c"/>
+		<rom name="dig-cp3.bin" size="2048" crc="46db9b65"/>
+		<rom name="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
 	<game name="diggerma" romof="neogeo" sourcefile="neogeo/d_neogeo.cpp">
@@ -72947,6 +73027,26 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="goldbug" sourcefile="pre90s/d_cvs.cpp">
+		<description>Gold Bug</description>
+		<year>1982</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="gb-gp1.bin" size="4096" crc="8deb7761"/>
+		<rom name="gb-gp2.bin" size="4096" crc="135036c1"/>
+		<rom name="gb-gp3.bin" size="4096" crc="d48b1090"/>
+		<rom name="gb-gp4.bin" size="4096" crc="c8053205"/>
+		<rom name="gb-gp5.bin" size="4096" crc="eca17472"/>
+		<rom name="gb-sdp1.bin" size="4096" crc="c8a4b39d"/>
+		<rom name="gb-sp1.bin" size="2048" crc="5d0205c3"/>
+		<rom name="gb-cp1.bin" size="2048" crc="80e1ad5a"/>
+		<rom name="gb-cp2.bin" size="2048" crc="0a288b29"/>
+		<rom name="gb-cp3.bin" size="2048" crc="e5bcf8cf"/>
+		<rom name="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
 	<game name="goldmedlb" cloneof="goldmedl" romof="goldmedl" sourcefile="pre90s/d_alpha68k2.cpp">
 		<comment>Bootleg</comment>
 		<description>Gold Medalist (bootleg, Alpha68k III PCB)</description>
@@ -80694,6 +80794,26 @@
 		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="heartatk" sourcefile="pre90s/d_cvs.cpp">
+		<description>Heart Attack</description>
+		<year>1983</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="ha-gp1.bin" size="4096" crc="e8297c23"/>
+		<rom name="ha-gp2.bin" size="4096" crc="f7632afc"/>
+		<rom name="ha-gp3.bin" size="4096" crc="a9ce3c6a"/>
+		<rom name="ha-gp4.bin" size="4096" crc="090f30a9"/>
+		<rom name="ha-gp5.bin" size="4096" crc="163b3d2d"/>
+		<rom name="ha-sdp1.bin" size="4096" crc="b9c466a0"/>
+		<rom name="ha-sp1.bin" size="4096" crc="fa21422a"/>
+		<rom name="ha-cp1.bin" size="2048" crc="2d0f6d13"/>
+		<rom name="ha-cp2.bin" size="2048" crc="7f5671bd"/>
+		<rom name="ha-cp3.bin" size="2048" crc="35b05ab4"/>
+		<rom name="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
 	<game name="heatbrle" cloneof="heatbrl" romof="heatbrl" sourcefile="pst90s/d_legionna.cpp">
 		<description>Heated Barrel (Electronic Devices license)</description>
 		<year>1992</year>
@@ -81391,27 +81511,6 @@
 		<video type="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
-	<game name="hero" sourcefile="d_parent.cpp">
-		<comment>Parent set for working drivers</comment>
-		<description>Hero</description>
-		<year>1984</year>
-		<manufacturer>Century Electronics / Seatongrove Ltd</manufacturer>
-		<rom name="hr-gp1.bin" size="4096" crc="82f39788"/>
-		<rom name="hr-gp2.bin" size="4096" crc="79607812"/>
-		<rom name="hr-gp3.bin" size="4096" crc="2902715c"/>
-		<rom name="hr-gp4.bin" size="4096" crc="696d2f8e"/>
-		<rom name="hr-gp5.bin" size="4096" crc="936a4ba6"/>
-		<rom name="hr-sdp1.bin" size="2048" crc="c34ecf79"/>
-		<rom name="hr-sp1.bin" size="2048" crc="a5c33cb1"/>
-		<rom name="hr-cp1.bin" size="2048" crc="2d201496"/>
-		<rom name="hr-cp2.bin" size="2048" crc="21b61fe3"/>
-		<rom name="hr-cp3.bin" size="2048" crc="9c8e3f9e"/>
-		<rom name="5b.bin" size="2048" crc="f055a624"/>
-		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
-		<rom name="82s123.10k" size="32" crc="b5221cec"/>
-		<video type="raster" orientation="horizontal" width="224" height="256" aspectx="3" aspecty="4"/>
-		<driver status="preliminary"/>
-	</game>
 	<game name="herodk" cloneof="hero" romof="hero" sourcefile="pre90s/d_dkong.cpp">
 		<comment>No sound</comment>
 		<description>Hero in the Castle of Doom (DK conversion)</description>
@@ -81482,6 +81581,26 @@
 		<rom name="maf-10.20l" merge="maf-10.20l" size="262144" crc="7c57f48b"/>
 		<rom name="maf-09.18l" merge="maf-09.18l" size="524288" crc="28e7ed81"/>
 		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="hero" sourcefile="pre90s/d_cvs.cpp">
+		<description>Hero</description>
+		<year>1984</year>
+		<manufacturer>Seatongrove UK, Ltd.</manufacturer>
+		<rom name="hr-gp1.bin" size="4096" crc="82f39788"/>
+		<rom name="hr-gp2.bin" size="4096" crc="79607812"/>
+		<rom name="hr-gp3.bin" size="4096" crc="2902715c"/>
+		<rom name="hr-gp4.bin" size="4096" crc="696d2f8e"/>
+		<rom name="hr-gp5.bin" size="4096" crc="936a4ba6"/>
+		<rom name="hr-sdp1.bin" size="2048" crc="c34ecf79"/>
+		<rom name="hr-sp1.bin" size="2048" crc="a5c33cb1"/>
+		<rom name="hr-cp1.bin" size="2048" crc="2d201496"/>
+		<rom name="hr-cp2.bin" size="2048" crc="21b61fe3"/>
+		<rom name="hr-cp3.bin" size="2048" crc="9c8e3f9e"/>
+		<rom name="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
 	<game name="heuksun" sourcefile="pst90s/d_crospang.cpp">
@@ -83957,8 +84076,7 @@
 		<video type="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
-	<game name="hunchbak" sourcefile="d_parent.cpp">
-		<comment>Parent set for working drivers</comment>
+	<game name="hunchbak" sourcefile="pre90s/d_cvs.cpp">
 		<description>Hunchback (set 1)</description>
 		<year>1983</year>
 		<manufacturer>Century Electronics</manufacturer>
@@ -83975,8 +84093,28 @@
 		<rom name="5b.bin" size="2048" crc="f055a624"/>
 		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
 		<rom name="82s123.10k" size="32" crc="b5221cec"/>
-		<video type="raster" orientation="horizontal" width="224" height="256" aspectx="3" aspecty="4"/>
-		<driver status="preliminary"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="hunchbaka" cloneof="hunchbak" romof="hunchbak" sourcefile="pre90s/d_cvs.cpp">
+		<description>Hunchback (set 2)</description>
+		<year>1983</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="1b.gp1" size="4096" crc="c816860b"/>
+		<rom name="2a.gp2" size="4096" crc="cab1e524"/>
+		<rom name="3a.gp3" size="4096" crc="b2adcfeb"/>
+		<rom name="4c.gp4" size="4096" crc="229a8b71"/>
+		<rom name="5a.gp5" size="4096" crc="cb4f0313"/>
+		<rom name="6c.sdp1" merge="6c.sdp1" size="4096" crc="f9ba2854"/>
+		<rom name="8a.sp1" merge="8a.sp1" size="2048" crc="ed1cd201"/>
+		<rom name="11a.cp1" merge="11a.cp1" size="2048" crc="f256b047"/>
+		<rom name="10a.cp2" merge="10a.cp2" size="2048" crc="b870c64f"/>
+		<rom name="9a.cp3" merge="9a.cp3" size="2048" crc="9a7dab88"/>
+		<rom name="5b.bin" merge="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" merge="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" merge="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
 	</game>
 	<game name="hncholms" cloneof="huncholy" romof="huncholy" sourcefile="galaxian/d_galaxian.cpp">
 		<comment>Imperfect Sound</comment>
@@ -83999,11 +84137,10 @@
 		<video type="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
-	<game name="huncholy" sourcefile="d_parent.cpp">
-		<comment>Parent set for working drivers</comment>
+	<game name="huncholy" sourcefile="pre90s/d_cvs.cpp">
 		<description>Hunchback Olympic</description>
 		<year>1984</year>
-		<manufacturer>Seatongrove Ltd</manufacturer>
+		<manufacturer>Seatongrove UK, Ltd.</manufacturer>
 		<rom name="ho-gp1.bin" size="4096" crc="4f17cda7"/>
 		<rom name="ho-gp2.bin" size="4096" crc="70fa52c7"/>
 		<rom name="ho-gp3.bin" size="4096" crc="931934b1"/>
@@ -84017,8 +84154,8 @@
 		<rom name="5b.bin" size="2048" crc="f055a624"/>
 		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
 		<rom name="82s123.10k" size="32" crc="b5221cec"/>
-		<video type="raster" orientation="horizontal" width="224" height="256" aspectx="3" aspecty="4"/>
-		<driver status="preliminary"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
 	</game>
 	<game name="wofhfh" cloneof="wof" romof="wof" sourcefile="capcom/d_cps1.cpp">
 		<comment>Bootleg</comment>
@@ -101642,6 +101779,46 @@
 		<sample name="TR606 - Low Tom" />
 		<sample name="TR606 - Cymbal" />
 		<video type="raster" orientation="horizontal" width="384" height="256" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="loggerr2" cloneof="logger" romof="logger" sourcefile="pre90s/d_cvs.cpp">
+		<description>Logger (Rev.2)</description>
+		<year>1982</year>
+		<manufacturer>Century Electronics (Enter-Tech, Ltd. license)</manufacturer>
+		<rom name="logger_r2_gp1_11ce.1" size="4096" crc="02b0a75e"/>
+		<rom name="logger_r2_gp2_5265.2" size="4096" crc="3285aa08"/>
+		<rom name="logger_r2_gp3_da04.3" size="4096" crc="d6a2a442"/>
+		<rom name="logger_r2_gp4_657b.4" size="4096" crc="608b551c"/>
+		<rom name="logger_r2_gp5_c2d5.5" size="4096" crc="3d8ecdcd"/>
+		<rom name="logger_sdp1_414a.6" merge="6clog3.sdp1" size="4096" crc="5af8da17"/>
+		<rom name="logger_sp1_4626.8" merge="8clog3.sp1" size="2048" crc="74f67815"/>
+		<rom name="logger_r2_cp1_d9cf.11" size="2048" crc="a1c1eb8c"/>
+		<rom name="logger_r2_cp2_cd1e.10" size="2048" crc="432d28d0"/>
+		<rom name="logger_r2_cp3_5535.9" size="2048" crc="c87fcfcd"/>
+		<rom name="5b.bin" merge="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" merge="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" merge="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="logger" sourcefile="pre90s/d_cvs.cpp">
+		<description>Logger (Rev.3)</description>
+		<year>1982</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="1clog3.gp1" size="4096" crc="0022b9ed"/>
+		<rom name="2clog3.gp2" size="4096" crc="23c5c8dc"/>
+		<rom name="3clog3.gp3" size="4096" crc="f9288f74"/>
+		<rom name="4clog3.gp4" size="4096" crc="e52ef7bf"/>
+		<rom name="5clog3.gp5" size="4096" crc="4ee04359"/>
+		<rom name="6clog3.sdp1" size="4096" crc="5af8da17"/>
+		<rom name="8clog3.sp1" size="2048" crc="74f67815"/>
+		<rom name="11clog3.cp1" size="2048" crc="e4ede80e"/>
+		<rom name="10clog3.cp2" size="2048" crc="d3de8e5b"/>
+		<rom name="9clog3.cp3" size="2048" crc="9b8d1031"/>
+		<rom name="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
 	<game name="logicpro" cloneof="croquis" romof="croquis" sourcefile="pst90s/d_deniam.cpp">
@@ -133672,6 +133849,26 @@
 		<video type="raster" orientation="vertical" width="240" height="320" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
+	<game name="outline" cloneof="radarzon" romof="radarzon" sourcefile="pre90s/d_cvs.cpp">
+		<description>Outline</description>
+		<year>1982</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="rt-gp1.bin" size="4096" crc="43573974"/>
+		<rom name="rt-gp2.bin" size="4096" crc="257a11ce"/>
+		<rom name="ot-gp3.bin" size="4096" crc="699489e1"/>
+		<rom name="ot-gp4.bin" size="4096" crc="c94aca17"/>
+		<rom name="ot-gp5.bin" size="4096" crc="154712f4"/>
+		<rom name="ot-sdp1.bin" size="2048" crc="739066a9"/>
+		<rom name="ot-sp1.bin" size="4096" crc="fa21422a"/>
+		<rom name="rd-cp1.bin" merge="rd-cp1.bin" size="2048" crc="ed601677"/>
+		<rom name="rd-cp2.bin" merge="rd-cp2.bin" size="2048" crc="35e317ff"/>
+		<rom name="rd-cp3.bin" merge="rd-cp3.bin" size="2048" crc="90f2c43f"/>
+		<rom name="5b.bin" merge="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" merge="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" merge="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
 	<game name="orunnersj" cloneof="orunners" romof="orunners" sourcefile="sega/d_segas32.cpp">
 		<description>OutRunners (Japan)</description>
 		<year>1992</year>
@@ -149752,6 +149949,66 @@
 		<video type="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
+	<game name="radarzon1" cloneof="radarzon" romof="radarzon" sourcefile="pre90s/d_cvs.cpp">
+		<description>Radar Zone (Rev.1)</description>
+		<year>1982</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="r1-gp1.bin" size="4096" crc="7c73c21f"/>
+		<rom name="r1-gp2.bin" size="4096" crc="dedbd2ce"/>
+		<rom name="r1-gp3.bin" size="4096" crc="966a49e7"/>
+		<rom name="r1-gp4.bin" size="4096" crc="f3175bee"/>
+		<rom name="r1-gp5.bin" size="4096" crc="7484927b"/>
+		<rom name="rd-sdp1.bin" merge="rd-sdp1.bin" size="2048" crc="cd5aea6d"/>
+		<rom name="rd-sp1.bin" merge="rd-sp1.bin" size="2048" crc="43b17734"/>
+		<rom name="rd-cp1.bin" merge="rd-cp1.bin" size="2048" crc="ed601677"/>
+		<rom name="rd-cp2.bin" merge="rd-cp2.bin" size="2048" crc="35e317ff"/>
+		<rom name="rd-cp3.bin" merge="rd-cp3.bin" size="2048" crc="90f2c43f"/>
+		<rom name="5b.bin" merge="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" merge="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" merge="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="radarzont" cloneof="radarzon" romof="radarzon" sourcefile="pre90s/d_cvs.cpp">
+		<description>Radar Zone (Tuni)</description>
+		<year>1982</year>
+		<manufacturer>Century Electronics (Tuni Electro Service license)</manufacturer>
+		<rom name="rt-gp1.bin" size="4096" crc="43573974"/>
+		<rom name="rt-gp2.bin" size="4096" crc="257a11ce"/>
+		<rom name="rt-gp3.bin" size="4096" crc="e00f3552"/>
+		<rom name="rt-gp4.bin" size="4096" crc="d1e824ac"/>
+		<rom name="rt-gp5.bin" size="4096" crc="bc770af8"/>
+		<rom name="rd-sdp1.bin" merge="rd-sdp1.bin" size="2048" crc="cd5aea6d"/>
+		<rom name="rd-sp1.bin" merge="rd-sp1.bin" size="2048" crc="43b17734"/>
+		<rom name="rd-cp1.bin" merge="rd-cp1.bin" size="2048" crc="ed601677"/>
+		<rom name="rd-cp2.bin" merge="rd-cp2.bin" size="2048" crc="35e317ff"/>
+		<rom name="rd-cp3.bin" merge="rd-cp3.bin" size="2048" crc="90f2c43f"/>
+		<rom name="5b.bin" merge="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" merge="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" merge="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="radarzon" sourcefile="pre90s/d_cvs.cpp">
+		<description>Radar Zone</description>
+		<year>1982</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="rd-gp1.bin" size="4096" crc="775786ba"/>
+		<rom name="rd-gp2.bin" size="4096" crc="9f6be426"/>
+		<rom name="rd-gp3.bin" size="4096" crc="61d11b29"/>
+		<rom name="rd-gp4.bin" size="4096" crc="2fbc778c"/>
+		<rom name="rd-gp5.bin" size="4096" crc="692a99d5"/>
+		<rom name="rd-sdp1.bin" size="2048" crc="cd5aea6d"/>
+		<rom name="rd-sp1.bin" size="2048" crc="43b17734"/>
+		<rom name="rd-cp1.bin" size="2048" crc="ed601677"/>
+		<rom name="rd-cp2.bin" size="2048" crc="35e317ff"/>
+		<rom name="rd-cp3.bin" size="2048" crc="90f2c43f"/>
+		<rom name="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
 	<game name="radradj" cloneof="radrad" romof="radrad" sourcefile="pre90s/d_seicross.cpp">
 		<description>Radical Radial (Japan)</description>
 		<year>1983</year>
@@ -152026,6 +152283,26 @@
 		<video type="raster" orientation="vertical" width="240" height="320" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
+	<game name="raidersr3" cloneof="raiders" romof="raiders" sourcefile="pre90s/d_cvs.cpp">
+		<description>Raiders (Rev.3)</description>
+		<year>1983</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="raid3gp5.bin" size="4096" crc="e169b71c"/>
+		<rom name="raid3gp4.bin" size="4096" crc="9bf717ca"/>
+		<rom name="raid3gp3.bin" size="4096" crc="ac304782"/>
+		<rom name="raid3gp2.bin" size="4096" crc="1c0fd350"/>
+		<rom name="raid3gp1.bin" size="4096" crc="5ea24ebf"/>
+		<rom name="raidr1-6.bin" merge="raidr1-6.bin" size="2048" crc="6f827e49"/>
+		<rom name="raidr1-8.bin" merge="raidr1-8.bin" size="2048" crc="b6b90d2e"/>
+		<rom name="raid4-11.bin" merge="raid4-11.bin" size="2048" crc="5eb7143b"/>
+		<rom name="raid4-10.bin" merge="raid4-10.bin" size="2048" crc="391948a4"/>
+		<rom name="raid4-9b.bin" merge="raid4-9b.bin" size="2048" crc="fecfde80"/>
+		<rom name="5b.bin" merge="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" merge="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" merge="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
 	<game name="raiders5t" cloneof="raiders5" romof="raiders5" sourcefile="pre90s/d_pkunwar.cpp">
 		<description>Raiders5 (Japan, set 1)</description>
 		<year>1985</year>
@@ -152064,6 +152341,26 @@
 		<rom name="raiders4.11g" size="16384" crc="e441931c"/>
 		<rom name="raiders5.11n" size="16384" crc="c0895090"/>
 		<video type="raster" orientation="horizontal" width="256" height="192" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="raiders" sourcefile="pre90s/d_cvs.cpp">
+		<description>Raiders</description>
+		<year>1983</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="raid4-5a.bin" size="4096" crc="1a92a5aa"/>
+		<rom name="raid4-4b.bin" size="4096" crc="da69e4b9"/>
+		<rom name="raid4-3b.bin" size="4096" crc="ca794f92"/>
+		<rom name="raid4-2c.bin" size="4096" crc="9de2c085"/>
+		<rom name="raid4-1a.bin" size="4096" crc="f4db83ed"/>
+		<rom name="raidr1-6.bin" size="2048" crc="6f827e49"/>
+		<rom name="raidr1-8.bin" size="2048" crc="b6b90d2e"/>
+		<rom name="raid4-11.bin" size="2048" crc="5eb7143b"/>
+		<rom name="raid4-10.bin" size="2048" crc="391948a4"/>
+		<rom name="raid4-9b.bin" size="2048" crc="fecfde80"/>
+		<rom name="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
 	<game name="raiga" cloneof="stratof" romof="stratof" sourcefile="pst90s/d_gaiden.cpp">
@@ -175413,6 +175710,26 @@
 		<video type="raster" orientation="vertical" width="224" height="512" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
+	<game name="spacefrt" sourcefile="pre90s/d_cvs.cpp">
+		<description>Space Fortress (CVS)</description>
+		<year>1981</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="sf-gp1.bin" size="4096" crc="1158fc3a"/>
+		<rom name="sf-gp2.bin" size="4096" crc="8b4e1582"/>
+		<rom name="sf-gp3.bin" size="4096" crc="48f05102"/>
+		<rom name="sf-gp4.bin" size="4096" crc="c5b14631"/>
+		<rom name="sf-gp5.bin" size="4096" crc="d7eca1b6"/>
+		<rom name="sf-sdp1.bin" size="2048" crc="339a327f"/>
+		<rom name="sf-sp1.bin" size="4096" crc="c5628d30"/>
+		<rom name="sf-cp1.bin" size="2048" crc="da194a68"/>
+		<rom name="sf-cp2.bin" size="2048" crc="b96977c7"/>
+		<rom name="sf-cp3.bin" size="2048" crc="f5d67b9a"/>
+		<rom name="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
 	<game name="spaceftr" cloneof="starcas" romof="starcas" sampleof="starcas" sourcefile="pre90s/d_cinemat.cpp">
 		<description>Space Fortress (Zaccaria)</description>
 		<year>1981</year>
@@ -198465,8 +198782,7 @@
 		<video type="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
-	<game name="superbik" sourcefile="d_parent.cpp">
-		<comment>Parent set for working drivers</comment>
+	<game name="superbik" sourcefile="pre90s/d_cvs.cpp">
 		<description>Superbike</description>
 		<year>1983</year>
 		<manufacturer>Century Electronics</manufacturer>
@@ -198483,8 +198799,8 @@
 		<rom name="5b.bin" size="2048" crc="f055a624"/>
 		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
 		<rom name="82s123.10k" size="32" crc="b5221cec"/>
-		<video type="raster" orientation="horizontal" width="224" height="256" aspectx="3" aspecty="4"/>
-		<driver status="preliminary"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
 	</game>
 	<game name="1942h" cloneof="1942" romof="1942" sourcefile="pre90s/d_1942.cpp">
 		<comment>Hack</comment>
@@ -225938,6 +226254,33 @@
 		<video type="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
+	<game name="tisland" sourcefile="pre90s/d_btime.cpp">
+		<description>Treasure Island (Data East)</description>
+		<year>1981</year>
+		<manufacturer>Data East Corporation</manufacturer>
+		<rom name="t-04.b7" size="4096" crc="641af7f9"/>
+		<rom name="t-07.b11" size="4096" crc="6af00c8b"/>
+		<rom name="t-05.b9" size="4096" crc="95b1a1d3"/>
+		<rom name="t-08.b13" size="4096" crc="b7bbc008"/>
+		<rom name="t-06.b10" size="4096" crc="5a6783cf"/>
+		<rom name="t-09.b14" size="4096" crc="5b26771a"/>
+		<rom name="t-0a.j11" size="4096" crc="807e1652"/>
+		<rom name="t-13.k14" size="4096" crc="95bdec2f"/>
+		<rom name="t-10.k10" size="4096" crc="3ba416cb"/>
+		<rom name="t-0d.k5" size="4096" crc="3d3e40b2"/>
+		<rom name="t-00.b1" size="2048" crc="05eaf899"/>
+		<rom name="t-01.b2" size="2048" crc="f692e9e0"/>
+		<rom name="t-02.b4" size="2048" crc="88396cae"/>
+		<rom name="t-11.k11" size="4096" crc="779cc47c"/>
+		<rom name="t-12.k13" size="4096" crc="c804a8aa"/>
+		<rom name="t-0e.k6" size="4096" crc="63aa2b22"/>
+		<rom name="t-0f.k8" size="4096" crc="3eeca392"/>
+		<rom name="t-0b.k2" size="4096" crc="ec416f20"/>
+		<rom name="t-0c.k4" size="4096" crc="428513a7"/>
+		<rom name="t-03.b5" size="4096" crc="68df6d50"/>
+		<video type="raster" orientation="vertical" width="240" height="242" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
 	<game name="ctisland3" cloneof="ctisland" romof="ctisland" sourcefile="dataeast/d_decocass.cpp">
 		<description>Treasure Island (DECO Cassette) (Europe?)</description>
 		<year>1981</year>
@@ -233614,6 +233957,46 @@
 		<video type="raster" orientation="vertical" width="216" height="288" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
+	<game name="8ball1" cloneof="8ball" romof="8ball" sourcefile="pre90s/d_cvs.cpp">
+		<description>Video Eight Ball (Rev.1)</description>
+		<year>1982</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="8a-gp1.bin" size="4096" crc="b5d3b763"/>
+		<rom name="8a-gp2.bin" size="4096" crc="5e4aa61a"/>
+		<rom name="8a-gp3.bin" size="4096" crc="3dc272fe"/>
+		<rom name="8a-gp4.bin" size="4096" crc="33afedbf"/>
+		<rom name="8a-gp5.bin" size="4096" crc="b8b3f373"/>
+		<rom name="8b-sdp1.bin" merge="8b-sdp1.bin" size="4096" crc="a571daf4"/>
+		<rom name="8b-sp1.bin" merge="8b-sp1.bin" size="2048" crc="1ee167f3"/>
+		<rom name="8a-cp1.bin" size="2048" crc="d9b36c16"/>
+		<rom name="8a-cp2.bin" size="2048" crc="6f66f0ff"/>
+		<rom name="8a-cp3.bin" size="2048" crc="baee8b17"/>
+		<rom name="5b.bin" merge="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" merge="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" merge="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="8ball" sourcefile="pre90s/d_cvs.cpp">
+		<description>Video Eight Ball</description>
+		<year>1982</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="8b-gp1.bin" size="4096" crc="1b4fb37f"/>
+		<rom name="8b-gp2.bin" size="4096" crc="f193cdb5"/>
+		<rom name="8b-gp3.bin" size="4096" crc="191989bf"/>
+		<rom name="8b-gp4.bin" size="4096" crc="9c64519e"/>
+		<rom name="8b-gp5.bin" size="4096" crc="c50d0f9d"/>
+		<rom name="8b-sdp1.bin" size="4096" crc="a571daf4"/>
+		<rom name="8b-sp1.bin" size="2048" crc="1ee167f3"/>
+		<rom name="8b-cp1.bin" size="2048" crc="c1f68754"/>
+		<rom name="8b-cp2.bin" size="2048" crc="6ec1d711"/>
+		<rom name="8b-cp3.bin" size="2048" crc="4a9afce4"/>
+		<rom name="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
 	<game name="hustlerb" cloneof="hustler" romof="hustler" sourcefile="galaxian/d_galaxian.cpp">
 		<comment>Bootleg</comment>
 		<description>Video Hustler (bootleg, set 1)</description>
@@ -236971,6 +237354,26 @@
 		<rom name="rom1.rom" size="2048" crc="3884fd4f"/>
 		<rom name="74s288.c2" merge="74s288.c2" size="32" crc="83e3e293"/>
 		<video type="raster" orientation="horizontal" width="256" height="256" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="wallst" sourcefile="pre90s/d_cvs.cpp">
+		<description>Wall Street</description>
+		<year>1982</year>
+		<manufacturer>Century Electronics</manufacturer>
+		<rom name="ws-gp1.bin" size="4096" crc="bdac81b6"/>
+		<rom name="ws-gp2.bin" size="4096" crc="9ca67cdd"/>
+		<rom name="ws-gp3.bin" size="4096" crc="c2f407f2"/>
+		<rom name="ws-gp4.bin" size="4096" crc="1e4b2fe1"/>
+		<rom name="ws-gp5.bin" size="4096" crc="eec7bfd0"/>
+		<rom name="ws-sdp1.bin" size="4096" crc="faed2ac0"/>
+		<rom name="ws-sp1.bin" size="2048" crc="84b72637"/>
+		<rom name="ws-cp1.bin" size="2048" crc="5aca11df"/>
+		<rom name="ws-cp2.bin" size="2048" crc="ca530d85"/>
+		<rom name="ws-cp3.bin" size="2048" crc="1e0225d6"/>
+		<rom name="5b.bin" size="2048" crc="f055a624"/>
+		<rom name="82s185.10h" size="2048" crc="c205bca6"/>
+		<rom name="82s123.10k" size="32" crc="b5221cec"/>
+		<video type="raster" orientation="vertical" width="248" height="240" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
 	<game name="wwallyjad" cloneof="wwallyj" romof="wwallyj" sourcefile="sega/d_sys18.cpp">

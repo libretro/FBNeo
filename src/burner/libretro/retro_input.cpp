@@ -152,84 +152,89 @@ static void AnalyzeGameLayout()
 			bii.szName = "";
 		}
 
-		bool bPlayerInInfo = (toupper(bii.szInfo[0]) == 'P' && bii.szInfo[1] >= '1' && bii.szInfo[1] <= '6'); // Because some of the older drivers don't use the standard input naming.
-		bool bPlayerInName = (bii.szName[0] == 'P' && bii.szName[1] >= '1' && bii.szName[1] <= '6');
+		INT32 nInfoLen = 0, nNameLen = 0;
+		INT32 nInfoPlayer = InputNameToPlayer(bii.szInfo, &nInfoLen); // Because some of the older drivers don't use the standard input naming.
+		INT32 nNamePlayer = (bii.szName[0] == 'P') ? InputNameToPlayer(bii.szName, &nNameLen) : 0;
 
-		if (bPlayerInInfo || bPlayerInName) {
+		if (nInfoPlayer || nNamePlayer) {
 			INT32 nPlayer = 0;
 
-			if (bPlayerInName)
-				nPlayer = bii.szName[1] - '1';
-			if (bPlayerInInfo && nPlayer == 0)
-				nPlayer = bii.szInfo[1] - '1';
+			if (nNamePlayer)
+				nPlayer = nNamePlayer - 1;
+			if (nInfoPlayer && nPlayer == 0)
+				nPlayer = nInfoPlayer - 1;
+
+			const char* szInfo = bii.szInfo + (nInfoLen ? nInfoLen : 2);
+			const char* szName = bii.szName + (nNameLen ? nNameLen : 2);
 
 			if (nPlayer == 0) {
-				if (strncmp(" fire", bii.szInfo + 2, 5) == 0) {
+				if (strncmp(" fire", szInfo, 5) == 0) {
 					nFireButtons++;
 				}
 			}
 
-			// count the number of axis per player
-			if ((strlen(bii.szInfo) == 9 && _stricmp("-axis", bii.szInfo + 4) == 0) || (strlen(bii.szInfo) == 12 && _stricmp("-axis", bii.szInfo + 7) == 0)) {
+			// count the number of axis per player, whatever their name (x-axis, rx-axis, mouse x-axis...)
+			size_t nInfoSize = strlen(bii.szInfo);
+			if (nInfoSize > 5 && _stricmp("-axis", bii.szInfo + nInfoSize - 5) == 0) {
 				nPerPlayerAxises[nPlayer]++;
 			}
 			// look for mahjong controls, if found set a number of mahjong keyboards equal to the number of players
 			if ((strncmp("mah ", bii.szInfo, 4) == 0)) {
 				nMahjongKeyboards = nMaxPlayers;
 			}
-			if ((strncmp("Volume", bii.szName, 6) == 0) && (strncmp(" fire", bii.szInfo + 2, 5) == 0)) {
+			if ((strncmp("Volume", bii.szName, 6) == 0) && (strncmp(" fire", szInfo, 5) == 0)) {
 				bVolumeIsFireButton = true;
 			}
-			if (_stricmp(" Weak Punch", bii.szName + 2) == 0) {
+			if (_stricmp(" Weak Punch", szName) == 0) {
 				nPunchx3[nPlayer] |= 1;
 				nPunchInputs[nPlayer][0] = i;
 			}
-			if (_stricmp(" Medium Punch", bii.szName + 2) == 0) {
+			if (_stricmp(" Medium Punch", szName) == 0) {
 				nPunchx3[nPlayer] |= 2;
 				nPunchInputs[nPlayer][1] = i;
 			}
-			if (_stricmp(" Strong Punch", bii.szName + 2) == 0) {
+			if (_stricmp(" Strong Punch", szName) == 0) {
 				nPunchx3[nPlayer] |= 4;
 				nPunchInputs[nPlayer][2] = i;
 			}
-			if (_stricmp(" Weak Kick", bii.szName + 2) == 0) {
+			if (_stricmp(" Weak Kick", szName) == 0) {
 				nKickx3[nPlayer] |= 1;
 				nKickInputs[nPlayer][0] = i;
 			}
-			if (_stricmp(" Medium Kick", bii.szName + 2) == 0) {
+			if (_stricmp(" Medium Kick", szName) == 0) {
 				nKickx3[nPlayer] |= 2;
 				nKickInputs[nPlayer][1] = i;
 			}
-			if (_stricmp(" Strong Kick", bii.szName + 2) == 0) {
+			if (_stricmp(" Strong Kick", szName) == 0) {
 				nKickx3[nPlayer] |= 4;
 				nKickInputs[nPlayer][2] = i;
 			}
 
 			if (HW_NEOGEO) {
-				if (_stricmp(" Button A", bii.szName + 2) == 0) {
+				if (_stricmp(" Button A", szName) == 0) {
 					nNeogeoButtons[nPlayer][0] = i;
 				}
-				if (_stricmp(" Button B", bii.szName + 2) == 0) {
+				if (_stricmp(" Button B", szName) == 0) {
 					nNeogeoButtons[nPlayer][1] = i;
 				}
-				if (_stricmp(" Button C", bii.szName + 2) == 0) {
+				if (_stricmp(" Button C", szName) == 0) {
 					nNeogeoButtons[nPlayer][2] = i;
 				}
-				if (_stricmp(" Button D", bii.szName + 2) == 0) {
+				if (_stricmp(" Button D", szName) == 0) {
 					nNeogeoButtons[nPlayer][3] = i;
 				}
 			}
 
-			if ((_stricmp(" Button 1", bii.szName + 2) == 0) || (_stricmp(" fire 1", bii.szInfo + 2) == 0)) {
+			if ((_stricmp(" Button 1", szName) == 0) || (_stricmp(" fire 1", szInfo) == 0)) {
 				nMiscButtons[nPlayer][0] = i;
 			}
-			if ((_stricmp(" Button 2", bii.szName + 2) == 0) || (_stricmp(" fire 2", bii.szInfo + 2) == 0)) {
+			if ((_stricmp(" Button 2", szName) == 0) || (_stricmp(" fire 2", szInfo) == 0)) {
 				nMiscButtons[nPlayer][1] = i;
 			}
-			if ((_stricmp(" Button 3", bii.szName + 2) == 0) || (_stricmp(" fire 3", bii.szInfo + 2) == 0)) {
+			if ((_stricmp(" Button 3", szName) == 0) || (_stricmp(" fire 3", szInfo) == 0)) {
 				nMiscButtons[nPlayer][2] = i;
 			}
-			if ((_stricmp(" Button 4", bii.szName + 2) == 0) || (_stricmp(" fire 4", bii.szInfo + 2) == 0)) {
+			if ((_stricmp(" Button 4", szName) == 0) || (_stricmp(" fire 4", szInfo) == 0)) {
 				nMiscButtons[nPlayer][3] = i;
 			}
 		}
@@ -2641,23 +2646,24 @@ static INT32 GameInpOtherOne(struct GameInp* pgi, char* szi, char *szn)
 // Handle mapping of an input
 static INT32 GameInpAutoOne(struct GameInp* pgi, char* szi, char *szn)
 {
-	bool bPlayerInInfo = (toupper(szi[0]) == 'P' && szi[1] >= '1' && szi[1] <= (MAX_PLAYERS+'0')); // Because some of the older drivers don't use the standard input naming.
-	bool bPlayerInName = (szn[0] == 'P' && szn[1] >= '1' && szn[1] <= (MAX_PLAYERS+'0'));
+	INT32 nInfoLen = 0, nNameLen = 0;
+	INT32 nInfoPlayer = InputNameToPlayer(szi, &nInfoLen); // Because some of the older drivers don't use the standard input naming.
+	INT32 nNamePlayer = (szn[0] == 'P') ? InputNameToPlayer(szn, &nNameLen) : 0;
 
 	bButtonMapped = false;
 
-	if (bPlayerInInfo || bPlayerInName) {
+	if (nInfoPlayer || nNamePlayer) {
 		INT32 nPlayer     = -1;
 		INT32 nPlayerInfo = -1;
 
-		if (bPlayerInName)
-			nPlayer = szn[1] - '1';
-		if (bPlayerInInfo)
-			nPlayerInfo = szi[1] - '1';
+		if (nNamePlayer)
+			nPlayer = nNamePlayer - 1;
+		if (nInfoPlayer)
+			nPlayerInfo = nInfoPlayer - 1;
 		if (nPlayer == -1)
 			nPlayer = nPlayerInfo;
 
-		int offset_szb = 3;
+		int offset_szb = (nInfoLen ? nInfoLen : 2) + 1;
 		if (strlen(szi) > 6 && strncmp("mouse ", szi, 6) == 0) {
 			offset_szb = 6;
 			nPlayerInfo = 0;
@@ -2668,8 +2674,8 @@ static INT32 GameInpAutoOne(struct GameInp* pgi, char* szi, char *szn)
 
 		// "P1 XXX" - try to exclude the "P1 " from the szName
 		INT32 offset_player_x = 0;
-		if (strlen(szn) > 3 && szn[0] == 'P' && szn[2] == ' ')
-			offset_player_x = 3;
+		if (nNameLen && szn[nNameLen] == ' ' && szn[nNameLen + 1])
+			offset_player_x = nNameLen + 1;
 		char* description = szn + offset_player_x;
 
 		GameInpSpecialOne(pgi, nPlayer, szb, szn, description);
