@@ -621,8 +621,9 @@ static INT32 GameInpAnalog2RetroInpAnalog(struct GameInp* pgi, unsigned port, un
 	if (!bInputInitialized) {
 		// It shouldn't hurt to set both even if we are only gonna use one at once
 		// note : in this port, there is no benefit from making a difference between JoyAxis and MouseAxis ? maybe we should forget about using gameinp.h's structs and define something more "unified" for this port
-		pgi->Input.JoyAxis.nAxis = nAxisNum++;
+		pgi->Input.JoyAxis.nAxis = nAxisNum;
 		pgi->Input.MouseAxis.nAxis = nAxisNum;
+		nAxisNum++;
 		HandleMessage(RETRO_LOG_DEBUG, "[FBNeo] nAxisNum 0x%02X : P%d %s\n", nAxisNum, port+1, szn);
 	}
 	switch (nInput)
