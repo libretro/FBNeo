@@ -4032,10 +4032,10 @@
 		<driver status="good"/>
 	</game>
 	<game name="blacklamp" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
-		<description>Black Lamp (128K)</description>
+		<description>Black Lamp (48K-128K)</description>
 		<year>1988</year>
 		<manufacturer>Firebird Software</manufacturer>
-		<rom name="Black Lamp 128K (1988)(Firebird Software).tap" size="47656" crc="affec634"/>
+		<rom name="Black Lamp 48K-128K (1988)(Firebird Software).tzx" size="55563" crc="a62351ab"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -4063,10 +4063,10 @@
 		<driver status="good"/>
 	</game>
 	<game name="blktiger" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
-		<description>Black Tiger (128K)</description>
+		<description>Black Tiger (48K-128K)</description>
 		<year>1989</year>
 		<manufacturer>U.S. Gold</manufacturer>
-		<rom name="Black Tiger 128K (1989)(U.S. Gold).tap" size="122820" crc="12912cc8"/>
+		<rom name="Black Tiger 48K-128K (1989)(U.S. Gold).tap" size="122820" crc="12912cc8"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -5064,6 +5064,16 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="bramble" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew, AY Sound supported</comment>
+		<description>Bramble's Gift Run (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Last Token Games</manufacturer>
+		<rom name="Bramble's Gift Run 48K-AY (2026)(Last Token Games).tzx" size="21179" crc="b0cc9ca4"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="bravestarr" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<description>BraveStarr (48K)</description>
 		<year>1987</year>
@@ -5434,7 +5444,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="buggyblast" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
-		<comment>Set Cursor Keys 'Y' to use controller</comment>
+		<comment>Select Cursor Keys 'Y' (Yes) to use controller</comment>
 		<description>Buggy Blast (48K)</description>
 		<year>1985</year>
 		<manufacturer>Firebird Software</manufacturer>
@@ -7015,6 +7025,17 @@
 		<year>2023</year>
 		<manufacturer>Drunk Fly</manufacturer>
 		<rom name="COINZ are mine 48K-128K (2023)(Drunk Fly).tap" size="31418" crc="1c0f1177"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="coldrush" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Cold Rush (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>SpectrumNez</manufacturer>
+		<rom name="Cold Rush 128K (2026)(SpectrumNez).tap" size="78862" crc="54c6342a"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -11539,6 +11560,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="eftdt" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Escape from the Dragon Temple (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Eugene Cherepanov</manufacturer>
+		<rom name="Escape from the Dragon Temple 128K (2026)(Eugene Cherepanov).tzx" size="93974" crc="fe8b1c87"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="escplanetrobotmon" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<description>Escape from the Planet of the Robot Monsters (48K-128K)</description>
 		<year>1990</year>
@@ -11946,6 +11978,28 @@
 		<manufacturer>Quicksilva</manufacturer>
 		<rom name="Fantastic Voyage 48K (1984)(Quicksilva).tzx" size="42090" crc="b61dd95f"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="fantloren" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew, NB: a graphic novel, not a game</comment>
+		<description>Fantasy Lore - Part 1 (English) (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Trixelab</manufacturer>
+		<rom name="Fantasy Lore - Part 1 EN 128K (2026)(Trixelab).tap" size="111232" crc="67dbf674"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="fantlores" cloneof="fantloren" romof="fantloren" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew, NB: a graphic novel, not a game</comment>
+		<description>Fantasy Lore - Parte 1 (Spanish) (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Trixelab</manufacturer>
+		<rom name="Fantasy Lore - Parte 1 ES 128K (2026)(Trixelab).tap" size="112447" crc="1fb93fb8"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -14511,6 +14565,15 @@
 		<rom name="Guerrilla War 128K (1988)(Imagine Software).z80" size="91016" crc="af3aabbe"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="gunboat" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<description>Gunboat (48K)</description>
+		<year>1987</year>
+		<manufacturer>Piranha Software</manufacturer>
+		<rom name="Gunboat 48K (1987)(Piranha).tzx" size="47721" crc="781fed83"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -25066,6 +25129,16 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="pewpew" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Pew Pew Arena (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Oleksandr Kovalchuk</manufacturer>
+		<rom name="Pew Pew Arena 48K (2026)(Oleksandr Kovalchuk).tap" size="21860" crc="2f058f54"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="phaeton" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
 		<description>Phaeton (48K) (HB)</description>
@@ -26560,7 +26633,7 @@
 		<description>Race, The (128K)</description>
 		<year>1990</year>
 		<manufacturer>Players Premier</manufacturer>
-		<rom name="Race, The 128K (1990)(Players Premier).tap" size="52939" crc="68b09f7c"/>
+		<rom name="Race, The 128K (1990)(Players Premier).tzx" size="53000" crc="cf483251"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -27387,6 +27460,16 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="refractalus" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>K-J: increase-decrease thrust, S: systems on-off, L: land, A: airlock, B: boosters</comment>
+		<description>Rescue on Fractalus! (48K)</description>
+		<year>1986</year>
+		<manufacturer>Activision - Lucasfilm Games</manufacturer>
+		<rom name="Rescue on Fractalus! 48K (1986)(Activision).tzx" size="42816" crc="3b7feac3"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="rescuerocky" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
 		<description>Rescue Rocky (48K) (HB)</description>
@@ -27487,6 +27570,15 @@
 		<year>2020</year>
 		<manufacturer>Miguetelo</manufacturer>
 		<rom name="Reverse Pong 48K (2020)(Miguetelo).tap" size="26652" crc="6ecd4a6f"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="revolution" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<description>Revolution (48K)</description>
+		<year>1986</year>
+		<manufacturer>U.S. Gold</manufacturer>
+		<rom name="Revolution 48K (1986)(U.S. Gold).tzx" size="49063" crc="4e5cfa88"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -30187,7 +30279,7 @@
 		<description>Slap Fight (48K)</description>
 		<year>1987</year>
 		<manufacturer>Imagine Software</manufacturer>
-		<rom name="Slap Fight 48K (1987)(Imagine Software).tap" size="47183" crc="da714b33"/>
+		<rom name="Slap Fight 48K (1987)(Imagine Software).tzx" size="52516" crc="8a4ee857"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -33387,6 +33479,16 @@
 		<year>1986</year>
 		<manufacturer>Electric Dreams</manufacturer>
 		<rom name="Tempest 48K (1986)(Electric Dreams).tap" size="35221" crc="805e8742"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="totk" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Temple of the Knight (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Bill Sithiro</manufacturer>
+		<rom name="Temple of the Knight 48K (2026)(Bill Sithiro).tap" size="48040" crc="6eba3a41"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>

@@ -8188,6 +8188,120 @@
 		<video type="raster" orientation="horizontal" width="448" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="apache3b" cloneof="apache3" romof="apache3" sourcefile="pre90s/d_apache3.cpp">
+		<description>Apache 3 (Kana Corporation license, rev G)</description>
+		<year>1988</year>
+		<manufacturer>Tatsumi (Kana Corporation license)</manufacturer>
+		<rom name="ap-25c.125" size="65536" crc="7bc496a6"/>
+		<rom name="ap-26c.133" size="65536" crc="9393a470"/>
+		<rom name="ap-23g.110" size="65536" crc="0ab485e4"/>
+		<rom name="ap-24g.118" size="65536" crc="6348e196"/>
+		<rom name="ap-19c.80" merge="ap-19c.80" size="65536" crc="0908e468"/>
+		<rom name="ap-21c.97" merge="ap-21c.97" size="65536" crc="38a056fb"/>
+		<rom name="ap-20a.89" merge="ap-20a.89" size="131072" crc="92d24b5e"/>
+		<rom name="ap-22a.105" merge="ap-22a.105" size="131072" crc="a8458a92"/>
+		<rom name="ap-27d.151" merge="ap-27d.151" size="65536" crc="294b4d79"/>
+		<rom name="ap-00c.15" merge="ap-00c.15" size="131072" crc="ad1ddc2b"/>
+		<rom name="ap-01c.22" merge="ap-01c.22" size="131072" crc="6286ff00"/>
+		<rom name="ap-04c.58" merge="ap-04c.58" size="131072" crc="dc6d55e4"/>
+		<rom name="ap-05c.65" merge="ap-05c.65" size="131072" crc="2e6e495f"/>
+		<rom name="ap-02c.34" merge="ap-02c.34" size="131072" crc="af4ee7cb"/>
+		<rom name="ap-03c.46" merge="ap-03c.46" size="131072" crc="60ab495c"/>
+		<rom name="ap-06c.71" merge="ap-06c.71" size="131072" crc="0ea90e55"/>
+		<rom name="ap-07c.75" merge="ap-07c.75" size="131072" crc="ba685543"/>
+		<rom name="ap-08c.14" merge="ap-08c.14" size="131072" crc="6437b580"/>
+		<rom name="ap-09c.21" merge="ap-09c.21" size="131072" crc="54d18ef9"/>
+		<rom name="ap-12c.57" merge="ap-12c.57" size="131072" crc="f95cf5cf"/>
+		<rom name="ap-13c.64" merge="ap-13c.64" size="131072" crc="67a248c3"/>
+		<rom name="ap-10c.33" merge="ap-10c.33" size="131072" crc="74418df4"/>
+		<rom name="ap-11c.45" merge="ap-11c.45" size="131072" crc="195bf78e"/>
+		<rom name="ap-14c.70" merge="ap-14c.70" size="131072" crc="58f7fe16"/>
+		<rom name="ap-15c.74" merge="ap-15c.74" size="131072" crc="1ffd5496"/>
+		<rom name="ap-18e.73" size="65536" crc="d7861a26"/>
+		<rom name="ap-16e.63" size="65536" crc="d3251965"/>
+		<rom name="ap-17e.68" size="32768" crc="4509c2ed"/>
+		<rom name="ap-28c.171" merge="ap-28c.171" size="131072" crc="b349f0c2"/>
+		<rom name="ap-29c.176" merge="ap-29c.176" size="65536" crc="b38fced3"/>
+		<rom name="am27s29.ic41" merge="am27s29.ic41" size="512" crc="c981f1e0"/>
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="apache3a" cloneof="apache3" romof="apache3" sourcefile="pre90s/d_apache3.cpp">
+		<description>Apache 3 (rev E)</description>
+		<year>1988</year>
+		<manufacturer>Tatsumi</manufacturer>
+		<rom name="ap-25c.125" size="65536" crc="7bc496a6"/>
+		<rom name="ap-26c.133" size="65536" crc="9393a470"/>
+		<rom name="ap-23e.110" size="65536" crc="3e465b8e"/>
+		<rom name="ap-24e.118" size="65536" crc="1ef746f2"/>
+		<rom name="ap-19c.80" merge="ap-19c.80" size="65536" crc="0908e468"/>
+		<rom name="ap-21c.97" merge="ap-21c.97" size="65536" crc="38a056fb"/>
+		<rom name="ap-20a.89" merge="ap-20a.89" size="131072" crc="92d24b5e"/>
+		<rom name="ap-22a.105" merge="ap-22a.105" size="131072" crc="a8458a92"/>
+		<rom name="ap-27d.151" merge="ap-27d.151" size="65536" crc="294b4d79"/>
+		<rom name="ap-00c.15" merge="ap-00c.15" size="131072" crc="ad1ddc2b"/>
+		<rom name="ap-01c.22" merge="ap-01c.22" size="131072" crc="6286ff00"/>
+		<rom name="ap-04c.58" merge="ap-04c.58" size="131072" crc="dc6d55e4"/>
+		<rom name="ap-05c.65" merge="ap-05c.65" size="131072" crc="2e6e495f"/>
+		<rom name="ap-02c.34" merge="ap-02c.34" size="131072" crc="af4ee7cb"/>
+		<rom name="ap-03c.46" merge="ap-03c.46" size="131072" crc="60ab495c"/>
+		<rom name="ap-06c.71" merge="ap-06c.71" size="131072" crc="0ea90e55"/>
+		<rom name="ap-07c.75" merge="ap-07c.75" size="131072" crc="ba685543"/>
+		<rom name="ap-08c.14" merge="ap-08c.14" size="131072" crc="6437b580"/>
+		<rom name="ap-09c.21" merge="ap-09c.21" size="131072" crc="54d18ef9"/>
+		<rom name="ap-12c.57" merge="ap-12c.57" size="131072" crc="f95cf5cf"/>
+		<rom name="ap-13c.64" merge="ap-13c.64" size="131072" crc="67a248c3"/>
+		<rom name="ap-10c.33" merge="ap-10c.33" size="131072" crc="74418df4"/>
+		<rom name="ap-11c.45" merge="ap-11c.45" size="131072" crc="195bf78e"/>
+		<rom name="ap-14c.70" merge="ap-14c.70" size="131072" crc="58f7fe16"/>
+		<rom name="ap-15c.74" merge="ap-15c.74" size="131072" crc="1ffd5496"/>
+		<rom name="ap-18e.73" size="65536" crc="d7861a26"/>
+		<rom name="ap-16e.63" size="65536" crc="d3251965"/>
+		<rom name="ap-17e.68" size="32768" crc="4509c2ed"/>
+		<rom name="ap-28c.171" merge="ap-28c.171" size="131072" crc="b349f0c2"/>
+		<rom name="ap-29c.176" merge="ap-29c.176" size="65536" crc="b38fced3"/>
+		<rom name="am27s29.ic41" merge="am27s29.ic41" size="512" crc="c981f1e0"/>
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="apache3" sourcefile="pre90s/d_apache3.cpp">
+		<description>Apache 3 (rev F)</description>
+		<year>1988</year>
+		<manufacturer>Tatsumi</manufacturer>
+		<rom name="ap-25f.125" size="65536" crc="3c7530f4"/>
+		<rom name="ap-26f.133" size="65536" crc="2955997f"/>
+		<rom name="ap-23f.110" size="65536" crc="d7077149"/>
+		<rom name="ap-24f.118" size="65536" crc="0bdef11b"/>
+		<rom name="ap-19c.80" size="65536" crc="0908e468"/>
+		<rom name="ap-21c.97" size="65536" crc="38a056fb"/>
+		<rom name="ap-20a.89" size="131072" crc="92d24b5e"/>
+		<rom name="ap-22a.105" size="131072" crc="a8458a92"/>
+		<rom name="ap-27d.151" size="65536" crc="294b4d79"/>
+		<rom name="ap-00c.15" size="131072" crc="ad1ddc2b"/>
+		<rom name="ap-01c.22" size="131072" crc="6286ff00"/>
+		<rom name="ap-04c.58" size="131072" crc="dc6d55e4"/>
+		<rom name="ap-05c.65" size="131072" crc="2e6e495f"/>
+		<rom name="ap-02c.34" size="131072" crc="af4ee7cb"/>
+		<rom name="ap-03c.46" size="131072" crc="60ab495c"/>
+		<rom name="ap-06c.71" size="131072" crc="0ea90e55"/>
+		<rom name="ap-07c.75" size="131072" crc="ba685543"/>
+		<rom name="ap-08c.14" size="131072" crc="6437b580"/>
+		<rom name="ap-09c.21" size="131072" crc="54d18ef9"/>
+		<rom name="ap-12c.57" size="131072" crc="f95cf5cf"/>
+		<rom name="ap-13c.64" size="131072" crc="67a248c3"/>
+		<rom name="ap-10c.33" size="131072" crc="74418df4"/>
+		<rom name="ap-11c.45" size="131072" crc="195bf78e"/>
+		<rom name="ap-14c.70" size="131072" crc="58f7fe16"/>
+		<rom name="ap-15c.74" size="131072" crc="1ffd5496"/>
+		<rom name="ap-18d.73" size="32768" crc="55e664bf"/>
+		<rom name="ap-17d.68" size="32768" crc="6199afe4"/>
+		<rom name="ap-16d.63" size="32768" crc="f115656d"/>
+		<rom name="ap-28c.171" size="131072" crc="b349f0c2"/>
+		<rom name="ap-29c.176" size="65536" crc="b38fced3"/>
+		<rom name="am27s29.ic41" size="512" crc="c981f1e0"/>
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="apbf" cloneof="apb" romof="apb" sourcefile="atari/d_atarisy2.cpp">
 		<description>APB - All Points Bulletin (French)</description>
 		<year>1987</year>
@@ -108926,6 +109040,18 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="mawasunda" romof="coh1002t" sourcefile="pst90s/d_zn.cpp">
+		<description>Mawasunda!! (V2.08J 2000/02/01 11:02:54)</description>
+		<year>2000</year>
+		<manufacturer>Taito</manufacturer>
+		<rom name="m534002c-14.ic353" merge="m534002c-14.ic353" size="524288" crc="e3f23b6e"/>
+		<rom name="tt01.ic652" merge="tt01.ic652" size="8" crc="daac13e7"/>
+		<rom name="tt99.u17" merge="tt99.u17" size="8" crc="2989b6eb"/>
+		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="9100dbf2"/>
+		<disk name="e83-01__" sha1="ae5b14186905c93401ca65231dec43724df7957a" />
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="maxrpm" sourcefile="pre90s/d_mcr3.cpp">
 		<description>Max RPM (ver 2)</description>
 		<year>1986</year>
@@ -160205,6 +160331,40 @@
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="roundup5" sourcefile="pre90s/d_apache3.cpp">
+		<description>Round Up 5 - Super Delta Force</description>
+		<year>1989</year>
+		<manufacturer>Tatsumi</manufacturer>
+		<rom name="ru-23s" size="131072" crc="2dc8c521"/>
+		<rom name="ru-26s" size="131072" crc="1e16b531"/>
+		<rom name="ru-22t" size="131072" crc="9611382e"/>
+		<rom name="ru-25t" size="131072" crc="b6cd0f2d"/>
+		<rom name="ru-20s" size="131072" crc="c5524558"/>
+		<rom name="ru-18s" size="131072" crc="163ef03d"/>
+		<rom name="ru-21s" size="131072" crc="b9f91b70"/>
+		<rom name="ru-19s" size="131072" crc="e3953800"/>
+		<rom name="ru-28d" size="65536" crc="df36c6c5"/>
+		<rom name="ru-00b" size="131072" crc="388a0647"/>
+		<rom name="ru-02b" size="131072" crc="eff33945"/>
+		<rom name="ru-04b" size="131072" crc="40fda247"/>
+		<rom name="ru-06b" size="131072" crc="cd2484f3"/>
+		<rom name="ru-01b" size="65536" crc="5e91f401"/>
+		<rom name="ru-03b" size="65536" crc="2fb109de"/>
+		<rom name="ru-05b" size="65536" crc="23dd10e1"/>
+		<rom name="ru-07b" size="65536" crc="bb40f46e"/>
+		<rom name="ru-08b" size="131072" crc="01729e3c"/>
+		<rom name="ru-10b" size="131072" crc="cd2357a7"/>
+		<rom name="ru-12b" size="131072" crc="ca63b1f8"/>
+		<rom name="ru-14b" size="131072" crc="dde79bfc"/>
+		<rom name="ru-09b" size="65536" crc="629ac0a6"/>
+		<rom name="ru-11b" size="65536" crc="fe3fbf53"/>
+		<rom name="ru-13b" size="65536" crc="d0f6e747"/>
+		<rom name="ru-15b" size="65536" crc="6ee6b22e"/>
+		<rom name="ru-17b" size="131072" crc="82391b47"/>
+		<rom name="ru-16b" size="65536" crc="374fe170"/>
+		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="roundup" sourcefile="pre90s/d_thepit.cpp">
 		<description>Round-Up</description>
 		<year>1981</year>
@@ -176277,6 +176437,22 @@
 		<rom name="9316b-0855_m739f.f1" size="2048" crc="0ccead96"/>
 		<rom name="9316b-0854_m739e.e1" size="2048" crc="14e538b0"/>
 		<video type="raster" orientation="vertical" width="224" height="260" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="sianniv" romof="coh3002t" sourcefile="pst90s/d_zn.cpp">
+		<description>Space Invaders Anniversary (V2.02J 2003/09/12 20:00)</description>
+		<year>2003</year>
+		<manufacturer>Taito</manufacturer>
+		<rom name="m534002c-60.ic353" merge="m534002c-60.ic353" size="524288" crc="03967fa7"/>
+		<rom name="tt10.ic652" merge="tt10.ic652" size="8" crc="235510b1"/>
+		<rom name="tt16.u17" merge="tt16.u17" size="8" crc="6bb167b3"/>
+		<rom name="flash.u30" merge="flash.u30" size="2097152" crc="c48c8236"/>
+		<rom name="f35-01_m27c800_v1.bin" merge="f35-01_m27c800_v1.bin" size="1048576" crc="cd15cc30"/>
+		<rom name="f35-01_m27c800.bin" merge="f35-01_m27c800.bin" size="1048576" crc="6225ec11"/>
+		<rom name="f35-01_m27c800_modbios_mb-2009_dump_by_aje_fr.bin" merge="f35-01_m27c800_modbios_mb-2009_dump_by_aje_fr.bin" size="1048576" crc="6367aedf"/>
+		<rom name="f35-01_m27c800_modbios_mb-2011.bin" merge="f35-01_m27c800_modbios_mb-2011.bin" size="1048576" crc="f98ae118"/>
+		<disk name="sianniv" sha1="1e08b813190a9e1baf29bc16884172d6c8da7ae3" />
+		<video type="raster" orientation="vertical" width="240" height="320" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
 	<game name="invaddlx" cloneof="invadpt2" romof="invadpt2" sourcefile="pre90s/d_invaders.cpp">
@@ -249735,6 +249911,16 @@
 		<manufacturer>Taito</manufacturer>
 		<rom name="m534002c-14.ic353" size="524288" crc="e3f23b6e"/>
 		<rom name="tt01.ic652" size="8" crc="daac13e7"/>
+	</game>
+	<game isbios="yes" name="coh1002t" sourcefile="pst90s/d_zn.cpp">
+		<comment>BIOS only</comment>
+		<description>Taito G-NET (COH-1002T)</description>
+		<year>1999</year>
+		<manufacturer>Taito</manufacturer>
+		<rom name="m534002c-14.ic353" size="524288" crc="e3f23b6e"/>
+		<rom name="tt01.ic652" size="8" crc="daac13e7"/>
+		<rom name="tt99.u17" size="8" crc="2989b6eb"/>
+		<rom name="flash.u30" size="2097152" crc="9100dbf2"/>
 	</game>
 	<game isbios="yes" name="coh3002t" sourcefile="pst90s/d_zn.cpp">
 		<comment>BIOS only</comment>
