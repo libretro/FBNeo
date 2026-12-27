@@ -27,10 +27,10 @@ struct AxiBind
 extern retro_input_state_t input_cb;
 
 #define MAX_PLAYERS         MAX_INPUT_PLAYERS // burner.h, 10 for saturn bomberman
-#define MAX_AXISES          6                // libretro supports 6 analog axises (2 analog button + 2 analog sticks), 4 would probably be sufficient for FBNeo though
-#define MAX_KEYBINDS        255              // max number of inputs/macros we can assign
-#define SWITCH_NCODE_RESET  (MAX_KEYBINDS+1) // fixed switch ncode for reset button
-#define SWITCH_NCODE_DIAG   (MAX_KEYBINDS+2) // fixed switch ncode for diag button
+#define MAX_AXISES          6                 // libretro supports 6 analog axises (2 analog button + 2 analog sticks), 4 would probably be sufficient for FBNeo though
+#define MAX_KEYBINDS        255               // max number of inputs/macros we can assign
+#define SWITCH_NCODE_RESET  (MAX_KEYBINDS+1)  // fixed switch ncode for reset button
+#define SWITCH_NCODE_DIAG   (MAX_KEYBINDS+2)  // fixed switch ncode for diag button
 
 #define RETROPAD_CLASSIC         RETRO_DEVICE_ANALOG
 #define RETROPAD_6PANEL          RETRO_DEVICE_SUBCLASS(RETRO_DEVICE_ANALOG, 0)
