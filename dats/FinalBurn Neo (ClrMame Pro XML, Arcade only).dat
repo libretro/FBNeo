@@ -39380,18 +39380,18 @@
 	</game>
 	<game name="cybotsexj" cloneof="cybots" romof="cybots" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Cyberbots EX (Hack, Japan RC1)</description>
+		<description>Cyberbots EX (Hack, Japan RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="cybexj.03" size="524288" crc="f842b1d1"/>
-		<rom name="cybexj.04" size="524288" crc="43771c4d"/>
+		<rom name="cybexj.03" size="524288" crc="ca74a44b"/>
+		<rom name="cybexj.04" size="524288" crc="86b84938"/>
 		<rom name="cyb.05" merge="cyb.05" size="524288" crc="ec40408e"/>
 		<rom name="cyb.06" merge="cyb.06" size="524288" crc="1ad0bed2"/>
 		<rom name="cyb.07" merge="cyb.07" size="524288" crc="6245a39a"/>
 		<rom name="cyb.08" merge="cyb.08" size="524288" crc="4b48e223"/>
 		<rom name="cyb.09" merge="cyb.09" size="524288" crc="e15238f6"/>
 		<rom name="cyb.10" merge="cyb.10" size="524288" crc="75f4003b"/>
-		<rom name="cybex.prg" size="4194304" crc="769dc981"/>
+		<rom name="cybex.prg" size="4194304" crc="adfc2c6a"/>
 		<rom name="cyb.13m" merge="cyb.13m" size="4194304" crc="f0dce192"/>
 		<rom name="cyb.15m" merge="cyb.15m" size="4194304" crc="187aa39c"/>
 		<rom name="cyb.17m" merge="cyb.17m" size="4194304" crc="8a0e4b12"/>
@@ -39420,18 +39420,18 @@
 	</game>
 	<game name="cybotsex" cloneof="cybots" romof="cybots" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Cyberbots EX (Hack, USA RC1)</description>
+		<description>Cyberbots EX (Hack, USA RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="cybex.03" size="524288" crc="62af0d50"/>
-		<rom name="cybex.04" size="524288" crc="d4109373"/>
+		<rom name="cybex.03" size="524288" crc="509918ca"/>
+		<rom name="cybex.04" size="524288" crc="11dfc606"/>
 		<rom name="cyb.05" merge="cyb.05" size="524288" crc="ec40408e"/>
 		<rom name="cyb.06" merge="cyb.06" size="524288" crc="1ad0bed2"/>
 		<rom name="cyb.07" merge="cyb.07" size="524288" crc="6245a39a"/>
 		<rom name="cyb.08" merge="cyb.08" size="524288" crc="4b48e223"/>
 		<rom name="cyb.09" merge="cyb.09" size="524288" crc="e15238f6"/>
 		<rom name="cybex.10" size="524288" crc="8cfbcc27"/>
-		<rom name="cybex.prg" size="4194304" crc="769dc981"/>
+		<rom name="cybex.prg" size="4194304" crc="adfc2c6a"/>
 		<rom name="cybex.13m" size="4194304" crc="c0e53c31"/>
 		<rom name="cybex.15m" size="4194304" crc="28437e3f"/>
 		<rom name="cybex.17m" size="4194304" crc="b1c5db8c"/>
@@ -39517,11 +39517,11 @@
 	</game>
 	<game name="cybotsre" cloneof="cybots" romof="cybots" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Cyberbots: Fullmetal Madness (Hack, English Restoration RC1)</description>
+		<description>Cyberbots: Fullmetal Madness (Hack, English Restoration RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="cybre.03" size="524288" crc="f3e24a5f"/>
-		<rom name="cybre.04" size="524288" crc="58ffcf73"/>
+		<rom name="cybre.03" size="524288" crc="028c5299"/>
+		<rom name="cybre.04" size="524288" crc="105592c5"/>
 		<rom name="cyb.05" merge="cyb.05" size="524288" crc="ec40408e"/>
 		<rom name="cyb.06" merge="cyb.06" size="524288" crc="1ad0bed2"/>
 		<rom name="cyb.07" merge="cyb.07" size="524288" crc="6245a39a"/>
@@ -41164,6 +41164,47 @@
 		<video type="raster" orientation="horizontal" width="640" height="480" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="dangerex" sourcefile="atari/d_atarig42.cpp">
+		<comment>Prototype</comment>
+		<description>Danger Express (prototype)</description>
+		<year>1992</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="dx8d-0h.8d" size="131072" crc="4957b65d"/>
+		<rom name="dx8c-0l.8c" size="131072" crc="aedcb497"/>
+		<rom name="dx9d-1h.9d" size="131072" crc="2eb943e2"/>
+		<rom name="dx9c-1l.9c" size="131072" crc="79de4c91"/>
+		<rom name="dx12c-5.12c" size="65536" crc="d72621f7"/>
+		<rom name="dxc117-22d.22d" size="131072" crc="5532995a"/>
+		<rom name="dx82-22c.22c" size="131072" crc="9548599b"/>
+		<rom name="dxc116-20-21d.21d" size="131072" crc="ebbf0fd8"/>
+		<rom name="dxc81-22-21c.21c" size="131072" crc="24cb1d34"/>
+		<rom name="dxc115-20d.20d" size="131072" crc="2819ce54"/>
+		<rom name="dxc80-20c.20c" size="131072" crc="a8ffe459"/>
+		<rom name="dxc187-22j.22j" size="131072" crc="7231ecc2"/>
+		<rom name="dx2s-0h.2s" size="524288" crc="89902ce2"/>
+		<rom name="dx2p-0l.2p" size="524288" crc="dabe7e1c"/>
+		<rom name="dx3s-1h.3s" size="524288" crc="ffeec3d1"/>
+		<rom name="dx3p-1l.3p" size="524288" crc="40b0a300"/>
+		<rom name="dx4s-2h.4s" size="524288" crc="1e4d0c50"/>
+		<rom name="dx4p-2l.4p" size="524288" crc="00d586e1"/>
+		<rom name="dx5s-3h.5s" size="524288" crc="98e26315"/>
+		<rom name="dx5p-3l.5p" size="524288" crc="e37b1413"/>
+		<rom name="dx6s-4h.6s" size="524288" crc="b2bc538c"/>
+		<rom name="dx6p-4l.6p" size="524288" crc="5e3aefb8"/>
+		<rom name="dx7s-5h.7s" size="524288" crc="396d706e"/>
+		<rom name="dx7p-5l.7p" size="524288" crc="102c827d"/>
+		<rom name="dx8s-6h.8s" size="524288" crc="af3b1f90"/>
+		<rom name="dx8p-6l.8p" size="524288" crc="a0e7311b"/>
+		<rom name="dx9s-7h.7h" size="524288" crc="5bf0ce01"/>
+		<rom name="dx9p-7l.7l" size="524288" crc="e6f1d9fa"/>
+		<rom name="dx19e-0.19e" size="131072" crc="e7d9d5fb"/>
+		<rom name="dx17e-1.17e" size="131072" crc="ccb73a18"/>
+		<rom name="dx15e-2.15e" size="131072" crc="11596234"/>
+		<rom name="dx12e-3.12e" size="131072" crc="c0ffd43c"/>
+		<rom name="dx-eeprom.5c" size="2048" crc="d14e813d"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="dngrtrck" cloneof="rallyx" romof="rallyx" sampleof="rallyx" sourcefile="pre90s/d_rallyx.cpp">
 		<comment>Bootleg</comment>
 		<description>Danger Track (bootleg of Rally-X)</description>
@@ -41954,42 +41995,42 @@
 	</game>
 	<game name="dstlkcex" cloneof="vsav2" romof="vsav2" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Darkstalkers Chronicle EX (Hack, USA RC1)</description>
+		<description>Darkstalkers Chronicle EX (Hack, USA RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="dcex.03" size="524288" crc="1c7c587a"/>
-		<rom name="dcex.04" size="524288" crc="e810d693"/>
+		<rom name="dcex.03" size="524288" crc="c97cfbfe"/>
+		<rom name="dcex.04" size="524288" crc="84d341f8"/>
 		<rom name="dcex.05" size="524288" crc="5fbed75f"/>
 		<rom name="dcex.06" size="524288" crc="253b76ef"/>
 		<rom name="vs2j.07" merge="vs2j.07" size="524288" crc="8f885809"/>
 		<rom name="dcex.08" size="524288" crc="44f0ac2a"/>
 		<rom name="vs2j.09" merge="vs2j.09" size="524288" crc="fac3c217"/>
-		<rom name="dcex.10" size="524288" crc="72a6633d"/>
-		<rom name="dcex.prg" size="4194304" crc="7cc9243c"/>
-		<rom name="dcex.prg2" size="4194304" crc="8bc90260"/>
-		<rom name="dcex.13m" size="4194304" crc="f5b6f397"/>
-		<rom name="dcex.15m" size="4194304" crc="5316b665"/>
-		<rom name="dcex.17m" size="4194304" crc="d8a5efcf"/>
-		<rom name="dcex.19m" size="4194304" crc="da9ea8ec"/>
+		<rom name="dcex.10" size="524288" crc="3cdaeb38"/>
+		<rom name="dcex.prg" size="4194304" crc="a93e3e65"/>
+		<rom name="dcex.prg2" size="4194304" crc="794365d8"/>
+		<rom name="dcex.13m" size="4194304" crc="7260dc0f"/>
+		<rom name="dcex.15m" size="4194304" crc="5911bf1f"/>
+		<rom name="dcex.17m" size="4194304" crc="93493112"/>
+		<rom name="dcex.19m" size="4194304" crc="b8d47549"/>
 		<rom name="vs2.14m" merge="vs2.14m" size="4194304" crc="cd09bd63"/>
 		<rom name="vs2.16m" merge="vs2.16m" size="4194304" crc="e0182c15"/>
 		<rom name="vs2.18m" merge="vs2.18m" size="4194304" crc="778dc4f6"/>
 		<rom name="vs2.20m" merge="vs2.20m" size="4194304" crc="605d9d1d"/>
-		<rom name="dcex.21m" size="4194304" crc="7d31389e"/>
-		<rom name="dcex.23m" size="4194304" crc="1ff174db"/>
-		<rom name="dcex.25m" size="4194304" crc="ffe84eb4"/>
-		<rom name="dcex.27m" size="4194304" crc="805ac4c9"/>
-		<rom name="dcex.22m" size="4194304" crc="9166ff28"/>
-		<rom name="dcex.24m" size="4194304" crc="cc0bd4fa"/>
-		<rom name="dcex.26m" size="4194304" crc="f0290a6d"/>
-		<rom name="dcex.28m" size="4194304" crc="9903a59a"/>
-		<rom name="dcex.01" size="131072" crc="3e720d8d"/>
-		<rom name="dcex.02" size="131072" crc="4d6c54ef"/>
-		<rom name="dcex.z80" size="262144" crc="9556da49"/>
+		<rom name="dcex.21m" size="4194304" crc="79c60eeb"/>
+		<rom name="dcex.23m" size="4194304" crc="b881ae8f"/>
+		<rom name="dcex.25m" size="4194304" crc="86239a83"/>
+		<rom name="dcex.27m" size="4194304" crc="6e3c0c09"/>
+		<rom name="dcex.22m" size="4194304" crc="a6f7163a"/>
+		<rom name="dcex.24m" size="4194304" crc="1a3345cb"/>
+		<rom name="dcex.26m" size="4194304" crc="1251bf0d"/>
+		<rom name="dcex.28m" size="4194304" crc="340cb873"/>
+		<rom name="dcex.01" size="131072" crc="0210d14a"/>
+		<rom name="dcex.02" size="131072" crc="d5538518"/>
+		<rom name="dcex.z80" size="262144" crc="da599d57"/>
 		<rom name="dcex.z80b" size="524288" crc="0f966daa"/>
 		<rom name="vs2.11m" merge="vs2.11m" size="4194304" crc="d67e47b7"/>
 		<rom name="vs2.12m" merge="vs2.12m" size="4194304" crc="6d020a14"/>
-		<rom name="dcex.q3" size="8388608" crc="c86b11c6"/>
+		<rom name="dcex.q3" size="8388608" crc="dd1394a2"/>
 		<rom name="vsav2.key" merge="vsav2.key" size="20" crc="289028ce"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -42222,17 +42263,17 @@
 	</game>
 	<game name="dstlkex" cloneof="dstlk" romof="dstlk" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Darkstalkers: The Night Warriors EX (Hack, USA RC1)</description>
+		<description>Darkstalkers: The Night Warriors EX (Hack, USA RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vamex.03a" size="524288" crc="4632ccd9"/>
-		<rom name="vamex.04b" size="524288" crc="02ff804f"/>
+		<rom name="vamex.03a" size="524288" crc="24f95fc3"/>
+		<rom name="vamex.04b" size="524288" crc="413deabe"/>
 		<rom name="vamex.05a" size="524288" crc="45304bd3"/>
 		<rom name="vamex.06a" size="524288" crc="23afa78b"/>
 		<rom name="vamex.07a" size="524288" crc="cc6f6d00"/>
 		<rom name="vamj.08a" size="524288" crc="4b89f41f"/>
 		<rom name="vamex.09a" size="524288" crc="30b930f3"/>
-		<rom name="vamex.10a" size="524288" crc="74d3dcc8"/>
+		<rom name="vamex.10a" size="524288" crc="e3ff152a"/>
 		<rom name="vamex.13m" size="4194304" crc="a0d67452"/>
 		<rom name="vamex.15m" size="4194304" crc="91ad50c9"/>
 		<rom name="vamex.17m" size="4194304" crc="2e9e821a"/>
@@ -50328,6 +50369,23 @@
 		<rom name="b06-12.pal16l8a.c3.jed" size="4096" status="nodump"/>
 		<rom name="b06-13.pal16l8a.c2.jed" size="4096" status="nodump"/>
 		<video type="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="dragrace" sourcefile="atari/d_dragrace.cpp">
+		<description>Drag Race</description>
+		<year>1977</year>
+		<manufacturer>Atari (Kee Games)</manufacturer>
+		<rom name="8513.c1" size="2048" crc="543bbb30"/>
+		<rom name="8514.a1" size="2048" crc="ad218690"/>
+		<rom name="8519dr.j0" size="512" crc="aa221ba0"/>
+		<rom name="8521dr.k0" size="512" crc="0cb33f12"/>
+		<rom name="8520dr.r0" size="512" crc="ee1ae6a7"/>
+		<rom name="8515dr.e0" size="512" crc="9510a59e"/>
+		<rom name="8517dr.h0" size="512" crc="8b5bff1f"/>
+		<rom name="8516dr.l0" size="512" crc="d1e74af1"/>
+		<rom name="8518dr.n0" size="512" crc="b1369028"/>
+		<rom name="l8.bin" size="256" crc="3610b453"/>
+		<video type="raster" orientation="horizontal" width="256" height="240" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="dbza" cloneof="dbz" romof="dbz" sourcefile="konami/d_dbz.cpp">
@@ -61587,87 +61645,87 @@
 	</game>
 	<game name="ffex2r" cloneof="ffex2u" romof="ffex2u" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Final Fight EX (Hack, CPS2 hardware, English Restoration RC4)</description>
+		<description>Final Fight EX (Hack, CPS2 hardware, English Restoration RC5)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="ffexrd.03c" size="524288" crc="11e9f898"/>
-		<rom name="ffexrd.04c" size="524288" crc="8254491c"/>
+		<rom name="ffexrd.03c" size="524288" crc="d4e3e45f"/>
+		<rom name="ffexrd.04c" size="524288" crc="d4e81e6d"/>
 		<rom name="ffex.05c" merge="ffex.05c" size="524288" crc="787bb7f2"/>
-		<rom name="ffex.06c" merge="ffex.06c" size="524288" crc="5652684a"/>
-		<rom name="ffex.07c" merge="ffex.07c" size="524288" crc="6e430b5c"/>
-		<rom name="ffexr.08c" size="524288" crc="7c046385"/>
-		<rom name="ffexr.09c" size="524288" crc="ce748441"/>
-		<rom name="ffexr.10b" size="524288" crc="9539a4aa"/>
-		<rom name="ffexr.13m" size="4194304" crc="84a045ca"/>
-		<rom name="ffexr.15m" size="4194304" crc="1110687f"/>
-		<rom name="ffexr.17m" size="4194304" crc="b83d7194"/>
-		<rom name="ffexr.19m" size="4194304" crc="f2ef0da6"/>
+		<rom name="ffex.06c" merge="ffex.06c" size="524288" crc="215d2ac2"/>
+		<rom name="ffex.07c" merge="ffex.07c" size="524288" crc="20df54e8"/>
+		<rom name="ffexr.08c" size="524288" crc="3a2e5b90"/>
+		<rom name="ffexr.09c" size="524288" crc="d6311ad1"/>
+		<rom name="ffexr.10b" size="524288" crc="05309866"/>
+		<rom name="ffexr.13m" size="4194304" crc="9f1d4f84"/>
+		<rom name="ffexr.15m" size="4194304" crc="39523b30"/>
+		<rom name="ffexr.17m" size="4194304" crc="1969991e"/>
+		<rom name="ffexr.19m" size="4194304" crc="0d351d21"/>
 		<rom name="ffex.14m" merge="ffex.14m" size="4194304" crc="eca6de34"/>
 		<rom name="ffex.16m" merge="ffex.16m" size="4194304" crc="17069cbd"/>
 		<rom name="ffex.18m" merge="ffex.18m" size="4194304" crc="0f560d8c"/>
 		<rom name="ffex.20m" merge="ffex.20m" size="4194304" crc="e96d3923"/>
-		<rom name="ffexr.01" size="131072" crc="2c516f71"/>
+		<rom name="ffexr.01" size="131072" crc="3223cd01"/>
 		<rom name="ffex.02" merge="ffex.02" size="131072" crc="7ee8cdcd"/>
-		<rom name="ffex.11m" merge="ffex.11m" size="4194304" crc="bea96b44"/>
-		<rom name="ffex.12m" merge="ffex.12m" size="4194304" crc="df5e34c3"/>
+		<rom name="ffex.11m" merge="ffex.11m" size="4194304" crc="62f28913"/>
+		<rom name="ffex.12m" merge="ffex.12m" size="4194304" crc="d275b290"/>
 		<rom name="phoenix.key" merge="phoenix.key" size="20" crc="2cf772b0"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="ffex2j" cloneof="ffex2u" romof="ffex2u" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Final Fight EX (Hack, CPS2 hardware, Japan RC4)</description>
+		<description>Final Fight EX (Hack, CPS2 hardware, Japan RC5)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="ffexjd.03c" size="524288" crc="a5d8cb27"/>
-		<rom name="ffexjd.04c" size="524288" crc="08dcc323"/>
+		<rom name="ffexjd.03c" size="524288" crc="0218a502"/>
+		<rom name="ffexjd.04c" size="524288" crc="25a8bdd8"/>
 		<rom name="ffex.05c" merge="ffex.05c" size="524288" crc="787bb7f2"/>
-		<rom name="ffexj.06c" size="524288" crc="a8d2d10b"/>
-		<rom name="ffexj.07c" size="524288" crc="bcf7297e"/>
-		<rom name="ffexj.08c" size="524288" crc="620b8381"/>
-		<rom name="ffexj.09c" size="524288" crc="755fb040"/>
-		<rom name="ffexj.10b" size="524288" crc="b4208a79"/>
-		<rom name="ffexj.13m" size="4194304" crc="75fef436"/>
-		<rom name="ffexj.15m" size="4194304" crc="f92e6cf6"/>
-		<rom name="ffexj.17m" size="4194304" crc="4963c068"/>
-		<rom name="ffexj.19m" size="4194304" crc="1ad1092f"/>
+		<rom name="ffexj.06c" size="524288" crc="dfdd9383"/>
+		<rom name="ffexj.07c" size="524288" crc="f26b76ca"/>
+		<rom name="ffexj.08c" size="524288" crc="2421bb94"/>
+		<rom name="ffexj.09c" size="524288" crc="6d1a2ed0"/>
+		<rom name="ffexj.10b" size="524288" crc="d086fdb4"/>
+		<rom name="ffexj.13m" size="4194304" crc="6e43fe78"/>
+		<rom name="ffexj.15m" size="4194304" crc="d16c3fb9"/>
+		<rom name="ffexj.17m" size="4194304" crc="e83728e2"/>
+		<rom name="ffexj.19m" size="4194304" crc="e50b19a8"/>
 		<rom name="ffexj.14m" size="4194304" crc="ae054c04"/>
 		<rom name="ffexj.16m" size="4194304" crc="0e09c2ba"/>
 		<rom name="ffex.18m" merge="ffex.18m" size="4194304" crc="0f560d8c"/>
 		<rom name="ffex.20m" merge="ffex.20m" size="4194304" crc="e96d3923"/>
-		<rom name="ffexj.01" size="131072" crc="26a27438"/>
+		<rom name="ffexj.01" size="131072" crc="38d0d648"/>
 		<rom name="ffex.02" merge="ffex.02" size="131072" crc="7ee8cdcd"/>
-		<rom name="ffex.11m" merge="ffex.11m" size="4194304" crc="bea96b44"/>
-		<rom name="ffex.12m" merge="ffex.12m" size="4194304" crc="df5e34c3"/>
+		<rom name="ffex.11m" merge="ffex.11m" size="4194304" crc="62f28913"/>
+		<rom name="ffex.12m" merge="ffex.12m" size="4194304" crc="d275b290"/>
 		<rom name="phoenix.key" merge="phoenix.key" size="20" crc="2cf772b0"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="ffex2u" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Final Fight EX (Hack, CPS2 hardware, USA RC4)</description>
+		<description>Final Fight EX (Hack, CPS2 hardware, USA RC5)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="ffexd.03c" size="524288" crc="f2f7872c"/>
-		<rom name="ffexd.04c" size="524288" crc="b0c7a701"/>
+		<rom name="ffexd.03c" size="524288" crc="22095487"/>
+		<rom name="ffexd.04c" size="524288" crc="68a4b9fb"/>
 		<rom name="ffex.05c" size="524288" crc="787bb7f2"/>
-		<rom name="ffex.06c" size="524288" crc="5652684a"/>
-		<rom name="ffex.07c" size="524288" crc="6e430b5c"/>
-		<rom name="ffex.08c" size="524288" crc="13c78e36"/>
+		<rom name="ffex.06c" size="524288" crc="215d2ac2"/>
+		<rom name="ffex.07c" size="524288" crc="20df54e8"/>
+		<rom name="ffex.08c" size="524288" crc="55edb623"/>
 		<rom name="ffex.09c" size="524288" crc="04faa57d"/>
-		<rom name="ffex.10b" size="524288" crc="85f1c748"/>
-		<rom name="ffex.13m" size="4194304" crc="ef7405fc"/>
-		<rom name="ffex.15m" size="4194304" crc="cafe39ef"/>
-		<rom name="ffex.17m" size="4194304" crc="178dfdc1"/>
-		<rom name="ffex.19m" size="4194304" crc="afe84e9d"/>
+		<rom name="ffex.10b" size="524288" crc="dbf23137"/>
+		<rom name="ffex.13m" size="4194304" crc="4c3df95c"/>
+		<rom name="ffex.15m" size="4194304" crc="2d87a2f3"/>
+		<rom name="ffex.17m" size="4194304" crc="09dc012b"/>
+		<rom name="ffex.19m" size="4194304" crc="e5f6c3fc"/>
 		<rom name="ffex.14m" size="4194304" crc="eca6de34"/>
 		<rom name="ffex.16m" size="4194304" crc="17069cbd"/>
 		<rom name="ffex.18m" size="4194304" crc="0f560d8c"/>
 		<rom name="ffex.20m" size="4194304" crc="e96d3923"/>
-		<rom name="ffex.01" size="131072" crc="139a6c64"/>
+		<rom name="ffex.01" size="131072" crc="8d68dc51"/>
 		<rom name="ffex.02" size="131072" crc="7ee8cdcd"/>
-		<rom name="ffex.11m" size="4194304" crc="bea96b44"/>
-		<rom name="ffex.12m" size="4194304" crc="df5e34c3"/>
+		<rom name="ffex.11m" size="4194304" crc="62f28913"/>
+		<rom name="ffex.12m" size="4194304" crc="d275b290"/>
 		<rom name="phoenix.key" size="20" crc="2cf772b0"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -77264,6 +77322,39 @@
 		<video type="raster" orientation="horizontal" width="304" height="232" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="guardian" sourcefile="atari/d_atarig42.cpp">
+		<description>Guardians of the 'Hood</description>
+		<year>1992</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="136092-2021.8e" size="131072" crc="efea1e02"/>
+		<rom name="136092-2020.8cd" size="131072" crc="a8f655ba"/>
+		<rom name="136092-2023.9e" size="131072" crc="cfa29316"/>
+		<rom name="136092-2022.9cd" size="131072" crc="ed2abc91"/>
+		<rom name="136092-0080-snd.12c" size="65536" crc="0388f805"/>
+		<rom name="136092-0037a.23e" size="524288" crc="ca10b63e"/>
+		<rom name="136092-0038a.22e" size="524288" crc="cb1431a1"/>
+		<rom name="136092-0039a.20e" size="524288" crc="2eee7188"/>
+		<rom name="136092-0030.23k" size="131072" crc="0fd7baa1"/>
+		<rom name="136092-0041.2s" size="524288" crc="a2a5ae08"/>
+		<rom name="136092-0040.2p" size="524288" crc="ef95132e"/>
+		<rom name="136092-0043.3s" size="524288" crc="6438b8e4"/>
+		<rom name="136092-0042.3p" size="524288" crc="46bf7c0d"/>
+		<rom name="136092-0045.4s" size="524288" crc="4f4f2bee"/>
+		<rom name="136092-0044.4p" size="524288" crc="20a4250b"/>
+		<rom name="136092-0063a.6s" size="524288" crc="93933bcf"/>
+		<rom name="136092-0062a.6p" size="524288" crc="613e6f1d"/>
+		<rom name="136092-0065a.7s" size="524288" crc="6bcd1205"/>
+		<rom name="136092-0064a.7p" size="524288" crc="7b4dce05"/>
+		<rom name="136092-0067a.9s" size="524288" crc="15845fba"/>
+		<rom name="136092-0066a.9p" size="524288" crc="7130c575"/>
+		<rom name="136092-0010-snd.19e" size="524288" crc="bca27f40"/>
+		<rom name="guardian-eeprom.5c" size="2048" crc="85835fab"/>
+		<rom name="136092-1001.20p" size="512" crc="b3251eeb"/>
+		<rom name="136092-1002.22p" size="512" crc="0c5314da"/>
+		<rom name="136092-1003.21p" size="512" crc="344b406a"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="gwarb" cloneof="gwar" romof="gwar" sourcefile="pre90s/d_snk.cpp">
 		<comment>Bootleg</comment>
 		<description>Guerrilla War (Joystick hack bootleg)</description>
@@ -84877,60 +84968,60 @@
 	</game>
 	<game name="hsf2exj" cloneof="hsf2" romof="hsf2" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Hyper Street Fighter II EX (Hack, Japan RC1)</description>
+		<description>Hyper Street Fighter II EX (Hack, Japan RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="hs2exj.03c" size="524288" crc="87be16c2"/>
-		<rom name="hs2exj.04b" size="524288" crc="85a3712c"/>
+		<rom name="hs2exj.03c" size="524288" crc="068c827e"/>
+		<rom name="hs2exj.04b" size="524288" crc="72af19cc"/>
 		<rom name="hs2exj.05" size="524288" crc="c0747bd2"/>
-		<rom name="hs2exj.06" size="524288" crc="94b6de12"/>
-		<rom name="hs2exj.07" size="524288" crc="5ba87506"/>
-		<rom name="hs2exj.08" size="524288" crc="bfdcf008"/>
-		<rom name="hs2j.09" merge="hs2.09" size="524288" crc="3fc638a8"/>
-		<rom name="hs2exj.10" size="524288" crc="29f949e6"/>
-		<rom name="hs2exj.full.prg" size="4194304" crc="559c6d5b"/>
-		<rom name="hs2exj.13m" size="8388608" crc="3312dcf6"/>
-		<rom name="hs2exj.15m" size="8388608" crc="b425d143"/>
-		<rom name="hs2exj.17m" size="8388608" crc="14a3884c"/>
-		<rom name="hs2exj.19m" size="8388608" crc="fe2c7d22"/>
-		<rom name="hs2exj.14m" size="8388608" crc="47cb2952"/>
-		<rom name="hs2exj.16m" size="8388608" crc="00dc0893"/>
-		<rom name="hs2exj.18m" size="8388608" crc="41f2938f"/>
-		<rom name="hs2exj.20m" size="8388608" crc="c1b86c5f"/>
-		<rom name="hs2ex.01" size="131072" crc="7107bc5e"/>
-		<rom name="hs2exj.02" size="131072" crc="78bb8c69"/>
-		<rom name="hs2ex.11m" size="8388608" crc="320e2261"/>
-		<rom name="hs2ex.q3" size="8388608" crc="320e2261"/>
+		<rom name="hs2exj.06" size="524288" crc="a0966882"/>
+		<rom name="hs2exj.07" size="524288" crc="0c1d0d7a"/>
+		<rom name="hs2exj.08" size="524288" crc="c7fd1976"/>
+		<rom name="hs2exj.09" size="524288" crc="2e0ea32e"/>
+		<rom name="hs2exj.10" size="524288" crc="a1918d2f"/>
+		<rom name="hs2exj.full.prg" size="4194304" crc="231ae675"/>
+		<rom name="hs2exj.13m" size="8388608" crc="96d0902e"/>
+		<rom name="hs2exj.15m" size="8388608" crc="f9b16b5b"/>
+		<rom name="hs2exj.17m" size="8388608" crc="0d34540f"/>
+		<rom name="hs2exj.19m" size="8388608" crc="1e378ffb"/>
+		<rom name="hs2exj.14m" size="8388608" crc="9c7a716a"/>
+		<rom name="hs2exj.16m" size="8388608" crc="c45f274d"/>
+		<rom name="hs2exj.18m" size="8388608" crc="84692acd"/>
+		<rom name="hs2exj.20m" size="8388608" crc="4fd8def7"/>
+		<rom name="hs2exj.01" size="131072" crc="aa05b0cc"/>
+		<rom name="hs2exj.02" size="131072" crc="8ddddd60"/>
+		<rom name="hs2ex.11m" size="8388608" crc="7a0d0285"/>
+		<rom name="hs2exj.q3" size="8388608" crc="cdd9e6a2"/>
 		<rom name="hsf2j.key" size="20" crc="19455a93"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="hsf2ex" cloneof="hsf2" romof="hsf2" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Hyper Street Fighter II EX (Hack, USA RC1)</description>
+		<description>Hyper Street Fighter II EX (Hack, USA RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="hs2ex.03c" size="524288" crc="bc9ef6f7"/>
-		<rom name="hs2ex.04b" size="524288" crc="6024df4a"/>
+		<rom name="hs2ex.03c" size="524288" crc="63fffa26"/>
+		<rom name="hs2ex.04b" size="524288" crc="b51f64a8"/>
 		<rom name="hs2ex.05" size="524288" crc="1d79426d"/>
-		<rom name="hs2ex.06" size="524288" crc="89702b6b"/>
-		<rom name="hs2ex.07" size="524288" crc="2b623197"/>
-		<rom name="hs2ex.08" size="524288" crc="28960818"/>
-		<rom name="hs2j.09" merge="hs2.09" size="524288" crc="3fc638a8"/>
-		<rom name="hs2ex.10" size="524288" crc="f4dd7fb6"/>
-		<rom name="hs2ex.full.prg" size="4194304" crc="2add4080"/>
-		<rom name="hs2ex.13m" size="8388608" crc="12bea02d"/>
-		<rom name="hs2ex.15m" size="8388608" crc="395277f1"/>
-		<rom name="hs2ex.17m" size="8388608" crc="8ff6d8a9"/>
-		<rom name="hs2ex.19m" size="8388608" crc="54c89bbc"/>
-		<rom name="hs2ex.14m" size="8388608" crc="4e8c487f"/>
-		<rom name="hs2ex.16m" size="8388608" crc="d75a4340"/>
-		<rom name="hs2ex.18m" size="8388608" crc="ec3c7d71"/>
-		<rom name="hs2ex.20m" size="8388608" crc="98c84fc6"/>
-		<rom name="hs2ex.01" size="131072" crc="7107bc5e"/>
-		<rom name="hs2ex.02" size="131072" crc="770fd839"/>
-		<rom name="hs2ex.11m" size="8388608" crc="320e2261"/>
-		<rom name="hs2ex.q3" size="8388608" crc="320e2261"/>
+		<rom name="hs2ex.06" size="524288" crc="2e89d519"/>
+		<rom name="hs2ex.07" size="524288" crc="02a90db1"/>
+		<rom name="hs2ex.08" size="524288" crc="ae2986bf"/>
+		<rom name="hs2ex.09" size="524288" crc="fb4b83ee"/>
+		<rom name="hs2ex.10" size="524288" crc="232fc42b"/>
+		<rom name="hs2ex.full.prg" size="4194304" crc="730bc48f"/>
+		<rom name="hs2ex.13m" size="8388608" crc="95048463"/>
+		<rom name="hs2ex.15m" size="8388608" crc="e4f0f320"/>
+		<rom name="hs2ex.17m" size="8388608" crc="8c717b1c"/>
+		<rom name="hs2ex.19m" size="8388608" crc="ba25ff1a"/>
+		<rom name="hs2ex.14m" size="8388608" crc="300d1b51"/>
+		<rom name="hs2ex.16m" size="8388608" crc="9c752993"/>
+		<rom name="hs2ex.18m" size="8388608" crc="ba84afc6"/>
+		<rom name="hs2ex.20m" size="8388608" crc="b9013450"/>
+		<rom name="hs2ex.01" size="131072" crc="f25eb6dc"/>
+		<rom name="hs2ex.02" size="131072" crc="2062b482"/>
+		<rom name="hs2ex.11m" size="8388608" crc="7a0d0285"/>
+		<rom name="hs2ex.q3" size="8388608" crc="bfc7a971"/>
 		<rom name="hsf2j.key" size="20" crc="19455a93"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -121706,6 +121797,180 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="motofrenft" cloneof="motofren" romof="motofren" sourcefile="atari/d_atarigx2.cpp">
+		<comment>Prototype</comment>
+		<description>Moto Frenzy (Field Test Version, Jul 17, 1992)</description>
+		<year>1992</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="136094-ft0.23e" size="131072" crc="99158754"/>
+		<rom name="136094-ft1.23j" size="131072" crc="33c4e205"/>
+		<rom name="136094-ft2.37e" size="131072" crc="30eb94bb"/>
+		<rom name="136094-ft3.37j" size="131072" crc="a92e05e3"/>
+		<rom name="136094-0080a.12c" merge="136094-0080a.12c" size="65536" crc="0b1e565c"/>
+		<rom name="136094-0036a.2d" merge="136094-0036a.2d" size="524288" crc="1b63b493"/>
+		<rom name="136094-0037a.5d" merge="136094-0037a.5d" size="524288" crc="6d290056"/>
+		<rom name="136094-0038a.8d" merge="136094-0038a.8d" size="524288" crc="38197c88"/>
+		<rom name="136094-0025a.13n" merge="136094-0025a.13n" size="131072" crc="6ab762ad"/>
+		<rom name="136094-0041a.31n" merge="136094-0041a.31n" size="524288" crc="474770e9"/>
+		<rom name="136094-0040a.31l" merge="136094-0040a.31l" size="524288" crc="cb777468"/>
+		<rom name="136094-0043a.33n" merge="136094-0043a.33n" size="524288" crc="353d2dc3"/>
+		<rom name="136094-0042a.33l" merge="136094-0042a.33l" size="524288" crc="17d49f77"/>
+		<rom name="136094-0045a.35n" merge="136094-0045a.35n" size="524288" crc="13d89355"/>
+		<rom name="136094-0044a.35l" merge="136094-0044a.35l" size="524288" crc="924c817e"/>
+		<rom name="136094-0047a.37n" merge="136094-0047a.37n" size="524288" crc="43ee7453"/>
+		<rom name="136094-0046a.37l" merge="136094-0046a.37l" size="524288" crc="980b9b92"/>
+		<rom name="136094-0049a.31t" merge="136094-0049a.31t" size="524288" crc="25ac33af"/>
+		<rom name="136094-0048a.31r" merge="136094-0048a.31r" size="524288" crc="d725a27d"/>
+		<rom name="136094-0051a.33t" merge="136094-0051a.33t" size="524288" crc="a0fc90b2"/>
+		<rom name="136094-0050a.33r" merge="136094-0050a.33r" size="524288" crc="dcc206cf"/>
+		<rom name="136094-0053a.35t" merge="136094-0053a.35t" size="524288" crc="74320763"/>
+		<rom name="136094-0052a.35r" merge="136094-0052a.35r" size="524288" crc="a7f9df2e"/>
+		<rom name="136094-0082a.19e" merge="136094-0082a.19e" size="524288" crc="fde543c4"/>
+		<rom name="136094-001a.22s" merge="136094-001a.22s" size="512" crc="a70ade3f"/>
+		<rom name="136094-002a.21s" merge="136094-002a.21s" size="512" crc="f4768b4d"/>
+		<rom name="136094-003a.20s" merge="136094-003a.20s" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="motofrenfta" cloneof="motofren" romof="motofren" sourcefile="atari/d_atarigx2.cpp">
+		<comment>Prototype</comment>
+		<description>Moto Frenzy (Field Test Version, Jul 22, 1992)</description>
+		<year>1992</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="136094-0021d.23e" size="131072" crc="9f2c4280"/>
+		<rom name="136094-0022d.23j" size="131072" crc="efaee63a"/>
+		<rom name="136094-0023d.37e" size="131072" crc="e966c3b5"/>
+		<rom name="136094-0024d.37j" size="131072" crc="29796ead"/>
+		<rom name="136094-0080a.12c" merge="136094-0080a.12c" size="65536" crc="0b1e565c"/>
+		<rom name="136094-0036a.2d" merge="136094-0036a.2d" size="524288" crc="1b63b493"/>
+		<rom name="136094-0037a.5d" merge="136094-0037a.5d" size="524288" crc="6d290056"/>
+		<rom name="136094-0038a.8d" merge="136094-0038a.8d" size="524288" crc="38197c88"/>
+		<rom name="136094-0025a.13n" merge="136094-0025a.13n" size="131072" crc="6ab762ad"/>
+		<rom name="136094-0041a.31n" merge="136094-0041a.31n" size="524288" crc="474770e9"/>
+		<rom name="136094-0040a.31l" merge="136094-0040a.31l" size="524288" crc="cb777468"/>
+		<rom name="136094-0043a.33n" merge="136094-0043a.33n" size="524288" crc="353d2dc3"/>
+		<rom name="136094-0042a.33l" merge="136094-0042a.33l" size="524288" crc="17d49f77"/>
+		<rom name="136094-0045a.35n" merge="136094-0045a.35n" size="524288" crc="13d89355"/>
+		<rom name="136094-0044a.35l" merge="136094-0044a.35l" size="524288" crc="924c817e"/>
+		<rom name="136094-0047a.37n" merge="136094-0047a.37n" size="524288" crc="43ee7453"/>
+		<rom name="136094-0046a.37l" merge="136094-0046a.37l" size="524288" crc="980b9b92"/>
+		<rom name="136094-0049a.31t" merge="136094-0049a.31t" size="524288" crc="25ac33af"/>
+		<rom name="136094-0048a.31r" merge="136094-0048a.31r" size="524288" crc="d725a27d"/>
+		<rom name="136094-0051a.33t" merge="136094-0051a.33t" size="524288" crc="a0fc90b2"/>
+		<rom name="136094-0050a.33r" merge="136094-0050a.33r" size="524288" crc="dcc206cf"/>
+		<rom name="136094-0053a.35t" merge="136094-0053a.35t" size="524288" crc="74320763"/>
+		<rom name="136094-0052a.35r" merge="136094-0052a.35r" size="524288" crc="a7f9df2e"/>
+		<rom name="136094-0082a.19e" merge="136094-0082a.19e" size="524288" crc="fde543c4"/>
+		<rom name="136094-001a.22s" merge="136094-001a.22s" size="512" crc="a70ade3f"/>
+		<rom name="136094-002a.21s" merge="136094-002a.21s" size="512" crc="f4768b4d"/>
+		<rom name="136094-003a.20s" merge="136094-003a.20s" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="motofrenmf" cloneof="motofren" romof="motofren" sourcefile="atari/d_atarigx2.cpp">
+		<comment>Prototype</comment>
+		<description>Moto Frenzy (Mini Deluxe Field Test Version)</description>
+		<year>1992</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="136094-ftmd0.23e" size="131072" crc="9be0803e"/>
+		<rom name="136094-ftmd1.23j" size="131072" crc="2a5e9b18"/>
+		<rom name="136094-ftmd2.37e" size="131072" crc="769223fc"/>
+		<rom name="136094-ftmd3.37j" size="131072" crc="96382cc0"/>
+		<rom name="136094-0080a.12c" merge="136094-0080a.12c" size="65536" crc="0b1e565c"/>
+		<rom name="136094-0036a.2d" merge="136094-0036a.2d" size="524288" crc="1b63b493"/>
+		<rom name="136094-0037a.5d" merge="136094-0037a.5d" size="524288" crc="6d290056"/>
+		<rom name="136094-0038a.8d" merge="136094-0038a.8d" size="524288" crc="38197c88"/>
+		<rom name="136094-0025a.13n" merge="136094-0025a.13n" size="131072" crc="6ab762ad"/>
+		<rom name="136094-0041a.31n" merge="136094-0041a.31n" size="524288" crc="474770e9"/>
+		<rom name="136094-0040a.31l" merge="136094-0040a.31l" size="524288" crc="cb777468"/>
+		<rom name="136094-0043a.33n" merge="136094-0043a.33n" size="524288" crc="353d2dc3"/>
+		<rom name="136094-0042a.33l" merge="136094-0042a.33l" size="524288" crc="17d49f77"/>
+		<rom name="136094-0045a.35n" merge="136094-0045a.35n" size="524288" crc="13d89355"/>
+		<rom name="136094-0044a.35l" merge="136094-0044a.35l" size="524288" crc="924c817e"/>
+		<rom name="136094-0047a.37n" merge="136094-0047a.37n" size="524288" crc="43ee7453"/>
+		<rom name="136094-0046a.37l" merge="136094-0046a.37l" size="524288" crc="980b9b92"/>
+		<rom name="136094-0049a.31t" merge="136094-0049a.31t" size="524288" crc="25ac33af"/>
+		<rom name="136094-0048a.31r" merge="136094-0048a.31r" size="524288" crc="d725a27d"/>
+		<rom name="136094-0051a.33t" merge="136094-0051a.33t" size="524288" crc="a0fc90b2"/>
+		<rom name="136094-0050a.33r" merge="136094-0050a.33r" size="524288" crc="dcc206cf"/>
+		<rom name="136094-0053a.35t" merge="136094-0053a.35t" size="524288" crc="74320763"/>
+		<rom name="136094-0052a.35r" merge="136094-0052a.35r" size="524288" crc="a7f9df2e"/>
+		<rom name="136094-0082a.19e" merge="136094-0082a.19e" size="524288" crc="fde543c4"/>
+		<rom name="136094-001a.22s" merge="136094-001a.22s" size="512" crc="a70ade3f"/>
+		<rom name="136094-002a.21s" merge="136094-002a.21s" size="512" crc="f4768b4d"/>
+		<rom name="136094-003a.20s" merge="136094-003a.20s" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="motofrenmd" cloneof="motofren" romof="motofren" sourcefile="atari/d_atarigx2.cpp">
+		<description>Moto Frenzy (Mini Deluxe)</description>
+		<year>1992</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="136094-0221a.23e" size="131072" crc="134e9ff0"/>
+		<rom name="136094-0222a.23j" size="131072" crc="f6df65c7"/>
+		<rom name="136094-0223a.37e" size="131072" crc="cdb04a4a"/>
+		<rom name="136094-0224a.37j" size="131072" crc="f3a9949f"/>
+		<rom name="136094-0080b.12c" size="65536" crc="5e542608"/>
+		<rom name="136094-0036a.2d" merge="136094-0036a.2d" size="524288" crc="1b63b493"/>
+		<rom name="136094-0037a.5d" merge="136094-0037a.5d" size="524288" crc="6d290056"/>
+		<rom name="136094-0038a.8d" merge="136094-0038a.8d" size="524288" crc="38197c88"/>
+		<rom name="136094-0025a.13n" merge="136094-0025a.13n" size="131072" crc="6ab762ad"/>
+		<rom name="136094-0041a.31n" merge="136094-0041a.31n" size="524288" crc="474770e9"/>
+		<rom name="136094-0040a.31l" merge="136094-0040a.31l" size="524288" crc="cb777468"/>
+		<rom name="136094-0043a.33n" merge="136094-0043a.33n" size="524288" crc="353d2dc3"/>
+		<rom name="136094-0042a.33l" merge="136094-0042a.33l" size="524288" crc="17d49f77"/>
+		<rom name="136094-0045a.35n" merge="136094-0045a.35n" size="524288" crc="13d89355"/>
+		<rom name="136094-0044a.35l" merge="136094-0044a.35l" size="524288" crc="924c817e"/>
+		<rom name="136094-0047a.37n" merge="136094-0047a.37n" size="524288" crc="43ee7453"/>
+		<rom name="136094-0046a.37l" merge="136094-0046a.37l" size="524288" crc="980b9b92"/>
+		<rom name="136094-0049a.31t" merge="136094-0049a.31t" size="524288" crc="25ac33af"/>
+		<rom name="136094-0048a.31r" merge="136094-0048a.31r" size="524288" crc="d725a27d"/>
+		<rom name="136094-0051a.33t" merge="136094-0051a.33t" size="524288" crc="a0fc90b2"/>
+		<rom name="136094-0050a.33r" merge="136094-0050a.33r" size="524288" crc="dcc206cf"/>
+		<rom name="136094-0053a.35t" merge="136094-0053a.35t" size="524288" crc="74320763"/>
+		<rom name="136094-0052a.35r" merge="136094-0052a.35r" size="524288" crc="a7f9df2e"/>
+		<rom name="136094-0082a.19e" merge="136094-0082a.19e" size="524288" crc="fde543c4"/>
+		<rom name="136094-001a.22s" merge="136094-001a.22s" size="512" crc="a70ade3f"/>
+		<rom name="136094-002a.21s" merge="136094-002a.21s" size="512" crc="f4768b4d"/>
+		<rom name="136094-003a.20s" merge="136094-003a.20s" size="512" crc="22a76ad4"/>
+		<rom name="136094-0071a.1j" size="65536" crc="089bc0a4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="motofren" sourcefile="atari/d_atarigx2.cpp">
+		<description>Moto Frenzy</description>
+		<year>1992</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="136094-0021i.23e" size="131072" crc="2c6ec446"/>
+		<rom name="136094-0022i.23j" size="131072" crc="e7163e7b"/>
+		<rom name="136094-0023i.37e" size="131072" crc="6b1c7626"/>
+		<rom name="136094-0024i.37j" size="131072" crc="44c3cd2a"/>
+		<rom name="136094-0080a.12c" size="65536" crc="0b1e565c"/>
+		<rom name="136094-0036a.2d" size="524288" crc="1b63b493"/>
+		<rom name="136094-0037a.5d" size="524288" crc="6d290056"/>
+		<rom name="136094-0038a.8d" size="524288" crc="38197c88"/>
+		<rom name="136094-0025a.13n" size="131072" crc="6ab762ad"/>
+		<rom name="136094-0041a.31n" size="524288" crc="474770e9"/>
+		<rom name="136094-0040a.31l" size="524288" crc="cb777468"/>
+		<rom name="136094-0043a.33n" size="524288" crc="353d2dc3"/>
+		<rom name="136094-0042a.33l" size="524288" crc="17d49f77"/>
+		<rom name="136094-0045a.35n" size="524288" crc="13d89355"/>
+		<rom name="136094-0044a.35l" size="524288" crc="924c817e"/>
+		<rom name="136094-0047a.37n" size="524288" crc="43ee7453"/>
+		<rom name="136094-0046a.37l" size="524288" crc="980b9b92"/>
+		<rom name="136094-0049a.31t" size="524288" crc="25ac33af"/>
+		<rom name="136094-0048a.31r" size="524288" crc="d725a27d"/>
+		<rom name="136094-0051a.33t" size="524288" crc="a0fc90b2"/>
+		<rom name="136094-0050a.33r" size="524288" crc="dcc206cf"/>
+		<rom name="136094-0053a.35t" size="524288" crc="74320763"/>
+		<rom name="136094-0052a.35r" size="524288" crc="a7f9df2e"/>
+		<rom name="136094-0082a.19e" size="524288" crc="fde543c4"/>
+		<rom name="136094-001a.22s" size="512" crc="a70ade3f"/>
+		<rom name="136094-002a.21s" size="512" crc="f4768b4d"/>
+		<rom name="136094-003a.20s" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="motoraiddx" cloneof="motoraid" romof="motoraid" sourcefile="sega/d_model2.cpp">
 		<description>Motor Raid - Twin/DX</description>
 		<year>1997</year>
@@ -126443,6 +126708,45 @@
 		<video type="raster" orientation="horizontal" width="400" height="254" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="nbamhtg" cloneof="nbahangt" romof="nbahangt" sourcefile="midway/d_wunit.cpp">
+		<comment>Hack</comment>
+		<description>NBA Super Maximum Hangtime (Legends hack 10/25/26)</description>
+		<year>2026</year>
+		<manufacturer>hack</manufacturer>
+		<rom name="l1.03_maximum_hangtime_u54_l_version.u54" size="524288" crc="dbcc8e6f"/>
+		<rom name="l1.03_maximum_hangtime_u63_l_version.u63" size="524288" crc="47f7c236"/>
+		<rom name="l1.0_nba_hangtime_u_2_music_spch.u2" merge="l1.0_nba_hangtime_u_2_music_spch.u2" size="1048576" crc="3f0b0d0a"/>
+		<rom name="l1.0_nba_hangtime_u_3_music_spch.u3" merge="l1.0_nba_hangtime_u_3_music_spch.u3" size="1048576" crc="ec1db988"/>
+		<rom name="l1.0_nba_hangtime_u_4_music_spch.u4" merge="l1.0_nba_hangtime_u_4_music_spch.u4" size="1048576" crc="c7f847a3"/>
+		<rom name="l1.0_nba_hangtime_u_5_music_spch.u5" merge="l1.0_nba_hangtime_u_5_music_spch.u5" size="1048576" crc="ef19316a"/>
+		<rom name="l1.0_nba_hangtime_u_133_image_rom.u133" merge="l1.0_nba_hangtime_u_133_image_rom.u133" size="1048576" crc="3163feed"/>
+		<rom name="l1.0_nba_hangtime_u_132_image_rom.u132" merge="l1.0_nba_hangtime_u_132_image_rom.u132" size="1048576" crc="428eaf44"/>
+		<rom name="l1.0_nba_hangtime_u_131_image_rom.u131" merge="l1.0_nba_hangtime_u_131_image_rom.u131" size="1048576" crc="5f7c5111"/>
+		<rom name="l1.0_nba_hangtime_u_130_image_rom.u130" merge="l1.0_nba_hangtime_u_130_image_rom.u130" size="1048576" crc="c7c0c514"/>
+		<rom name="l1.0_nba_hangtime_u_129_image_rom.u129" merge="l1.0_nba_hangtime_u_129_image_rom.u129" size="1048576" crc="b3d0daa0"/>
+		<rom name="l1.0_nba_hangtime_u_128_image_rom.u128" merge="l1.0_nba_hangtime_u_128_image_rom.u128" size="1048576" crc="3704ee69"/>
+		<rom name="l1.0_nba_hangtime_u_127_image_rom.u127" merge="l1.0_nba_hangtime_u_127_image_rom.u127" size="1048576" crc="4ea64d5a"/>
+		<rom name="l1.0_nba_hangtime_u_126_image_rom.u126" merge="l1.0_nba_hangtime_u_126_image_rom.u126" size="1048576" crc="0c5c19b7"/>
+		<rom name="l1.0_nba_hangtime_u_125_image_rom.u125" merge="l1.0_nba_hangtime_u_125_image_rom.u125" size="1048576" crc="46c43d67"/>
+		<rom name="l1.0_nba_hangtime_u_124_image_rom.u124" merge="l1.0_nba_hangtime_u_124_image_rom.u124" size="1048576" crc="ed495156"/>
+		<rom name="l1.0_nba_hangtime_u_123_image_rom.u123" merge="l1.0_nba_hangtime_u_123_image_rom.u123" size="1048576" crc="b48aa5da"/>
+		<rom name="l1.0_nba_hangtime_u_122_image_rom.u122" merge="l1.0_nba_hangtime_u_122_image_rom.u122" size="1048576" crc="b18cd181"/>
+		<rom name="l1.0_nba_hangtime_u_121_image_rom.u121" merge="l1.0_nba_hangtime_u_121_image_rom.u121" size="1048576" crc="5acb267a"/>
+		<rom name="l1.0_nba_hangtime_u_120_image_rom.u120" merge="l1.0_nba_hangtime_u_120_image_rom.u120" size="1048576" crc="28e05f86"/>
+		<rom name="l1.0_nba_hangtime_u_119_image_rom.u119" merge="l1.0_nba_hangtime_u_119_image_rom.u119" size="1048576" crc="b4f604ea"/>
+		<rom name="l1.0_nba_hangtime_u_118_image_rom.u118" merge="l1.0_nba_hangtime_u_118_image_rom.u118" size="1048576" crc="a257b973"/>
+		<rom name="l1.0_nba_hangtime_u_117_image_rom.u117" size="1048576" crc="e34414fd"/>
+		<rom name="l1.0_nba_hangtime_u_116_image_rom.u116" size="1048576" crc="4b0fa680"/>
+		<rom name="l1.0_nba_hangtime_u_115_image_rom.u115" size="1048576" crc="683e2598"/>
+		<rom name="l1.0_nba_hangtime_u_114_image_rom.u114" size="1048576" crc="c1ea4408"/>
+		<rom name="l1.0_nba_hangtime_u_113_image_rom.u113" merge="l1.0_nba_hangtime_u_113_image_rom.u113" size="1048576" crc="d712a779"/>
+		<rom name="l1.0_nba_hangtime_u_112_image_rom.u112" merge="l1.0_nba_hangtime_u_112_image_rom.u112" size="1048576" crc="644e1bca"/>
+		<rom name="l1.0_nba_hangtime_u_111_image_rom.u111" merge="l1.0_nba_hangtime_u_111_image_rom.u111" size="1048576" crc="10d3b768"/>
+		<rom name="l1.0_nba_hangtime_u_110_image_rom.u110" merge="l1.0_nba_hangtime_u_110_image_rom.u110" size="1048576" crc="8575aeb2"/>
+		<rom name="459_nba_hang_time_u64.u64" merge="459_nba_hang_time_u64.u64" size="8192" crc="0e642b39"/>
+		<video type="raster" orientation="horizontal" width="400" height="254" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="cnebula" romof="decocass" sourcefile="dataeast/d_decocass.cpp">
 		<description>Nebula (DECO Cassette) (UK)</description>
 		<year>1981</year>
@@ -129399,18 +129703,18 @@
 	</game>
 	<game name="vhunt2aru" cloneof="vhunt2" romof="vhunt2" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Night Warriors 2 Arrange (Hack, English RC6)</description>
+		<description>Night Warriors 2 Arrange (Hack, English RC7)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vh2aru.03a" size="524288" crc="0f0b1d71"/>
-		<rom name="vh2aru.04a" size="524288" crc="c57e024e"/>
+		<rom name="vh2aru.03a" size="524288" crc="176b31c6"/>
+		<rom name="vh2aru.04a" size="524288" crc="f4be9788"/>
 		<rom name="vh2ar.05" size="524288" crc="87edf306"/>
 		<rom name="vh2ar.06" size="524288" crc="94118a84"/>
 		<rom name="vh2ar.07" size="524288" crc="a324ffeb"/>
 		<rom name="vh2aru.08" size="524288" crc="72f7271d"/>
 		<rom name="vh2ar.09" size="524288" crc="f3159a3a"/>
-		<rom name="vh2ar.10" size="524288" crc="ecd2d939"/>
-		<rom name="vh2aru.prg" size="4194304" crc="d3b5ce53"/>
+		<rom name="vh2ar.10" size="524288" crc="4876ee9c"/>
+		<rom name="vh2aru.prg" size="4194304" crc="474142cd"/>
 		<rom name="vh2aru.13m" size="4194304" crc="ac0ce4f6"/>
 		<rom name="vh2aru.15m" size="4194304" crc="e9a55721"/>
 		<rom name="vh2aru.17m" size="4194304" crc="e089ed6a"/>
@@ -129548,17 +129852,17 @@
 	</game>
 	<game name="nwarrre" cloneof="nwarr" romof="nwarr" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Night Warriors: Darkstalkers' Revenge (Hack, English Restoration RC2)</description>
+		<description>Night Warriors: Darkstalkers' Revenge (Hack, English Restoration RC3)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vphre.03f" size="524288" crc="6b0dc5c2"/>
+		<rom name="vphre.03f" size="524288" crc="5403b5ba"/>
 		<rom name="vphre.04c" size="524288" crc="949779aa"/>
 		<rom name="vphre.05d" size="524288" crc="ca91a84e"/>
 		<rom name="vphj.06c" size="524288" crc="ac3bd3d5"/>
 		<rom name="vphj.07b" size="524288" crc="0761309f"/>
 		<rom name="vphj.08b" size="524288" crc="5a5c2bf5"/>
 		<rom name="vphre.09b" size="524288" crc="d39f8352"/>
-		<rom name="vphre.10b" size="524288" crc="36e38766"/>
+		<rom name="vphre.10b" size="524288" crc="36a9ed52"/>
 		<rom name="vphre.13m" size="4194304" crc="da6e5f0d"/>
 		<rom name="vphre.15m" size="4194304" crc="82fe8661"/>
 		<rom name="vph.17m" merge="vph.17m" size="4194304" crc="4f2408e0"/>
@@ -129662,17 +129966,17 @@
 	</game>
 	<game name="nwarrex" cloneof="nwarr" romof="nwarr" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Night Warriors: Darkstalkers' Revenge EX (Hack, USA RC1)</description>
+		<description>Night Warriors: Darkstalkers' Revenge EX (Hack, USA RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vphex.03f" size="524288" crc="4c672835"/>
+		<rom name="vphex.03f" size="524288" crc="d896fb4d"/>
 		<rom name="vphex.04c" size="524288" crc="53f8f199"/>
 		<rom name="vphex.05d" size="524288" crc="7a4c77c7"/>
 		<rom name="vphj.06c" size="524288" crc="ac3bd3d5"/>
 		<rom name="vphj.07b" size="524288" crc="0761309f"/>
 		<rom name="vphj.08b" size="524288" crc="5a5c2bf5"/>
 		<rom name="vphex.09b" size="524288" crc="d39f8352"/>
-		<rom name="vphex.10b" size="524288" crc="b2b30682"/>
+		<rom name="vphex.10b" size="524288" crc="b2f96cb6"/>
 		<rom name="vphex.13m" size="4194304" crc="da6e5f0d"/>
 		<rom name="vphex.15m" size="4194304" crc="82fe8661"/>
 		<rom name="vph.17m" merge="vph.17m" size="4194304" crc="4f2408e0"/>
@@ -157998,6 +158302,278 @@
 		<video type="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
+	<game name="roadriot" sourcefile="atari/d_atarig42.cpp">
+		<description>Road Riot 4WD (04 Dec 1991, conversion kit)</description>
+		<year>1991</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="136089-3214.8d" size="131072" crc="6b4dc220"/>
+		<rom name="136089-3213.8c" size="131072" crc="2f182b74"/>
+		<rom name="136089-2016.9d" size="131072" crc="6191653c"/>
+		<rom name="136089-2015.9c" size="131072" crc="0d34419a"/>
+		<rom name="136089-1012.3f" size="2688" crc="7c5498e7"/>
+		<rom name="136089-1047.12c" size="65536" crc="849dd26c"/>
+		<rom name="136089-1041.22d" size="131072" crc="b7451f92"/>
+		<rom name="136089-1038.22c" size="131072" crc="90f3c6ee"/>
+		<rom name="136089-1037.2021d" size="131072" crc="d40de62b"/>
+		<rom name="136089-1039.2021c" size="131072" crc="a7e836b1"/>
+		<rom name="136089-1040.20d" size="131072" crc="a81ae93f"/>
+		<rom name="136089-1042.20c" size="131072" crc="b8a6d15a"/>
+		<rom name="136089-1046.22j" size="131072" crc="0005bab0"/>
+		<rom name="136089-1018.2s" size="131072" crc="19590a94"/>
+		<rom name="136089-1017.2p" size="131072" crc="c2bf3f69"/>
+		<rom name="136089-1020.3s" size="131072" crc="bab110e4"/>
+		<rom name="136089-1019.3p" size="131072" crc="791ad2c5"/>
+		<rom name="136089-1022.4s" size="131072" crc="79cba484"/>
+		<rom name="136089-1021.4p" size="131072" crc="86a2e257"/>
+		<rom name="136089-1024.5s" size="131072" crc="67d28478"/>
+		<rom name="136089-1023.5p" size="131072" crc="74638838"/>
+		<rom name="136089-1026.6s" size="131072" crc="24933c37"/>
+		<rom name="136089-1025.6p" size="131072" crc="054a163b"/>
+		<rom name="136089-1028.7s" size="131072" crc="31ff090a"/>
+		<rom name="136089-1027.7p" size="131072" crc="bbe5b69b"/>
+		<rom name="136089-1030.8s" size="131072" crc="6c89d2c5"/>
+		<rom name="136089-1029.8p" size="131072" crc="40d9bde5"/>
+		<rom name="136089-1032.9s" size="131072" crc="eca3c595"/>
+		<rom name="136089-1031.9p" size="131072" crc="88acdb53"/>
+		<rom name="136089-1048.19e" size="131072" crc="2db638a7"/>
+		<rom name="136089-1049.17e" size="131072" crc="e1dd7f9e"/>
+		<rom name="136089-1050.15e" size="131072" crc="64d410bb"/>
+		<rom name="136089-1051.12e" size="131072" crc="bffd01c8"/>
+		<rom name="roadriot-eeprom.5c" size="2048" crc="8d9b957d"/>
+		<rom name="136089-1001.20p" size="512" crc="5836cb5a"/>
+		<rom name="136089-1002.22p" size="512" crc="44288753"/>
+		<rom name="136089-1003.21p" size="512" crc="1f571706"/>
+		<rom name="136087-1025.4e" size="65536" crc="4c645933"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="roadriotb" cloneof="roadriot" romof="roadriot" sourcefile="atari/d_atarig42.cpp">
+		<description>Road Riot 4WD (04 Jun 1991, dedicated twin)</description>
+		<year>1991</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="136089-2014.8d" size="131072" crc="bf8aaafc"/>
+		<rom name="136089-2013.8c" size="131072" crc="5dd2dd70"/>
+		<rom name="136089-2016.9d" merge="136089-2016.9d" size="131072" crc="6191653c"/>
+		<rom name="136089-2015.9c" merge="136089-2015.9c" size="131072" crc="0d34419a"/>
+		<rom name="136089-1012.3f" merge="136089-1012.3f" size="2688" crc="7c5498e7"/>
+		<rom name="136089-1047.12c" merge="136089-1047.12c" size="65536" crc="849dd26c"/>
+		<rom name="136089-1041.22d" merge="136089-1041.22d" size="131072" crc="b7451f92"/>
+		<rom name="136089-1038.22c" merge="136089-1038.22c" size="131072" crc="90f3c6ee"/>
+		<rom name="136089-1037.2021d" merge="136089-1037.2021d" size="131072" crc="d40de62b"/>
+		<rom name="136089-1039.2021c" merge="136089-1039.2021c" size="131072" crc="a7e836b1"/>
+		<rom name="136089-1040.20d" merge="136089-1040.20d" size="131072" crc="a81ae93f"/>
+		<rom name="136089-1042.20c" merge="136089-1042.20c" size="131072" crc="b8a6d15a"/>
+		<rom name="136089-1046.22j" merge="136089-1046.22j" size="131072" crc="0005bab0"/>
+		<rom name="136089-1018.2s" merge="136089-1018.2s" size="131072" crc="19590a94"/>
+		<rom name="136089-1017.2p" merge="136089-1017.2p" size="131072" crc="c2bf3f69"/>
+		<rom name="136089-1020.3s" merge="136089-1020.3s" size="131072" crc="bab110e4"/>
+		<rom name="136089-1019.3p" merge="136089-1019.3p" size="131072" crc="791ad2c5"/>
+		<rom name="136089-1022.4s" merge="136089-1022.4s" size="131072" crc="79cba484"/>
+		<rom name="136089-1021.4p" merge="136089-1021.4p" size="131072" crc="86a2e257"/>
+		<rom name="136089-1024.5s" merge="136089-1024.5s" size="131072" crc="67d28478"/>
+		<rom name="136089-1023.5p" merge="136089-1023.5p" size="131072" crc="74638838"/>
+		<rom name="136089-1026.6s" merge="136089-1026.6s" size="131072" crc="24933c37"/>
+		<rom name="136089-1025.6p" merge="136089-1025.6p" size="131072" crc="054a163b"/>
+		<rom name="136089-1028.7s" merge="136089-1028.7s" size="131072" crc="31ff090a"/>
+		<rom name="136089-1027.7p" merge="136089-1027.7p" size="131072" crc="bbe5b69b"/>
+		<rom name="136089-1030.8s" merge="136089-1030.8s" size="131072" crc="6c89d2c5"/>
+		<rom name="136089-1029.8p" merge="136089-1029.8p" size="131072" crc="40d9bde5"/>
+		<rom name="136089-1032.9s" merge="136089-1032.9s" size="131072" crc="eca3c595"/>
+		<rom name="136089-1031.9p" merge="136089-1031.9p" size="131072" crc="88acdb53"/>
+		<rom name="136089-1048.19e" merge="136089-1048.19e" size="131072" crc="2db638a7"/>
+		<rom name="136089-1049.17e" merge="136089-1049.17e" size="131072" crc="e1dd7f9e"/>
+		<rom name="136089-1050.15e" merge="136089-1050.15e" size="131072" crc="64d410bb"/>
+		<rom name="136089-1051.12e" merge="136089-1051.12e" size="131072" crc="bffd01c8"/>
+		<rom name="roadriot-eeprom.5c" merge="roadriot-eeprom.5c" size="2048" crc="8d9b957d"/>
+		<rom name="136089-1001.20p" merge="136089-1001.20p" size="512" crc="5836cb5a"/>
+		<rom name="136089-1002.22p" merge="136089-1002.22p" size="512" crc="44288753"/>
+		<rom name="136089-1003.21p" merge="136089-1003.21p" size="512" crc="1f571706"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="roadriota" cloneof="roadriot" romof="roadriot" sourcefile="atari/d_atarig42.cpp">
+		<description>Road Riot 4WD (13 Nov 1991, conversion kit)</description>
+		<year>1991</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="136089-3114.8d" size="131072" crc="a2bd949c"/>
+		<rom name="136089-3113.8c" size="131072" crc="68c45cb1"/>
+		<rom name="136089-2016.9d" merge="136089-2016.9d" size="131072" crc="6191653c"/>
+		<rom name="136089-2015.9c" merge="136089-2015.9c" size="131072" crc="0d34419a"/>
+		<rom name="136089-1012.3f" merge="136089-1012.3f" size="2688" crc="7c5498e7"/>
+		<rom name="136089-1047.12c" merge="136089-1047.12c" size="65536" crc="849dd26c"/>
+		<rom name="136089-1041.22d" merge="136089-1041.22d" size="131072" crc="b7451f92"/>
+		<rom name="136089-1038.22c" merge="136089-1038.22c" size="131072" crc="90f3c6ee"/>
+		<rom name="136089-1037.2021d" merge="136089-1037.2021d" size="131072" crc="d40de62b"/>
+		<rom name="136089-1039.2021c" merge="136089-1039.2021c" size="131072" crc="a7e836b1"/>
+		<rom name="136089-1040.20d" merge="136089-1040.20d" size="131072" crc="a81ae93f"/>
+		<rom name="136089-1042.20c" merge="136089-1042.20c" size="131072" crc="b8a6d15a"/>
+		<rom name="136089-1046.22j" merge="136089-1046.22j" size="131072" crc="0005bab0"/>
+		<rom name="136089-1018.2s" merge="136089-1018.2s" size="131072" crc="19590a94"/>
+		<rom name="136089-1017.2p" merge="136089-1017.2p" size="131072" crc="c2bf3f69"/>
+		<rom name="136089-1020.3s" merge="136089-1020.3s" size="131072" crc="bab110e4"/>
+		<rom name="136089-1019.3p" merge="136089-1019.3p" size="131072" crc="791ad2c5"/>
+		<rom name="136089-1022.4s" merge="136089-1022.4s" size="131072" crc="79cba484"/>
+		<rom name="136089-1021.4p" merge="136089-1021.4p" size="131072" crc="86a2e257"/>
+		<rom name="136089-1024.5s" merge="136089-1024.5s" size="131072" crc="67d28478"/>
+		<rom name="136089-1023.5p" merge="136089-1023.5p" size="131072" crc="74638838"/>
+		<rom name="136089-1026.6s" merge="136089-1026.6s" size="131072" crc="24933c37"/>
+		<rom name="136089-1025.6p" merge="136089-1025.6p" size="131072" crc="054a163b"/>
+		<rom name="136089-1028.7s" merge="136089-1028.7s" size="131072" crc="31ff090a"/>
+		<rom name="136089-1027.7p" merge="136089-1027.7p" size="131072" crc="bbe5b69b"/>
+		<rom name="136089-1030.8s" merge="136089-1030.8s" size="131072" crc="6c89d2c5"/>
+		<rom name="136089-1029.8p" merge="136089-1029.8p" size="131072" crc="40d9bde5"/>
+		<rom name="136089-1032.9s" merge="136089-1032.9s" size="131072" crc="eca3c595"/>
+		<rom name="136089-1031.9p" merge="136089-1031.9p" size="131072" crc="88acdb53"/>
+		<rom name="136089-1048.19e" merge="136089-1048.19e" size="131072" crc="2db638a7"/>
+		<rom name="136089-1049.17e" merge="136089-1049.17e" size="131072" crc="e1dd7f9e"/>
+		<rom name="136089-1050.15e" merge="136089-1050.15e" size="131072" crc="64d410bb"/>
+		<rom name="136089-1051.12e" merge="136089-1051.12e" size="131072" crc="bffd01c8"/>
+		<rom name="roadriot-eeprom.5c" merge="roadriot-eeprom.5c" size="2048" crc="8d9b957d"/>
+		<rom name="136089-1001.20p" merge="136089-1001.20p" size="512" crc="5836cb5a"/>
+		<rom name="136089-1002.22p" merge="136089-1002.22p" size="512" crc="44288753"/>
+		<rom name="136089-1003.21p" merge="136089-1003.21p" size="512" crc="1f571706"/>
+		<rom name="136087-1025.4e" merge="136087-1025.4e" size="65536" crc="4c645933"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="rrrevenga" cloneof="rrreveng" romof="rrreveng" sourcefile="atari/d_atarigx2.cpp">
+		<comment>Prototype</comment>
+		<description>Road Riot's Revenge (prototype, Jan 27, 1994, set 1)</description>
+		<year>1994</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="rrprghh.23e" size="131072" crc="d2903e9d"/>
+		<rom name="rrprghl.23j" size="131072" crc="1afd500c"/>
+		<rom name="rrprglh.37e" size="131072" crc="2b03a6fc"/>
+		<rom name="rrprgll.37j" size="131072" crc="acf078da"/>
+		<rom name="rr65snd.bin" merge="rr65snd.bin" size="65536" crc="d78429da"/>
+		<rom name="rralpl.2d" merge="rralpl.2d" size="524288" crc="00488dad"/>
+		<rom name="rralpm.5d" merge="rralpm.5d" size="524288" crc="ade27447"/>
+		<rom name="rralph.8d" merge="rralph.8d" size="524288" crc="ef04f04e"/>
+		<rom name="alpha.13n" merge="alpha.13n" size="131072" crc="f2efbd66"/>
+		<rom name="mo0h.31n" merge="mo0h.31n" size="524288" crc="fc2755d5"/>
+		<rom name="mo0l.31l" merge="mo0l.31l" size="524288" crc="f9f6bfe3"/>
+		<rom name="rrmo1h.33n" merge="rrmo1h.33n" size="524288" crc="c7a48389"/>
+		<rom name="rrmo1l.33l" merge="rrmo1l.33l" size="524288" crc="085a67c1"/>
+		<rom name="rrmo2h.35n" merge="rrmo2h.35n" size="524288" crc="aea35aff"/>
+		<rom name="rrmo2l.35l" merge="rrmo2l.35l" size="524288" crc="b256d6d6"/>
+		<rom name="mo3h.37n" merge="mo3h.37n" size="524288" crc="563baaeb"/>
+		<rom name="mo3l.37l" merge="mo3l.37l" size="524288" crc="e0cf3396"/>
+		<rom name="mo4h.31t" size="524288" crc="af6a027e"/>
+		<rom name="mo4l.31r" size="524288" crc="9ebc5369"/>
+		<rom name="rralpc0.bin" merge="rralpc0.bin" size="524288" crc="1f7b6ecf"/>
+		<rom name="rralpc1.bin" merge="rralpc1.bin" size="524288" crc="7ccd26d7"/>
+		<rom name="136094-0001a.22s" merge="136094-0001a.22s" size="512" crc="a70ade3f"/>
+		<rom name="136094-0002a.21s" merge="136094-0002a.21s" size="512" crc="f4768b4d"/>
+		<rom name="136094-0003a.20s" merge="136094-0003a.20s" size="512" crc="22a76ad4"/>
+		<rom name="136094-0019b.3n" merge="136094-0019b.3n" size="343" crc="598d5009"/>
+		<rom name="136094-0010a.5n" merge="136094-0010a.5n" size="279" crc="87ff6393"/>
+		<rom name="136094-0011b.5r" merge="136094-0011b.5r" size="279" crc="832671eb"/>
+		<rom name="136094-0009a.7n" size="279" status="nodump"/>
+		<rom name="136094-0012a.7r" size="279" status="nodump"/>
+		<rom name="136094-0007a.12l" size="279" status="nodump"/>
+		<rom name="136094-0006a.13r" merge="136094-0006a.13r" size="279" crc="d5c84926"/>
+		<rom name="136094-0008a.17l" merge="136094-0008a.17l" size="279" crc="b85ab18d"/>
+		<rom name="136094-0014a.22r" merge="136094-0014a.22r" size="279" crc="9dc3831d"/>
+		<rom name="136094-0016a.23r" size="279" status="nodump"/>
+		<rom name="136094-0015a.23s" merge="136094-0015a.23s" size="279" crc="9404e122"/>
+		<rom name="136094-0013a.24c" size="279" status="nodump"/>
+		<rom name="136094-0018a.24j" merge="136094-0018a.24j" size="279" crc="9def4158"/>
+		<rom name="136094-0017a.25c" merge="136094-0017a.25c" size="279" crc="76d8fa5b"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="rrrevengb" cloneof="rrreveng" romof="rrreveng" sourcefile="atari/d_atarigx2.cpp">
+		<comment>Prototype</comment>
+		<description>Road Riot's Revenge (prototype, Jan 27, 1994, set 2)</description>
+		<year>1994</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="rrprghh.23e" size="131072" crc="d2903e9d"/>
+		<rom name="rrprghl.23j" size="131072" crc="1afd500c"/>
+		<rom name="rrprglh.37e" size="131072" crc="2b03a6fc"/>
+		<rom name="rrprgll.37j" size="131072" crc="acf078da"/>
+		<rom name="rr65snd.bin" merge="rr65snd.bin" size="65536" crc="d78429da"/>
+		<rom name="rralpl.2d" merge="rralpl.2d" size="524288" crc="00488dad"/>
+		<rom name="rralpm.5d" merge="rralpm.5d" size="524288" crc="ade27447"/>
+		<rom name="rralph.8d" merge="rralph.8d" size="524288" crc="ef04f04e"/>
+		<rom name="rralalph.13n" size="131072" crc="7ca93790"/>
+		<rom name="rrmo0h.31n" size="524288" crc="9b7e0315"/>
+		<rom name="rrmo0l.31l" size="524288" crc="10478697"/>
+		<rom name="rrmo1h.33n" merge="rrmo1h.33n" size="524288" crc="c7a48389"/>
+		<rom name="rrmo1l.33l" merge="rrmo1l.33l" size="524288" crc="085a67c1"/>
+		<rom name="rrmo2h.35n" merge="rrmo2h.35n" size="524288" crc="aea35aff"/>
+		<rom name="rrmo2l.35l" merge="rrmo2l.35l" size="524288" crc="b256d6d6"/>
+		<rom name="rrmo3h.37n" size="524288" crc="e02549d7"/>
+		<rom name="rrmo3l.37l" size="524288" crc="8c81b537"/>
+		<rom name="rrmo4h.31t" size="524288" crc="12bf3e11"/>
+		<rom name="rrmo4l.31r" size="524288" crc="a80175f6"/>
+		<rom name="rralpc0.bin" merge="rralpc0.bin" size="524288" crc="1f7b6ecf"/>
+		<rom name="rralpc1.bin" merge="rralpc1.bin" size="524288" crc="7ccd26d7"/>
+		<rom name="136094-0001a.22s" merge="136094-0001a.22s" size="512" crc="a70ade3f"/>
+		<rom name="136094-0002a.21s" merge="136094-0002a.21s" size="512" crc="f4768b4d"/>
+		<rom name="136094-0003a.20s" merge="136094-0003a.20s" size="512" crc="22a76ad4"/>
+		<rom name="136094-0019b.3n" merge="136094-0019b.3n" size="343" crc="598d5009"/>
+		<rom name="136094-0010a.5n" merge="136094-0010a.5n" size="279" crc="87ff6393"/>
+		<rom name="136094-0011b.5r" merge="136094-0011b.5r" size="279" crc="832671eb"/>
+		<rom name="136094-0009a.7n" size="279" status="nodump"/>
+		<rom name="136094-0012a.7r" size="279" status="nodump"/>
+		<rom name="136094-0007a.12l" size="279" status="nodump"/>
+		<rom name="136094-0006a.13r" merge="136094-0006a.13r" size="279" crc="d5c84926"/>
+		<rom name="136094-0008a.17l" merge="136094-0008a.17l" size="279" crc="b85ab18d"/>
+		<rom name="136094-0014a.22r" merge="136094-0014a.22r" size="279" crc="9dc3831d"/>
+		<rom name="136094-0016a.23r" size="279" status="nodump"/>
+		<rom name="136094-0015a.23s" merge="136094-0015a.23s" size="279" crc="9404e122"/>
+		<rom name="136094-0013a.24c" size="279" status="nodump"/>
+		<rom name="136094-0018a.24j" merge="136094-0018a.24j" size="279" crc="9def4158"/>
+		<rom name="136094-0017a.25c" merge="136094-0017a.25c" size="279" crc="76d8fa5b"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="rrreveng" sourcefile="atari/d_atarigx2.cpp">
+		<comment>Prototype</comment>
+		<description>Road Riot's Revenge (prototype, Sep 06, 1994)</description>
+		<year>1994</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="revenge.23e" size="131072" crc="3ade13a6"/>
+		<rom name="revenge.23j" size="131072" crc="aff623d5"/>
+		<rom name="revenge.37e" size="131072" crc="b5e2a3e2"/>
+		<rom name="revenge.37j" size="131072" crc="6c7f114b"/>
+		<rom name="rr65snd.bin" size="65536" crc="d78429da"/>
+		<rom name="rralpl.2d" size="524288" crc="00488dad"/>
+		<rom name="rralpm.5d" size="524288" crc="ade27447"/>
+		<rom name="rralph.8d" size="524288" crc="ef04f04e"/>
+		<rom name="alpha.13n" size="131072" crc="f2efbd66"/>
+		<rom name="mo0h.31n" size="524288" crc="fc2755d5"/>
+		<rom name="mo0l.31l" size="524288" crc="f9f6bfe3"/>
+		<rom name="rrmo1h.33n" size="524288" crc="c7a48389"/>
+		<rom name="rrmo1l.33l" size="524288" crc="085a67c1"/>
+		<rom name="rrmo2h.35n" size="524288" crc="aea35aff"/>
+		<rom name="rrmo2l.35l" size="524288" crc="b256d6d6"/>
+		<rom name="mo3h.37n" size="524288" crc="563baaeb"/>
+		<rom name="mo3l.37l" size="524288" crc="e0cf3396"/>
+		<rom name="revenge.31t" size="524288" crc="086fb896"/>
+		<rom name="revenge.31r" size="524288" crc="518fdd7c"/>
+		<rom name="rralpc0.bin" size="524288" crc="1f7b6ecf"/>
+		<rom name="rralpc1.bin" size="524288" crc="7ccd26d7"/>
+		<rom name="136094-0001a.22s" size="512" crc="a70ade3f"/>
+		<rom name="136094-0002a.21s" size="512" crc="f4768b4d"/>
+		<rom name="136094-0003a.20s" size="512" crc="22a76ad4"/>
+		<rom name="136094-0019b.3n" size="343" crc="598d5009"/>
+		<rom name="136094-0010a.5n" size="279" crc="87ff6393"/>
+		<rom name="136094-0011b.5r" size="279" crc="832671eb"/>
+		<rom name="136094-0009a.7n" size="279" status="nodump"/>
+		<rom name="136094-0012a.7r" size="279" status="nodump"/>
+		<rom name="136094-0007a.12l" size="279" status="nodump"/>
+		<rom name="136094-0006a.13r" size="279" crc="d5c84926"/>
+		<rom name="136094-0008a.17l" size="279" crc="b85ab18d"/>
+		<rom name="136094-0014a.22r" size="279" crc="9dc3831d"/>
+		<rom name="136094-0016a.23r" size="279" status="nodump"/>
+		<rom name="136094-0015a.23s" size="279" crc="9404e122"/>
+		<rom name="136094-0013a.24c" size="279" status="nodump"/>
+		<rom name="136094-0018a.24j" size="279" crc="9def4158"/>
+		<rom name="136094-0017a.25c" size="279" crc="76d8fa5b"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="roadrunm" cloneof="desertgu" romof="desertgu" sourcefile="pre90s/d_invaders.cpp">
 		<description>Road Runner (Midway)</description>
 		<year>1977</year>
@@ -163345,6 +163921,65 @@
 		<video type="raster" orientation="horizontal" width="304" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="samsh5p" cloneof="samsh5sp" romof="samsh5sp" sourcefile="neogeo/d_neogeo.cpp">
+		<comment>Hack</comment>
+		<description>Samurai Shodown V Perfect / Samurai Spirits Zero Perfect (Hack RC3b, Uncensored)</description>
+		<year>2026</year>
+		<manufacturer>PaBLoNeKeN</manufacturer>
+		<rom name="samsh5p-p1.p1" size="4194304" crc="4d95ad9e"/>
+		<rom name="samsh5p-p2.p2" size="4194304" crc="b9c1203d"/>
+		<rom name="samsh5p-s1.s1" size="131072" crc="5a11ae50"/>
+		<rom name="samsh5p-c1.c1" size="8388608" crc="82d1e54f"/>
+		<rom name="samsh5p-c2.c2" size="8388608" crc="f3969149"/>
+		<rom name="samsh5p-c3.c3" size="8388608" crc="48f45290"/>
+		<rom name="samsh5p-c4.c4" size="8388608" crc="2d9eebb0"/>
+		<rom name="samsh5p-c5.c5" size="8388608" crc="922d8bea"/>
+		<rom name="samsh5p-c6.c6" size="8388608" crc="e0744a02"/>
+		<rom name="samsh5p-c7.c7" size="8388608" crc="2a8fd532"/>
+		<rom name="samsh5p-c8.c8" size="8388608" crc="fc1daadb"/>
+		<rom name="samsh5p-m1.m1" size="524288" crc="203d744e"/>
+		<rom name="samsh5p-v1.v1" size="8388608" crc="28d57d10"/>
+		<rom name="samsh5p-v2.v2" size="8388608" crc="95fe7646"/>
+		<rom name="sp-s3.sp1" merge="sp-s3.sp1" size="131072" crc="91b64be3"/>
+		<rom name="sp-s2.sp1" merge="sp-s2.sp1" size="131072" crc="9036d879"/>
+		<rom name="sp-s.sp1" merge="sp-s.sp1" size="131072" crc="c7f2fa45"/>
+		<rom name="sp-u2.sp1" merge="sp-u2.sp1" size="131072" crc="e72943de"/>
+		<rom name="sp1-u2" merge="sp1-u2" size="131072" crc="62f021f4"/>
+		<rom name="sp-e.sp1" merge="sp-e.sp1" size="131072" crc="2723a5b5"/>
+		<rom name="sp1-u4.bin" merge="sp1-u4.bin" size="131072" crc="1179a30f"/>
+		<rom name="sp1-u3.bin" merge="sp1-u3.bin" size="131072" crc="2025b7a2"/>
+		<rom name="vs-bios.rom" merge="vs-bios.rom" size="131072" crc="f0e8f27d"/>
+		<rom name="sp-j2.sp1" merge="sp-j2.sp1" size="131072" crc="acede59c"/>
+		<rom name="sp1.jipan.1024" merge="sp1.jipan.1024" size="131072" crc="9fb0abe4"/>
+		<rom name="sp-45.sp1" merge="sp-45.sp1" size="524288" crc="03cc9f6a"/>
+		<rom name="sp-j3.sp1" merge="sp-j3.sp1" size="524288" crc="486cb450"/>
+		<rom name="japan-j3.bin" merge="japan-j3.bin" size="131072" crc="dff6d41f"/>
+		<rom name="sp1-j3.bin" merge="sp1-j3.bin" size="131072" crc="fbc6d469"/>
+		<rom name="neo-po.bin" merge="neo-po.bin" size="131072" crc="16d0c132"/>
+		<rom name="neo-epo.bin" merge="neo-epo.bin" size="131072" crc="d27a71f1"/>
+		<rom name="neodebug.bin" merge="neodebug.bin" size="131072" crc="698ebb7d"/>
+		<rom name="sp-1v1_3db8c.bin" merge="sp-1v1_3db8c.bin" size="131072" crc="162f0ebe"/>
+		<rom name="uni-bios_4_0.rom" merge="uni-bios_4_0.rom" size="131072" crc="a7aab458"/>
+		<rom name="uni-bios_3_3.rom" merge="uni-bios_3_3.rom" size="131072" crc="24858466"/>
+		<rom name="uni-bios_3_2.rom" merge="uni-bios_3_2.rom" size="131072" crc="a4e8b9b3"/>
+		<rom name="uni-bios_3_1.rom" merge="uni-bios_3_1.rom" size="131072" crc="0c58093f"/>
+		<rom name="uni-bios_3_0.rom" merge="uni-bios_3_0.rom" size="131072" crc="a97c89a9"/>
+		<rom name="uni-bios_2_3.rom" merge="uni-bios_2_3.rom" size="131072" crc="27664eb5"/>
+		<rom name="uni-bios_2_3o.rom" merge="uni-bios_2_3o.rom" size="131072" crc="601720ae"/>
+		<rom name="uni-bios_2_2.rom" merge="uni-bios_2_2.rom" size="131072" crc="2d50996a"/>
+		<rom name="uni-bios_2_1.rom" merge="uni-bios_2_1.rom" size="131072" crc="8dabf76b"/>
+		<rom name="uni-bios_2_0.rom" merge="uni-bios_2_0.rom" size="131072" crc="0c12c2ad"/>
+		<rom name="uni-bios_1_3.rom" merge="uni-bios_1_3.rom" size="131072" crc="b24b44a0"/>
+		<rom name="uni-bios_1_2.rom" merge="uni-bios_1_2.rom" size="131072" crc="4fa698e9"/>
+		<rom name="uni-bios_1_2o.rom" merge="uni-bios_1_2o.rom" size="131072" crc="e19d3ce9"/>
+		<rom name="uni-bios_1_1.rom" merge="uni-bios_1_1.rom" size="131072" crc="5dda0d84"/>
+		<rom name="uni-bios_1_0.rom" merge="uni-bios_1_0.rom" size="131072" crc="0ce453a0"/>
+		<rom name="neopen.sp1" merge="neopen.sp1" size="131072" crc="cb915e76"/>
+		<rom name="sm1.sm1" merge="sm1.sm1" size="131072" crc="94416d67"/>
+		<rom name="sfix.sfix" merge="sfix.sfix" size="131072" crc="c2ea0cfd"/>
+		<video type="raster" orientation="horizontal" width="304" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="ss5spfd" cloneof="samsh5sp" romof="samsh5sp" sourcefile="neogeo/d_neogeo.cpp">
 		<description>Samurai Shodown V Special / Samurai Spirits Zero Special (Fully Decrypted)</description>
 		<year>2004</year>
@@ -167959,6 +168594,60 @@
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="sengoku2ltbb" cloneof="sengoku2" romof="sengoku2" sourcefile="neogeo/d_neogeo.cpp">
+		<comment>Hack</comment>
+		<description>Sengoku 2 / Sengoku Denshou 2 (Hack, Let there be blood v1.0.0)</description>
+		<year>2026</year>
+		<manufacturer>Boomchil</manufacturer>
+		<rom name="040-p1ltbb.p1" size="1048576" crc="1fe39149"/>
+		<rom name="040-s1ltbb.s1" size="131072" crc="39350904"/>
+		<rom name="040-c1ltbb.c1" size="2097152" crc="de508daf"/>
+		<rom name="040-c2ltbb.c2" size="2097152" crc="109a30fe"/>
+		<rom name="040-c3ltbb.c3" size="524288" crc="5d67647d"/>
+		<rom name="040-c4ltbb.c4" size="524288" crc="20a69529"/>
+		<rom name="040-m1.m1" merge="040-m1.m1" size="131072" crc="d4de4bca"/>
+		<rom name="040-v1.v1" merge="040-v1.v1" size="2097152" crc="71cb4b5d"/>
+		<rom name="040-v2.v2" merge="040-v2.v2" size="1048576" crc="c5cece01"/>
+		<rom name="sp-s3.sp1" merge="sp-s3.sp1" size="131072" crc="91b64be3"/>
+		<rom name="sp-s2.sp1" merge="sp-s2.sp1" size="131072" crc="9036d879"/>
+		<rom name="sp-s.sp1" merge="sp-s.sp1" size="131072" crc="c7f2fa45"/>
+		<rom name="sp-u2.sp1" merge="sp-u2.sp1" size="131072" crc="e72943de"/>
+		<rom name="sp1-u2" merge="sp1-u2" size="131072" crc="62f021f4"/>
+		<rom name="sp-e.sp1" merge="sp-e.sp1" size="131072" crc="2723a5b5"/>
+		<rom name="sp1-u4.bin" merge="sp1-u4.bin" size="131072" crc="1179a30f"/>
+		<rom name="sp1-u3.bin" merge="sp1-u3.bin" size="131072" crc="2025b7a2"/>
+		<rom name="vs-bios.rom" merge="vs-bios.rom" size="131072" crc="f0e8f27d"/>
+		<rom name="sp-j2.sp1" merge="sp-j2.sp1" size="131072" crc="acede59c"/>
+		<rom name="sp1.jipan.1024" merge="sp1.jipan.1024" size="131072" crc="9fb0abe4"/>
+		<rom name="sp-45.sp1" merge="sp-45.sp1" size="524288" crc="03cc9f6a"/>
+		<rom name="sp-j3.sp1" merge="sp-j3.sp1" size="524288" crc="486cb450"/>
+		<rom name="japan-j3.bin" merge="japan-j3.bin" size="131072" crc="dff6d41f"/>
+		<rom name="sp1-j3.bin" merge="sp1-j3.bin" size="131072" crc="fbc6d469"/>
+		<rom name="neo-po.bin" merge="neo-po.bin" size="131072" crc="16d0c132"/>
+		<rom name="neo-epo.bin" merge="neo-epo.bin" size="131072" crc="d27a71f1"/>
+		<rom name="neodebug.bin" merge="neodebug.bin" size="131072" crc="698ebb7d"/>
+		<rom name="sp-1v1_3db8c.bin" merge="sp-1v1_3db8c.bin" size="131072" crc="162f0ebe"/>
+		<rom name="uni-bios_4_0.rom" merge="uni-bios_4_0.rom" size="131072" crc="a7aab458"/>
+		<rom name="uni-bios_3_3.rom" merge="uni-bios_3_3.rom" size="131072" crc="24858466"/>
+		<rom name="uni-bios_3_2.rom" merge="uni-bios_3_2.rom" size="131072" crc="a4e8b9b3"/>
+		<rom name="uni-bios_3_1.rom" merge="uni-bios_3_1.rom" size="131072" crc="0c58093f"/>
+		<rom name="uni-bios_3_0.rom" merge="uni-bios_3_0.rom" size="131072" crc="a97c89a9"/>
+		<rom name="uni-bios_2_3.rom" merge="uni-bios_2_3.rom" size="131072" crc="27664eb5"/>
+		<rom name="uni-bios_2_3o.rom" merge="uni-bios_2_3o.rom" size="131072" crc="601720ae"/>
+		<rom name="uni-bios_2_2.rom" merge="uni-bios_2_2.rom" size="131072" crc="2d50996a"/>
+		<rom name="uni-bios_2_1.rom" merge="uni-bios_2_1.rom" size="131072" crc="8dabf76b"/>
+		<rom name="uni-bios_2_0.rom" merge="uni-bios_2_0.rom" size="131072" crc="0c12c2ad"/>
+		<rom name="uni-bios_1_3.rom" merge="uni-bios_1_3.rom" size="131072" crc="b24b44a0"/>
+		<rom name="uni-bios_1_2.rom" merge="uni-bios_1_2.rom" size="131072" crc="4fa698e9"/>
+		<rom name="uni-bios_1_2o.rom" merge="uni-bios_1_2o.rom" size="131072" crc="e19d3ce9"/>
+		<rom name="uni-bios_1_1.rom" merge="uni-bios_1_1.rom" size="131072" crc="5dda0d84"/>
+		<rom name="uni-bios_1_0.rom" merge="uni-bios_1_0.rom" size="131072" crc="0ce453a0"/>
+		<rom name="neopen.sp1" merge="neopen.sp1" size="131072" crc="cb915e76"/>
+		<rom name="sm1.sm1" merge="sm1.sm1" size="131072" crc="94416d67"/>
+		<rom name="sfix.sfix" merge="sfix.sfix" size="131072" crc="c2ea0cfd"/>
+		<video type="raster" orientation="horizontal" width="304" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="sengoku2rb" cloneof="sengoku2" romof="sengoku2" sourcefile="neogeo/d_neogeo.cpp">
 		<comment>Hack</comment>
 		<description>Sengoku 2 / Sengoku Denshou 2 (Hack, Red Blood v1.18)</description>
@@ -172184,6 +172873,24 @@
 		<video type="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
+	<game name="skyraid" sourcefile="atari/d_skyraid.cpp">
+		<description>Sky Raider</description>
+		<year>1978</year>
+		<manufacturer>Atari</manufacturer>
+		<rom name="030595.e1" size="2048" crc="c6cb3a2b"/>
+		<rom name="030594.d1" size="2048" crc="27979e96"/>
+		<rom name="030598.h2" size="512" crc="2a7c5fa0"/>
+		<rom name="030599.m7" size="2048" crc="0cd179ea"/>
+		<rom name="030597.n5" size="256" crc="319ff49c"/>
+		<rom name="030596.m4" size="256" crc="30454ed0"/>
+		<rom name="030584.j5" size="2048" crc="81f6e8a5"/>
+		<rom name="030585.k5" size="2048" crc="b49bec3f"/>
+		<rom name="030582.a6" size="256" crc="0eacd595"/>
+		<rom name="030583.b6" size="256" crc="3edd6fbc"/>
+		<rom name="006559.c4" size="256" crc="5a8d0e42"/>
+		<video type="raster" orientation="horizontal" width="512" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="skyrobo" sourcefile="pre90s/d_armedf.cpp">
 		<description>Sky Robo</description>
 		<year>1989</year>
@@ -174147,6 +174854,33 @@
 		<sample name="nuke1" />
 		<sample name="music" />
 		<video type="vector" orientation="horizontal" width="1024" height="768" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="solarwar" sourcefile="atari/d_videopin.cpp">
+		<description>Solar War</description>
+		<year>1979</year>
+		<manufacturer>Atari</manufacturer>
+		<rom name="36159-01.e0" size="1024" crc="0db9f0fc"/>
+		<rom name="36154-01.k0" size="1024" crc="64629efc"/>
+		<rom name="36160-01.d0" size="1024" crc="63a25dee"/>
+		<rom name="36155-01.j0" size="1024" crc="5fa64f47"/>
+		<rom name="36167-01.h1" size="1024" crc="5a85bca8"/>
+		<rom name="36166-01.h1" size="1024" crc="6ce095a6"/>
+		<rom name="36161-01.c0" size="1024" crc="a9e2e08f"/>
+		<rom name="36157-01.h0" size="1024" crc="30b6eb18"/>
+		<rom name="36169-01.e1" size="1024" crc="f702127c"/>
+		<rom name="36164-01.k1" size="1024" crc="3dcded96"/>
+		<rom name="36163-02.a0" size="1024" crc="3e176619"/>
+		<rom name="36156-02.h0" size="1024" crc="e51363fb"/>
+		<rom name="36168-01.f1" size="1024" crc="5ccbcf7e"/>
+		<rom name="36165-01.j1" size="1024" crc="e2ee4f7d"/>
+		<rom name="36162-02.b0" size="1024" crc="cec1baaa"/>
+		<rom name="36158-02.f0" size="1024" crc="2606b87e"/>
+		<rom name="34259-01.d5" size="512" crc="6cd98c06"/>
+		<rom name="34258-01.c5" size="512" crc="91a5f117"/>
+		<rom name="34257-01.m1" size="32" crc="50245866"/>
+		<rom name="9402-01.h4" size="256" crc="b8094b4c"/>
+		<video type="raster" orientation="vertical" width="256" height="304" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
 	<game name="solrwarr" cloneof="xsleena" romof="xsleena" sourcefile="pre90s/d_xain.cpp">
@@ -176719,6 +177453,130 @@
 		<rom name="01.1" merge="01.1" size="1024" crc="aac24f34"/>
 		<rom name="02.2" merge="02.2" size="1024" crc="2bdf83a0"/>
 		<video type="raster" orientation="vertical" width="224" height="260" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="spclordsa" cloneof="spclords" romof="spclords" sourcefile="atari/d_atarigx2.cpp">
+		<description>Space Lords (rev A)</description>
+		<year>1992</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="136095.21a" size="131072" crc="fe8edb0b"/>
+		<rom name="136095.22a" size="131072" crc="c2d2867b"/>
+		<rom name="136095.23a" size="131072" crc="20a0e443"/>
+		<rom name="136095.24a" size="131072" crc="d3f0439c"/>
+		<rom name="136095.80a" merge="136095.80a" size="65536" crc="33bc0ede"/>
+		<rom name="136095.30a" merge="136095.30a" size="131072" crc="27e0cfec"/>
+		<rom name="136095.31a" merge="136095.31a" size="131072" crc="5529cdc7"/>
+		<rom name="136095.25a" merge="136095.25a" size="131072" crc="1669496e"/>
+		<rom name="136095.41a" size="524288" crc="5f9743ee"/>
+		<rom name="136095.40a" size="524288" crc="99b26863"/>
+		<rom name="136095.43a" size="524288" crc="9c0e09a5"/>
+		<rom name="136095.42a" size="524288" crc="523bbb39"/>
+		<rom name="136095.45a" size="524288" crc="ac9bf600"/>
+		<rom name="136095.44a" size="524288" crc="58949b04"/>
+		<rom name="136095.47a" size="524288" crc="675fee50"/>
+		<rom name="136095.46a" size="524288" crc="c948c7b6"/>
+		<rom name="136095.49a" size="524288" crc="04af9a77"/>
+		<rom name="136095.48a" size="524288" crc="5ad113aa"/>
+		<rom name="136095.51a" size="524288" crc="4635c534"/>
+		<rom name="136095.50a" size="524288" crc="94bde47d"/>
+		<rom name="136095.81a" merge="136095.81a" size="524288" crc="212560dd"/>
+		<rom name="136095-001a.bin" merge="136095-001a.bin" size="512" crc="a70ade3f"/>
+		<rom name="136095-002a.bin" merge="136095-002a.bin" size="512" crc="f4768b4d"/>
+		<rom name="136095-003a.bin" merge="136095-003a.bin" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="spclordsg" cloneof="spclords" romof="spclords" sourcefile="atari/d_atarigx2.cpp">
+		<description>Space Lords (rev A, German)</description>
+		<year>1992</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="german0.095" size="131072" crc="5a885f8e"/>
+		<rom name="german1.095" size="131072" crc="56f8d517"/>
+		<rom name="german2.095" size="131072" crc="9527df10"/>
+		<rom name="german3.095" size="131072" crc="0aaaad66"/>
+		<rom name="136095.80a" merge="136095.80a" size="65536" crc="33bc0ede"/>
+		<rom name="136095.30a" merge="136095.30a" size="131072" crc="27e0cfec"/>
+		<rom name="136095.31a" merge="136095.31a" size="131072" crc="5529cdc7"/>
+		<rom name="136095.25a" merge="136095.25a" size="131072" crc="1669496e"/>
+		<rom name="136095.41a" size="524288" crc="5f9743ee"/>
+		<rom name="136095.40a" size="524288" crc="99b26863"/>
+		<rom name="136095.43a" size="524288" crc="9c0e09a5"/>
+		<rom name="136095.42a" size="524288" crc="523bbb39"/>
+		<rom name="136095.45a" size="524288" crc="ac9bf600"/>
+		<rom name="136095.44a" size="524288" crc="58949b04"/>
+		<rom name="136095.47a" size="524288" crc="675fee50"/>
+		<rom name="136095.46a" size="524288" crc="c948c7b6"/>
+		<rom name="136095.49a" size="524288" crc="04af9a77"/>
+		<rom name="136095.48a" size="524288" crc="5ad113aa"/>
+		<rom name="136095.51a" size="524288" crc="4635c534"/>
+		<rom name="136095.50a" size="524288" crc="94bde47d"/>
+		<rom name="136095.81a" merge="136095.81a" size="524288" crc="212560dd"/>
+		<rom name="136095-001a.bin" merge="136095-001a.bin" size="512" crc="a70ade3f"/>
+		<rom name="136095-002a.bin" merge="136095-002a.bin" size="512" crc="f4768b4d"/>
+		<rom name="136095-003a.bin" merge="136095-003a.bin" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="spclordsb" cloneof="spclords" romof="spclords" sourcefile="atari/d_atarigx2.cpp">
+		<description>Space Lords (rev B)</description>
+		<year>1992</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="136095.21b" size="131072" crc="2ba99ce2"/>
+		<rom name="136095.22b" size="131072" crc="631c5009"/>
+		<rom name="136095.23b" size="131072" crc="bc64ab63"/>
+		<rom name="136095.24b" size="131072" crc="7284a01a"/>
+		<rom name="136095.80a" merge="136095.80a" size="65536" crc="33bc0ede"/>
+		<rom name="136095.30a" merge="136095.30a" size="131072" crc="27e0cfec"/>
+		<rom name="136095.31a" merge="136095.31a" size="131072" crc="5529cdc7"/>
+		<rom name="136095.25a" merge="136095.25a" size="131072" crc="1669496e"/>
+		<rom name="136095.41b" merge="136095.41b" size="524288" crc="02ce7e07"/>
+		<rom name="136095.40b" merge="136095.40b" size="524288" crc="abb80720"/>
+		<rom name="136095.43b" merge="136095.43b" size="524288" crc="26526345"/>
+		<rom name="136095.42b" merge="136095.42b" size="524288" crc="c7a163df"/>
+		<rom name="136095.45b" merge="136095.45b" size="524288" crc="53d01714"/>
+		<rom name="136095.44b" merge="136095.44b" size="524288" crc="60a16e4d"/>
+		<rom name="136095.47b" merge="136095.47b" size="524288" crc="41c873a3"/>
+		<rom name="136095.46b" merge="136095.46b" size="524288" crc="e885aece"/>
+		<rom name="136095.49b" merge="136095.49b" size="524288" crc="7af90faf"/>
+		<rom name="136095.48b" merge="136095.48b" size="524288" crc="6c553406"/>
+		<rom name="136095.51b" merge="136095.51b" size="524288" crc="97541074"/>
+		<rom name="136095.50b" merge="136095.50b" size="524288" crc="a1c11ae8"/>
+		<rom name="136095.81a" merge="136095.81a" size="524288" crc="212560dd"/>
+		<rom name="136095-001a.bin" merge="136095-001a.bin" size="512" crc="a70ade3f"/>
+		<rom name="136095-002a.bin" merge="136095-002a.bin" size="512" crc="f4768b4d"/>
+		<rom name="136095-003a.bin" merge="136095-003a.bin" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="spclords" sourcefile="atari/d_atarigx2.cpp">
+		<description>Space Lords (rev C)</description>
+		<year>1992</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="main0rc.095" size="131072" crc="82ddf575"/>
+		<rom name="main1rc.095" size="131072" crc="69d64819"/>
+		<rom name="main2rc.095" size="131072" crc="49d30630"/>
+		<rom name="main3rc.095" size="131072" crc="3872424c"/>
+		<rom name="136095.80a" size="65536" crc="33bc0ede"/>
+		<rom name="136095.30a" size="131072" crc="27e0cfec"/>
+		<rom name="136095.31a" size="131072" crc="5529cdc7"/>
+		<rom name="136095.25a" size="131072" crc="1669496e"/>
+		<rom name="136095.41b" size="524288" crc="02ce7e07"/>
+		<rom name="136095.40b" size="524288" crc="abb80720"/>
+		<rom name="136095.43b" size="524288" crc="26526345"/>
+		<rom name="136095.42b" size="524288" crc="c7a163df"/>
+		<rom name="136095.45b" size="524288" crc="53d01714"/>
+		<rom name="136095.44b" size="524288" crc="60a16e4d"/>
+		<rom name="136095.47b" size="524288" crc="41c873a3"/>
+		<rom name="136095.46b" size="524288" crc="e885aece"/>
+		<rom name="136095.49b" size="524288" crc="7af90faf"/>
+		<rom name="136095.48b" size="524288" crc="6c553406"/>
+		<rom name="136095.51b" size="524288" crc="97541074"/>
+		<rom name="136095.50b" size="524288" crc="a1c11ae8"/>
+		<rom name="136095.81a" size="524288" crc="212560dd"/>
+		<rom name="136095-001a.bin" size="512" crc="a70ade3f"/>
+		<rom name="136095-002a.bin" size="512" crc="f4768b4d"/>
+		<rom name="136095-003a.bin" size="512" crc="22a76ad4"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="smiconk" sourcefile="pre90s/d_miconkit.cpp">
@@ -181716,15 +182574,15 @@
 	</game>
 	<game name="sfa2ex" cloneof="sfz2al" romof="sfz2al" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha 2 EX (Hack, USA RC6)</description>
+		<description>Street Fighter Alpha 2 EX (Hack, USA RC7)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz2ex.03" size="524288" crc="364acc47"/>
-		<rom name="sz2ex.04" size="524288" crc="2dd78ce9"/>
-		<rom name="sz2ds.05" size="524288" crc="cce081ef"/>
+		<rom name="sz2ex.03" size="524288" crc="7dd08c89"/>
+		<rom name="sz2ex.04" size="524288" crc="72d52cff"/>
+		<rom name="sz2ds.05" size="524288" crc="6b45a015"/>
 		<rom name="szaa.06" merge="szaa.06" size="524288" crc="cfc0e7a8"/>
-		<rom name="sz2ex.07" size="524288" crc="3871316e"/>
-		<rom name="sz2ex.08" size="524288" crc="21bed5de"/>
+		<rom name="sz2ex.07" size="524288" crc="dadb758b"/>
+		<rom name="sz2ex.08" size="524288" crc="8f407d51"/>
 		<rom name="sz2ex.13m" size="4194304" crc="e6916bd4"/>
 		<rom name="sz2ex.15m" size="4194304" crc="5318d916"/>
 		<rom name="sz2ex.17m" size="4194304" crc="d8913c84"/>
@@ -182107,23 +182965,23 @@
 	</game>
 	<game name="sfa3max" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha 3 MAX (Hack, USA RC4)</description>
+		<description>Street Fighter Alpha 3 MAX (Hack, USA RC5)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3max.03c" size="524288" crc="b7884652"/>
-		<rom name="sz3max.04c" size="524288" crc="8b09bdef"/>
-		<rom name="sz3max.05c" size="524288" crc="49e2fce9"/>
+		<rom name="sz3max.03c" size="524288" crc="dbd41e74"/>
+		<rom name="sz3max.04c" size="524288" crc="09dd5086"/>
+		<rom name="sz3max.05c" size="524288" crc="d3bcaac1"/>
 		<rom name="sz3up.06c" size="524288" crc="5d665555"/>
 		<rom name="sz3up.07c" size="524288" crc="1c11e502"/>
 		<rom name="sz3upu.08c" size="524288" crc="5b028e0b"/>
-		<rom name="sz3max.09c" size="524288" crc="47403a26"/>
-		<rom name="sz3max.10b" size="524288" crc="30f386d5"/>
-		<rom name="sz3max.prg" size="4194304" crc="fbdef53a"/>
-		<rom name="sz3max.win" size="4194304" crc="0370c96c"/>
-		<rom name="sz3max.13m" size="4194304" crc="2d5ed1b2"/>
-		<rom name="sz3max.15m" size="4194304" crc="eb4a5ad4"/>
-		<rom name="sz3max.17m" size="4194304" crc="19176778"/>
-		<rom name="sz3max.19m" size="4194304" crc="79852579"/>
+		<rom name="sz3max.09c" size="524288" crc="206bebef"/>
+		<rom name="sz3max.10b" size="524288" crc="abb35617"/>
+		<rom name="sz3max.prg" size="4194304" crc="f7b70aa0"/>
+		<rom name="sz3max.win" size="4194304" crc="a9f04d2b"/>
+		<rom name="sz3max.13m" size="4194304" crc="d7ef4631"/>
+		<rom name="sz3max.15m" size="4194304" crc="e924f92f"/>
+		<rom name="sz3max.17m" size="4194304" crc="96f02be7"/>
+		<rom name="sz3max.19m" size="4194304" crc="9b2e2ecc"/>
 		<rom name="sz3upu.14m" size="4194304" crc="a464b71e"/>
 		<rom name="sz3upu.16m" size="4194304" crc="9c27b2d3"/>
 		<rom name="sz3upu.18m" size="4194304" crc="a9b270ee"/>
@@ -182132,10 +182990,10 @@
 		<rom name="sz3max.23m" size="4194304" crc="23ae1095"/>
 		<rom name="sz3max.25m" size="4194304" crc="c43d6378"/>
 		<rom name="sz3max.27m" size="4194304" crc="420e7ed2"/>
-		<rom name="sz3max.22m" size="4194304" crc="f5bf8e13"/>
-		<rom name="sz3max.24m" size="4194304" crc="7ea40f8e"/>
-		<rom name="sz3max.26m" size="4194304" crc="7ed7e691"/>
-		<rom name="sz3max.28m" size="4194304" crc="2d00379f"/>
+		<rom name="sz3max.22m" size="4194304" crc="82b4de4c"/>
+		<rom name="sz3max.24m" size="4194304" crc="c52e6282"/>
+		<rom name="sz3max.26m" size="4194304" crc="69eee1fc"/>
+		<rom name="sz3max.28m" size="4194304" crc="2638ad74"/>
 		<rom name="sz3max.01" size="131072" crc="96aaa9db"/>
 		<rom name="sz3up.02" size="131072" crc="fed1a62c"/>
 		<rom name="sz3max.z80" size="262144" crc="ede3db47"/>
@@ -182148,11 +183006,11 @@
 	</game>
 	<game name="sfa3re" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha 3 Restoration (Hack, USA RC8)</description>
+		<description>Street Fighter Alpha 3 Restoration (Hack, USA RC9)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3re.03c" size="524288" crc="38da4992"/>
-		<rom name="sz3re.04c" size="524288" crc="7033f13d"/>
+		<rom name="sz3re.03c" size="524288" crc="33de0069"/>
+		<rom name="sz3re.04c" size="524288" crc="9e919e7c"/>
 		<rom name="sz3.05c" merge="sz3.05c" size="524288" crc="57fd0a40"/>
 		<rom name="sz3.06c" merge="sz3.06c" size="524288" crc="f6305f8b"/>
 		<rom name="sz3.07c" merge="sz3.07c" size="524288" crc="6eab0f6f"/>
@@ -182177,22 +183035,22 @@
 	</game>
 	<game name="sfa3up" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha 3 Upper (Hack, USA RC7)</description>
+		<description>Street Fighter Alpha 3 Upper (Hack, USA RC8)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3upu.03c" size="524288" crc="40262829"/>
-		<rom name="sz3upu.04c" size="524288" crc="e5505514"/>
+		<rom name="sz3upu.03c" size="524288" crc="0d8e2d99"/>
+		<rom name="sz3upu.04c" size="524288" crc="d06abbf3"/>
 		<rom name="sz3up.05c" size="524288" crc="e88579d0"/>
 		<rom name="sz3up.06c" size="524288" crc="5d665555"/>
 		<rom name="sz3up.07c" size="524288" crc="1c11e502"/>
 		<rom name="sz3upu.08c" size="524288" crc="5b028e0b"/>
-		<rom name="sz3upu.09c" size="524288" crc="509f3e83"/>
-		<rom name="sz3upu.10b" size="524288" crc="4f89947b"/>
-		<rom name="sz3upu.prg" size="4194304" crc="cbe65e62"/>
-		<rom name="sz3upu.13m" size="4194304" crc="d3cbe69c"/>
-		<rom name="sz3upu.15m" size="4194304" crc="778c5719"/>
-		<rom name="sz3upu.17m" size="4194304" crc="fc86e7c5"/>
-		<rom name="sz3upu.19m" size="4194304" crc="6b7eccee"/>
+		<rom name="sz3upu.09c" size="524288" crc="9451b8ac"/>
+		<rom name="sz3upu.10b" size="524288" crc="5b57ca09"/>
+		<rom name="sz3upu.prg" size="4194304" crc="b1681587"/>
+		<rom name="sz3upu.13m" size="4194304" crc="b4f2e975"/>
+		<rom name="sz3upu.15m" size="4194304" crc="0943aa0a"/>
+		<rom name="sz3upu.17m" size="4194304" crc="370019cd"/>
+		<rom name="sz3upu.19m" size="4194304" crc="cdb475cc"/>
 		<rom name="sz3upu.14m" size="4194304" crc="a464b71e"/>
 		<rom name="sz3upu.16m" size="4194304" crc="9c27b2d3"/>
 		<rom name="sz3upu.18m" size="4194304" crc="a9b270ee"/>
@@ -182201,10 +183059,10 @@
 		<rom name="sz3upu.23m" size="4194304" crc="14dac2a3"/>
 		<rom name="sz3upu.25m" size="4194304" crc="3db41faa"/>
 		<rom name="sz3upu.27m" size="4194304" crc="591b75f7"/>
-		<rom name="sz3upu.22m" size="4194304" crc="f975df46"/>
-		<rom name="sz3upu.24m" size="4194304" crc="2574fc48"/>
-		<rom name="sz3upu.26m" size="4194304" crc="af231ea1"/>
-		<rom name="sz3upu.28m" size="4194304" crc="9adfd997"/>
+		<rom name="sz3upu.22m" size="4194304" crc="9cfd5639"/>
+		<rom name="sz3upu.24m" size="4194304" crc="a9d674f7"/>
+		<rom name="sz3upu.26m" size="4194304" crc="ecaf2840"/>
+		<rom name="sz3upu.28m" size="4194304" crc="439f6e17"/>
 		<rom name="sz3up.01" size="131072" crc="4fee2b31"/>
 		<rom name="sz3up.02" size="131072" crc="fed1a62c"/>
 		<rom name="sz3up.z80" size="262144" crc="53c78b7b"/>
@@ -182274,13 +183132,13 @@
 	</game>
 	<game name="sfaex" cloneof="sfa" romof="sfa" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Alpha EX: Warriors' Dreams (Hack, USA RC5)</description>
+		<description>Street Fighter Alpha EX: Warriors' Dreams (Hack, USA RC6)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfzex.03c" size="524288" crc="ab214870"/>
+		<rom name="sfzex.03c" size="524288" crc="431d0d35"/>
 		<rom name="sfzre.04b" size="524288" crc="8d9b2480"/>
 		<rom name="sfzre.05a" size="524288" crc="850f4a9e"/>
-		<rom name="sfzex.06" size="524288" crc="0619f32d"/>
+		<rom name="sfzex.06" size="524288" crc="de47c37d"/>
 		<rom name="sfzex.14m" size="2097152" crc="ff2ac658"/>
 		<rom name="sfzex.16m" size="2097152" crc="9dfe65e1"/>
 		<rom name="sfzex.18m" size="2097152" crc="890afdc6"/>
@@ -185833,6 +186691,109 @@
 		<rom name="pf6-sg078.ic86" size="1048576" crc="9b5b09d7"/>
 		<rom name="pf9-sh001.ic84" size="1048576" crc="9f25090e"/>
 		<rom name="3.ic26" size="131072" crc="d5bee9cc"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="sf2mdtd" cloneof="sf2ce" romof="sf2ce" sourcefile="capcom/d_cps1.cpp">
+		<comment>Bootleg</comment>
+		<description>Street Fighter II': Magic Delta Turbo (bootleg, set 5)</description>
+		<year>1993</year>
+		<manufacturer>bootleg</manufacturer>
+		<rom name="3.ic172" size="524288" crc="da0ea75d"/>
+		<rom name="1.ic171" size="524288" crc="dfc296c4"/>
+		<rom name="4.ic176" size="131072" crc="1073b7b6"/>
+		<rom name="2.ic175" size="131072" crc="924c6ce2"/>
+		<rom name="7.ic90" size="524288" crc="896eaf48"/>
+		<rom name="13.ic89" size="524288" crc="305dd72a"/>
+		<rom name="10.ic88" size="524288" crc="ef3f5be8"/>
+		<rom name="16.ic87" size="524288" crc="e57f6db9"/>
+		<rom name="6.ic91" size="524288" crc="054cd5c4"/>
+		<rom name="12.ic92" size="524288" crc="87e069e8"/>
+		<rom name="9.ic93" size="524288" crc="818ca33d"/>
+		<rom name="15.ic94" size="524288" crc="5dfb44d1"/>
+		<rom name="8.ic86" size="524288" crc="b715dd25"/>
+		<rom name="14.ic85" size="524288" crc="f594acf0"/>
+		<rom name="11.ic84" size="524288" crc="c9473997"/>
+		<rom name="17.ic83" size="524288" crc="20b51bad"/>
+		<rom name="5.ic26" size="131072" crc="17d5ba8a"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="sf2mdte" cloneof="sf2ce" romof="sf2ce" sourcefile="capcom/d_cps1.cpp">
+		<comment>Bootleg</comment>
+		<description>Street Fighter II': Magic Delta Turbo (bootleg, set 6)</description>
+		<year>1993</year>
+		<manufacturer>bootleg</manufacturer>
+		<rom name="3.ic172" size="524288" crc="83d162a1"/>
+		<rom name="1.ic171" size="524288" crc="283c2083"/>
+		<rom name="4.ic176" size="131072" crc="1073b7b6"/>
+		<rom name="2.ic175" size="131072" crc="924c6ce2"/>
+		<rom name="7.ic90" size="524288" crc="896eaf48"/>
+		<rom name="13.ic89" size="524288" crc="305dd72a"/>
+		<rom name="10.ic88" size="524288" crc="ef3f5be8"/>
+		<rom name="16.ic87" size="524288" crc="e57f6db9"/>
+		<rom name="6.ic91" size="524288" crc="054cd5c4"/>
+		<rom name="12.ic92" size="524288" crc="87e069e8"/>
+		<rom name="9.ic93" size="524288" crc="818ca33d"/>
+		<rom name="15.ic94" size="524288" crc="5dfb44d1"/>
+		<rom name="8.ic86" size="524288" crc="34bbb3fa"/>
+		<rom name="14.ic85" size="524288" crc="7d9f1a67"/>
+		<rom name="11.ic84" size="524288" crc="cea6d1d6"/>
+		<rom name="17.ic83" size="524288" crc="91a9a05d"/>
+		<rom name="5.ic26" size="131072" crc="17d5ba8a"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="sf2mdtf" cloneof="sf2ce" romof="sf2ce" sourcefile="capcom/d_cps1.cpp">
+		<comment>Bootleg</comment>
+		<description>Street Fighter II': Magic Delta Turbo (bootleg, set 7)</description>
+		<year>1993</year>
+		<manufacturer>bootleg</manufacturer>
+		<rom name="3.ic172" size="524288" crc="82d48ee0"/>
+		<rom name="1.ic171" size="524288" crc="9476bc44"/>
+		<rom name="4.ic176" size="131072" crc="1073b7b6"/>
+		<rom name="2.ic175" size="131072" crc="924c6ce2"/>
+		<rom name="7.ic90" size="524288" crc="896eaf48"/>
+		<rom name="13.ic89" size="524288" crc="305dd72a"/>
+		<rom name="10.ic88" size="524288" crc="ef3f5be8"/>
+		<rom name="16.ic87" size="524288" crc="e57f6db9"/>
+		<rom name="6.ic91" size="524288" crc="054cd5c4"/>
+		<rom name="12.ic92" size="524288" crc="87e069e8"/>
+		<rom name="9.ic93" size="524288" crc="818ca33d"/>
+		<rom name="15.ic94" size="524288" crc="5dfb44d1"/>
+		<rom name="8.ic86" size="524288" crc="b715dd25"/>
+		<rom name="14.ic85" size="524288" crc="f594acf0"/>
+		<rom name="11.ic84" size="524288" crc="c9473997"/>
+		<rom name="17.ic83" size="524288" crc="20b51bad"/>
+		<rom name="5.ic28" size="131072" crc="d5bee9cc"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="sf2mdtg" cloneof="sf2ce" romof="sf2ce" sourcefile="capcom/d_cps1.cpp">
+		<comment>Bootleg</comment>
+		<description>Street Fighter II': Magic Delta Turbo (bootleg, set 8)</description>
+		<year>1993</year>
+		<manufacturer>bootleg</manufacturer>
+		<rom name="u222-2i" size="262144" crc="e4170d16"/>
+		<rom name="u196-2i" size="262144" crc="2957f944"/>
+		<rom name="u222-2s" size="262144" crc="720cea3e"/>
+		<rom name="u196-2s" size="262144" crc="4b294cda"/>
+		<rom name="s92_21a.bin" merge="s92_21a.6f" size="524288" crc="925a7877"/>
+		<rom name="s92_01.bin" merge="s92-1m.3a" size="524288" crc="03b0d852"/>
+		<rom name="s92_02.bin" merge="s92-3m.5a" size="524288" crc="840289ec"/>
+		<rom name="s92_03.bin" merge="s92-2m.4a" size="524288" crc="cdb5f027"/>
+		<rom name="s92_04.bin" merge="s92-4m.6a" size="524288" crc="e2799472"/>
+		<rom name="s92_05.bin" merge="s92-5m.7a" size="524288" crc="ba8a2761"/>
+		<rom name="s92_06.bin" merge="s92-7m.9a" size="524288" crc="e584bfb5"/>
+		<rom name="s92_07.bin" merge="s92-6m.8a" size="524288" crc="21e3f87d"/>
+		<rom name="s92_08.bin" merge="s92-8m.10a" size="524288" crc="befc47df"/>
+		<rom name="s92_10.bin" merge="s92-10m.3c" size="524288" crc="960687d5"/>
+		<rom name="s92_11.bin" merge="s92-12m.5c" size="524288" crc="978ecd18"/>
+		<rom name="s92_12.bin" merge="s92-11m.4c" size="524288" crc="d6ec9a0a"/>
+		<rom name="s92_13.bin" merge="s92-13m.6c" size="524288" crc="ed2c67f6"/>
+		<rom name="s92_09.bin" merge="s92_09.11a" size="65536" crc="08f6b60e"/>
+		<rom name="s92_18.bin" size="131072" crc="597440ab"/>
+		<rom name="s92_19.bin" merge="s92_19.12c" size="131072" crc="beade53f"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -189670,14 +190631,14 @@
 	</game>
 	<game name="sfz2exj" cloneof="sfz2al" romof="sfz2al" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero 2 EX (Hack, Japan RC6)</description>
+		<description>Street Fighter Zero 2 EX (Hack, Japan RC7)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz2exj.03a" size="524288" crc="ad429e06"/>
-		<rom name="sz2exj.04a" size="524288" crc="e275e217"/>
+		<rom name="sz2exj.03a" size="524288" crc="fb6b0c56"/>
+		<rom name="sz2exj.04a" size="524288" crc="319c1c47"/>
 		<rom name="szaj.05a" size="524288" crc="c88ebf88"/>
 		<rom name="szaj.06a" size="524288" crc="35ed5b7a"/>
-		<rom name="sz2exj.07a" size="524288" crc="53fb9b75"/>
+		<rom name="sz2exj.07a" size="524288" crc="9c878c96"/>
 		<rom name="sz2exj.08a" size="524288" crc="7b7ef8d5"/>
 		<rom name="sz2exj.13m" size="4194304" crc="f6276b29"/>
 		<rom name="sz2exj.15m" size="4194304" crc="454a3881"/>
@@ -189920,23 +190881,23 @@
 	</game>
 	<game name="sfz3dup" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero 3 Double Upper (Hack, Japan RC4)</description>
+		<description>Street Fighter Zero 3 Double Upper (Hack, Japan RC5)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3dup.03c" size="524288" crc="281fb0f7"/>
-		<rom name="sz3dup.04c" size="524288" crc="b3831004"/>
-		<rom name="sz3max.05c" size="524288" crc="49e2fce9"/>
+		<rom name="sz3dup.03c" size="524288" crc="4443e8d1"/>
+		<rom name="sz3dup.04c" size="524288" crc="e562bf20"/>
+		<rom name="sz3max.05c" size="524288" crc="d3bcaac1"/>
 		<rom name="sz3up.06c" size="524288" crc="5d665555"/>
 		<rom name="sz3up.07c" size="524288" crc="1c11e502"/>
 		<rom name="sz3upj.08c" size="524288" crc="9cb37289"/>
-		<rom name="sz3dup.09c" size="524288" crc="5872a0b9"/>
-		<rom name="sz3dup.10b" size="524288" crc="2f77fd4f"/>
-		<rom name="sz3dup.prg" size="4194304" crc="da0d3f20"/>
-		<rom name="sz3dup.win" size="4194304" crc="d022de43"/>
-		<rom name="sz3dup.13m" size="4194304" crc="67a8f4ce"/>
-		<rom name="sz3dup.15m" size="4194304" crc="a0d73278"/>
-		<rom name="sz3dup.17m" size="4194304" crc="2c87427a"/>
-		<rom name="sz3dup.19m" size="4194304" crc="1b2c97ea"/>
+		<rom name="sz3dup.09c" size="524288" crc="3f597170"/>
+		<rom name="sz3dup.10b" size="524288" crc="0f2af522"/>
+		<rom name="sz3dup.prg" size="4194304" crc="191989a0"/>
+		<rom name="sz3dup.win" size="4194304" crc="c332a020"/>
+		<rom name="sz3dup.13m" size="4194304" crc="9d19634d"/>
+		<rom name="sz3dup.15m" size="4194304" crc="a2b99183"/>
+		<rom name="sz3dup.17m" size="4194304" crc="a3600ee5"/>
+		<rom name="sz3dup.19m" size="4194304" crc="f9879c5f"/>
 		<rom name="sz3upj.14m" size="4194304" crc="6847af51"/>
 		<rom name="sz3upj.16m" size="4194304" crc="30aebde8"/>
 		<rom name="sz3upj.18m" size="4194304" crc="4baa5f38"/>
@@ -189945,10 +190906,10 @@
 		<rom name="sz3dup.23m" size="4194304" crc="235c8109"/>
 		<rom name="sz3dup.25m" size="4194304" crc="977022db"/>
 		<rom name="sz3dup.27m" size="4194304" crc="95bb97e1"/>
-		<rom name="sz3dup.22m" size="4194304" crc="9da6b3ea"/>
-		<rom name="sz3dup.24m" size="4194304" crc="e6f80654"/>
-		<rom name="sz3dup.26m" size="4194304" crc="1329066b"/>
-		<rom name="sz3dup.28m" size="4194304" crc="52fc98f7"/>
+		<rom name="sz3dup.22m" size="4194304" crc="2a5cb689"/>
+		<rom name="sz3dup.24m" size="4194304" crc="7e853230"/>
+		<rom name="sz3dup.26m" size="4194304" crc="2cbfd02c"/>
+		<rom name="sz3dup.28m" size="4194304" crc="82e91a74"/>
 		<rom name="sz3max.01" size="131072" crc="96aaa9db"/>
 		<rom name="sz3up.02" size="131072" crc="fed1a62c"/>
 		<rom name="sz3max.z80" size="262144" crc="ede3db47"/>
@@ -190048,10 +191009,10 @@
 	</game>
 	<game name="sfz3rej" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero 3 Restoration (Hack, Japan RC8)</description>
+		<description>Street Fighter Zero 3 Restoration (Hack, Japan RC9)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3rej.03c" size="524288" crc="8fd34f02"/>
+		<rom name="sz3rej.03c" size="524288" crc="c452baa9"/>
 		<rom name="sz3rej.04c" size="524288" crc="44c06332"/>
 		<rom name="sz3.05c" merge="sz3.05c" size="524288" crc="57fd0a40"/>
 		<rom name="sz3.06c" merge="sz3.06c" size="524288" crc="f6305f8b"/>
@@ -190077,22 +191038,22 @@
 	</game>
 	<game name="sfz3up" cloneof="sfa3" romof="sfa3" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero 3 Upper (Hack, Japan RC7)</description>
+		<description>Street Fighter Zero 3 Upper (Hack, Japan RC8)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sz3upj.03c" size="524288" crc="a6389bd9"/>
-		<rom name="sz3upj.04c" size="524288" crc="3379caf7"/>
+		<rom name="sz3upj.03c" size="524288" crc="eb909e69"/>
+		<rom name="sz3upj.04c" size="524288" crc="74ebcfce"/>
 		<rom name="sz3up.05c" size="524288" crc="e88579d0"/>
 		<rom name="sz3up.06c" size="524288" crc="5d665555"/>
 		<rom name="sz3up.07c" size="524288" crc="1c11e502"/>
 		<rom name="sz3upj.08c" size="524288" crc="9cb37289"/>
-		<rom name="sz3upj.09c" size="524288" crc="faab6c16"/>
-		<rom name="sz3upj.10b" size="524288" crc="05739d80"/>
-		<rom name="sz3upj.prg" size="4194304" crc="6b0da07a"/>
-		<rom name="sz3upj.13m" size="4194304" crc="ed5e62fb"/>
-		<rom name="sz3upj.15m" size="4194304" crc="89251b96"/>
-		<rom name="sz3upj.17m" size="4194304" crc="8bb3e155"/>
-		<rom name="sz3upj.19m" size="4194304" crc="9361f582"/>
+		<rom name="sz3upj.09c" size="524288" crc="3e65ea39"/>
+		<rom name="sz3upj.10b" size="524288" crc="6d112c7e"/>
+		<rom name="sz3upj.prg" size="4194304" crc="1e9d4726"/>
+		<rom name="sz3upj.13m" size="4194304" crc="8a676d12"/>
+		<rom name="sz3upj.15m" size="4194304" crc="f7eae685"/>
+		<rom name="sz3upj.17m" size="4194304" crc="40351f5d"/>
+		<rom name="sz3upj.19m" size="4194304" crc="35ab4ca0"/>
 		<rom name="sz3upj.14m" size="4194304" crc="6847af51"/>
 		<rom name="sz3upj.16m" size="4194304" crc="30aebde8"/>
 		<rom name="sz3upj.18m" size="4194304" crc="4baa5f38"/>
@@ -190101,10 +191062,10 @@
 		<rom name="sz3upj.23m" size="4194304" crc="ddf07824"/>
 		<rom name="sz3upj.25m" size="4194304" crc="9b26e0e9"/>
 		<rom name="sz3upj.27m" size="4194304" crc="24bf2852"/>
-		<rom name="sz3upj.22m" size="4194304" crc="f55d1427"/>
-		<rom name="sz3upj.24m" size="4194304" crc="99bab603"/>
-		<rom name="sz3upj.26m" size="4194304" crc="aec99853"/>
-		<rom name="sz3upj.28m" size="4194304" crc="8fe87501"/>
+		<rom name="sz3upj.22m" size="4194304" crc="90d59d58"/>
+		<rom name="sz3upj.24m" size="4194304" crc="15183ebc"/>
+		<rom name="sz3upj.26m" size="4194304" crc="ed45aeb2"/>
+		<rom name="sz3upj.28m" size="4194304" crc="56a8c281"/>
 		<rom name="sz3up.01" size="131072" crc="4fee2b31"/>
 		<rom name="sz3up.02" size="131072" crc="fed1a62c"/>
 		<rom name="sz3up.z80" size="262144" crc="53c78b7b"/>
@@ -190146,13 +191107,13 @@
 	</game>
 	<game name="sfzexa" cloneof="sfa" romof="sfa" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero EX (Hack, Asia RC5)</description>
+		<description>Street Fighter Zero EX (Hack, Asia RC6)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfzexa.03c" size="524288" crc="892e3275"/>
+		<rom name="sfzexa.03c" size="524288" crc="61127730"/>
 		<rom name="sfzre.04b" size="524288" crc="8d9b2480"/>
 		<rom name="sfzre.05a" size="524288" crc="850f4a9e"/>
-		<rom name="sfzexa.06" size="524288" crc="dcc3e92f"/>
+		<rom name="sfzexa.06" size="524288" crc="049dd97f"/>
 		<rom name="sfzexa.14m" size="2097152" crc="c2bfe98d"/>
 		<rom name="sfzexa.16m" size="2097152" crc="8ddc870b"/>
 		<rom name="sfzexa.18m" size="2097152" crc="74628879"/>
@@ -190167,13 +191128,13 @@
 	</game>
 	<game name="sfzexj" cloneof="sfa" romof="sfa" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Street Fighter Zero EX (Hack, Japan RC5)</description>
+		<description>Street Fighter Zero EX (Hack, Japan RC6)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfzexj.03c" size="524288" crc="43765233"/>
+		<rom name="sfzexj.03c" size="524288" crc="feb4c046"/>
 		<rom name="sfzex.04b" size="524288" crc="8d9b2480"/>
 		<rom name="sfzrej.05a" size="524288" crc="fa9ceda6"/>
-		<rom name="sfzexj.06" size="524288" crc="e58ed63e"/>
+		<rom name="sfzexj.06" size="524288" crc="c2d922a3"/>
 		<rom name="sfzexj.14m" size="2097152" crc="b57cc34f"/>
 		<rom name="sfzexj.16m" size="2097152" crc="4ed21460"/>
 		<rom name="sfzexj.18m" size="2097152" crc="dddd8ebb"/>
@@ -196873,14 +197834,14 @@
 	</game>
 	<game name="ssf2xucj" cloneof="ssf2t" romof="ssf2t" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Super Street Fighter II EX: The Ultimate Championship (Hack, Japan RC16)</description>
+		<description>Super Street Fighter II EX: The Ultimate Championship (Hack, Japan RC17)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfxucj.03d" size="524288" crc="78fb0e53"/>
-		<rom name="sfxucj.04a" size="524288" crc="1c25e0ba"/>
+		<rom name="sfxucj.03d" size="524288" crc="ab2c7259"/>
+		<rom name="sfxucj.04a" size="524288" crc="98788878"/>
 		<rom name="sfxuc.05" size="524288" crc="477b0a5e"/>
-		<rom name="sfxucj.06b" size="524288" crc="c7875314"/>
-		<rom name="sfxucj.07a" size="524288" crc="a26ea41c"/>
+		<rom name="sfxucj.06b" size="524288" crc="2dcf69af"/>
+		<rom name="sfxucj.07a" size="524288" crc="09f9f27e"/>
 		<rom name="sfxuc.08" size="524288" crc="f7587a54"/>
 		<rom name="sfxucj.09" size="524288" crc="e06f41f4"/>
 		<rom name="sfxucj.13m" size="2097152" crc="5ee3c4c7"/>
@@ -196893,11 +197854,11 @@
 		<rom name="sfxucj.20m" size="1048576" crc="c1595c87"/>
 		<rom name="sfxuc.21m" size="1048576" crc="325b3cbe"/>
 		<rom name="sfxuc.23m" size="1048576" crc="28ef0016"/>
-		<rom name="sfxuc.25m" size="1048576" crc="cf4b60d7"/>
-		<rom name="sfxuc.27m" size="1048576" crc="194efa52"/>
-		<rom name="sfxucj.01" size="131072" crc="dfeb7a6d"/>
-		<rom name="sfxuc.02" size="131072" crc="0328f08c"/>
-		<rom name="sfxuc.11m" size="2097152" crc="e33ef750"/>
+		<rom name="sfxuc.25m" size="1048576" crc="506c177a"/>
+		<rom name="sfxuc.27m" size="1048576" crc="86698dff"/>
+		<rom name="sfxucj.01" size="131072" crc="a579f3a9"/>
+		<rom name="sfxuc.02" size="131072" crc="02cd863d"/>
+		<rom name="sfxuc.11m" size="2097152" crc="75b39290"/>
 		<rom name="sfx.12m" merge="sfx.12m" size="2097152" crc="a05e3aab"/>
 		<rom name="ssf2xj.key" size="20" crc="160d1424"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
@@ -196905,14 +197866,14 @@
 	</game>
 	<game name="ssf2tuc" cloneof="ssf2t" romof="ssf2t" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Super Street Fighter II EX: The Ultimate Championship (Hack, USA RC16)</description>
+		<description>Super Street Fighter II EX: The Ultimate Championship (Hack, USA RC17)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="sfxuc.03d" size="524288" crc="daed2584"/>
-		<rom name="sfxuc.04a" size="524288" crc="3542cb34"/>
+		<rom name="sfxuc.03d" size="524288" crc="edc97c13"/>
+		<rom name="sfxuc.04a" size="524288" crc="b11fa3f6"/>
 		<rom name="sfxuc.05" size="524288" crc="477b0a5e"/>
-		<rom name="sfxuc.06b" size="524288" crc="d82480c6"/>
-		<rom name="sfxuc.07a" size="524288" crc="214661b4"/>
+		<rom name="sfxuc.06b" size="524288" crc="326cba7d"/>
+		<rom name="sfxuc.07a" size="524288" crc="ffab195e"/>
 		<rom name="sfxuc.08" size="524288" crc="f7587a54"/>
 		<rom name="sfxuc.09" size="524288" crc="acf110a7"/>
 		<rom name="sfxuc.13m" size="2097152" crc="e4add659"/>
@@ -196925,11 +197886,11 @@
 		<rom name="sfxuc.20m" size="1048576" crc="2380f43c"/>
 		<rom name="sfxuc.21m" size="1048576" crc="325b3cbe"/>
 		<rom name="sfxuc.23m" size="1048576" crc="28ef0016"/>
-		<rom name="sfxuc.25m" size="1048576" crc="cf4b60d7"/>
-		<rom name="sfxuc.27m" size="1048576" crc="194efa52"/>
-		<rom name="sfxuc.01" size="131072" crc="f5b8c12c"/>
-		<rom name="sfxuc.02" size="131072" crc="0328f08c"/>
-		<rom name="sfxuc.11m" size="2097152" crc="e33ef750"/>
+		<rom name="sfxuc.25m" size="1048576" crc="506c177a"/>
+		<rom name="sfxuc.27m" size="1048576" crc="86698dff"/>
+		<rom name="sfxuc.01" size="131072" crc="8f2a48e8"/>
+		<rom name="sfxuc.02" size="131072" crc="02cd863d"/>
+		<rom name="sfxuc.11m" size="2097152" crc="75b39290"/>
 		<rom name="sfx.12m" merge="sfx.12m" size="2097152" crc="a05e3aab"/>
 		<rom name="ssf2xj.key" size="20" crc="160d1424"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
@@ -230671,17 +231632,17 @@
 	</game>
 	<game name="usf2j" cloneof="ssf2t" romof="ssf2t" sourcefile="capcom/d_cps2.cpp">
 		<comment>Bootleg</comment>
-		<description>Ultra Street Fighter II: The Final Challengers (Japan, Backport RC9)</description>
+		<description>Ultra Street Fighter II: The Final Challengers (Japan, Backport RC10)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="usfxj.03d" size="524288" crc="5f573653"/>
-		<rom name="usfxj.04a" size="524288" crc="ac47b1aa"/>
+		<rom name="usfxj.03d" size="524288" crc="ba5220bd"/>
+		<rom name="usfxj.04a" size="524288" crc="232ab2ce"/>
 		<rom name="sfxj.05" size="524288" crc="f4ff18f5"/>
 		<rom name="sfxj.06b" size="524288" crc="413477c2"/>
-		<rom name="usfxj.07a" size="524288" crc="906ac61c"/>
+		<rom name="usfxj.07a" size="524288" crc="ed289281"/>
 		<rom name="usfx.08" size="524288" crc="5859ada7"/>
 		<rom name="usfx.09" size="524288" crc="419f1593"/>
-		<rom name="usfxj.10" size="524288" crc="b8cde0b6"/>
+		<rom name="usfxj.10" size="524288" crc="2507420c"/>
 		<rom name="usfxj.13m" size="2097152" crc="503aaf69"/>
 		<rom name="usfxj.15m" size="2097152" crc="18411df5"/>
 		<rom name="usfxj.17m" size="2097152" crc="172e5175"/>
@@ -230692,35 +231653,35 @@
 		<rom name="usfx.20m" size="1048576" crc="d884f1f4"/>
 		<rom name="usfxj.21m" size="1048576" crc="000feaa0"/>
 		<rom name="usfxj.23m" size="1048576" crc="b7d45c8a"/>
-		<rom name="usfxj.25m" size="1048576" crc="e5f137a8"/>
-		<rom name="usfxj.27m" size="1048576" crc="73c7f518"/>
-		<rom name="usfxj.22m" size="4194304" crc="df4878c9"/>
-		<rom name="usfxj.24m" size="4194304" crc="e65785ab"/>
-		<rom name="usfxj.26m" size="4194304" crc="a6b1f2ff"/>
-		<rom name="usfxj.28m" size="4194304" crc="db0c8c47"/>
-		<rom name="usfxj.01" size="131072" crc="f22edf64"/>
-		<rom name="usfxj.02" size="131072" crc="b4e1e182"/>
-		<rom name="usfxj.11m" size="2097152" crc="12b4418e"/>
-		<rom name="usfxj.12m" size="2097152" crc="445a1c88"/>
-		<rom name="usfxj.q3" size="2097152" crc="b81b4e4f"/>
-		<rom name="usfxj.q4" size="2097152" crc="d834ec9d"/>
+		<rom name="usfxj.25m" size="1048576" crc="7ad64005"/>
+		<rom name="usfxj.27m" size="1048576" crc="ece082b5"/>
+		<rom name="usfxj.22m" size="4194304" crc="92366640"/>
+		<rom name="usfxj.24m" size="4194304" crc="19799231"/>
+		<rom name="usfxj.26m" size="4194304" crc="2b56ca8f"/>
+		<rom name="usfxj.28m" size="4194304" crc="80109dac"/>
+		<rom name="usfxj.01" size="131072" crc="1f87810e"/>
+		<rom name="usfxj.02" size="131072" crc="d8e295fd"/>
+		<rom name="usfxj.11m" size="2097152" crc="b976b389"/>
+		<rom name="usfxj.12m" size="2097152" crc="d08f67d3"/>
+		<rom name="usfxj.q3" size="2097152" crc="754bbe4f"/>
+		<rom name="usfxj.q4" size="2097152" crc="13c259b3"/>
 		<rom name="ssf2xj.key" size="20" crc="160d1424"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="usf2u" cloneof="ssf2t" romof="ssf2t" sourcefile="capcom/d_cps2.cpp">
 		<comment>Bootleg</comment>
-		<description>Ultra Street Fighter II: The Final Challengers (USA, Backport RC9)</description>
+		<description>Ultra Street Fighter II: The Final Challengers (USA, Backport RC10)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="usfx.03d" size="524288" crc="0484ebc0"/>
-		<rom name="usfx.04a" size="524288" crc="d3ea474f"/>
+		<rom name="usfx.03d" size="524288" crc="ee572685"/>
+		<rom name="usfx.04a" size="524288" crc="5c87442b"/>
 		<rom name="sfxj.05" size="524288" crc="f4ff18f5"/>
 		<rom name="sfxj.06b" size="524288" crc="413477c2"/>
-		<rom name="usfx.07a" size="524288" crc="931ab32b"/>
+		<rom name="usfx.07a" size="524288" crc="ee58e7b6"/>
 		<rom name="usfx.08" size="524288" crc="5859ada7"/>
 		<rom name="usfx.09" size="524288" crc="0f9231da"/>
-		<rom name="usfx.10" size="524288" crc="b519821c"/>
+		<rom name="usfx.10" size="524288" crc="ee180086"/>
 		<rom name="usfx.13m" size="2097152" crc="ea74bdf7"/>
 		<rom name="usfx.15m" size="2097152" crc="c22ade63"/>
 		<rom name="usfx.17m" size="2097152" crc="5742ad7c"/>
@@ -230731,18 +231692,18 @@
 		<rom name="usfx.20m" size="1048576" crc="07b445e9"/>
 		<rom name="usfx.21m" size="1048576" crc="35b3fc1c"/>
 		<rom name="usfx.23m" size="1048576" crc="b923ba85"/>
-		<rom name="usfx.25m" size="1048576" crc="c0b524f2"/>
-		<rom name="usfx.27m" size="1048576" crc="05276b2d"/>
-		<rom name="usfx.22m" size="4194304" crc="58250b69"/>
-		<rom name="usfx.24m" size="4194304" crc="485095f5"/>
-		<rom name="usfx.26m" size="4194304" crc="cbae458d"/>
-		<rom name="usfx.28m" size="4194304" crc="5627adb7"/>
-		<rom name="usfx.01" size="131072" crc="708508f9"/>
-		<rom name="usfx.02" size="131072" crc="98507e11"/>
-		<rom name="usfx.11m" size="2097152" crc="57d6a63d"/>
-		<rom name="usfx.12m" size="2097152" crc="b3bacd29"/>
-		<rom name="usfx.q3" size="2097152" crc="2a2c99d2"/>
-		<rom name="usfx.q4" size="2097152" crc="a4d5c052"/>
+		<rom name="usfx.25m" size="1048576" crc="5f92535f"/>
+		<rom name="usfx.27m" size="1048576" crc="9a001c80"/>
+		<rom name="usfx.22m" size="4194304" crc="155b15e0"/>
+		<rom name="usfx.24m" size="4194304" crc="b77e826f"/>
+		<rom name="usfx.26m" size="4194304" crc="46497dfd"/>
+		<rom name="usfx.28m" size="4194304" crc="0d3bbc5c"/>
+		<rom name="usfx.01" size="131072" crc="b1bfda42"/>
+		<rom name="usfx.02" size="131072" crc="07193ccd"/>
+		<rom name="usfx.11m" size="2097152" crc="41d36e5e"/>
+		<rom name="usfx.12m" size="2097152" crc="44b25f73"/>
+		<rom name="usfx.q3" size="2097152" crc="d67cfa0f"/>
+		<rom name="usfx.q4" size="2097152" crc="cda8ccba"/>
 		<rom name="ssf2xj.key" size="20" crc="160d1424"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -231756,60 +232717,60 @@
 	</game>
 	<game name="dstlkcexj" cloneof="vsav2" romof="vsav2" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Chronicle EX (Hack, Japan RC1)</description>
+		<description>Vampire Chronicle EX (Hack, Japan RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="dcexj.03" size="524288" crc="2094ba6f"/>
-		<rom name="dcexj.04" size="524288" crc="db658406"/>
+		<rom name="dcexj.03" size="524288" crc="7a6be374"/>
+		<rom name="dcexj.04" size="524288" crc="24296cdb"/>
 		<rom name="dcex.05" size="524288" crc="5fbed75f"/>
 		<rom name="dcex.06" size="524288" crc="253b76ef"/>
 		<rom name="vs2j.07" merge="vs2j.07" size="524288" crc="8f885809"/>
 		<rom name="dcexj.08" size="524288" crc="712cb746"/>
 		<rom name="vs2j.09" merge="vs2j.09" size="524288" crc="fac3c217"/>
-		<rom name="dcex.10" size="524288" crc="72a6633d"/>
-		<rom name="dcexj.prg" size="4194304" crc="94d3b122"/>
-		<rom name="dcexj.prg2" size="4194304" crc="d2404efc"/>
-		<rom name="dcexj.13m" size="4194304" crc="4a34d7eb"/>
-		<rom name="dcexj.15m" size="4194304" crc="af283590"/>
-		<rom name="dcexj.17m" size="4194304" crc="8d4c7967"/>
-		<rom name="dcexj.19m" size="4194304" crc="a910d1af"/>
+		<rom name="dcex.10" size="524288" crc="3cdaeb38"/>
+		<rom name="dcexj.prg" size="4194304" crc="99fcc336"/>
+		<rom name="dcexj.prg2" size="4194304" crc="b2db4bc8"/>
+		<rom name="dcexj.13m" size="4194304" crc="cde2f873"/>
+		<rom name="dcexj.15m" size="4194304" crc="a52f3cea"/>
+		<rom name="dcexj.17m" size="4194304" crc="c6a0a7ba"/>
+		<rom name="dcexj.19m" size="4194304" crc="cb5a0c0a"/>
 		<rom name="vs2.14m" merge="vs2.14m" size="4194304" crc="cd09bd63"/>
 		<rom name="vs2.16m" merge="vs2.16m" size="4194304" crc="e0182c15"/>
 		<rom name="vs2.18m" merge="vs2.18m" size="4194304" crc="778dc4f6"/>
 		<rom name="vs2.20m" merge="vs2.20m" size="4194304" crc="605d9d1d"/>
-		<rom name="dcex.21m" size="4194304" crc="7d31389e"/>
-		<rom name="dcex.23m" size="4194304" crc="1ff174db"/>
-		<rom name="dcex.25m" size="4194304" crc="ffe84eb4"/>
-		<rom name="dcex.27m" size="4194304" crc="805ac4c9"/>
-		<rom name="dcexj.22m" size="4194304" crc="8696b3fb"/>
-		<rom name="dcexj.24m" size="4194304" crc="6744ec27"/>
-		<rom name="dcexj.26m" size="4194304" crc="da77a04e"/>
-		<rom name="dcexj.28m" size="4194304" crc="400a8f87"/>
-		<rom name="dcex.01" size="131072" crc="3e720d8d"/>
-		<rom name="dcex.02" size="131072" crc="4d6c54ef"/>
-		<rom name="dcex.z80" size="262144" crc="9556da49"/>
+		<rom name="dcex.21m" size="4194304" crc="79c60eeb"/>
+		<rom name="dcex.23m" size="4194304" crc="b881ae8f"/>
+		<rom name="dcex.25m" size="4194304" crc="86239a83"/>
+		<rom name="dcex.27m" size="4194304" crc="6e3c0c09"/>
+		<rom name="dcexj.22m" size="4194304" crc="b1075ae9"/>
+		<rom name="dcexj.24m" size="4194304" crc="b17c7d16"/>
+		<rom name="dcexj.26m" size="4194304" crc="380f152e"/>
+		<rom name="dcexj.28m" size="4194304" crc="ed05926e"/>
+		<rom name="dcex.01" size="131072" crc="0210d14a"/>
+		<rom name="dcex.02" size="131072" crc="d5538518"/>
+		<rom name="dcex.z80" size="262144" crc="da599d57"/>
 		<rom name="dcex.z80b" size="524288" crc="0f966daa"/>
 		<rom name="vs2.11m" merge="vs2.11m" size="4194304" crc="d67e47b7"/>
 		<rom name="vs2.12m" merge="vs2.12m" size="4194304" crc="6d020a14"/>
-		<rom name="dcex.q3" size="8388608" crc="c86b11c6"/>
+		<rom name="dcex.q3" size="8388608" crc="dd1394a2"/>
 		<rom name="vsav2.key" merge="vsav2.key" size="20" crc="289028ce"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="vhunt2arj" cloneof="vhunt2" romof="vhunt2" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Hunter 2 Arrange (Hack, Japan RC6)</description>
+		<description>Vampire Hunter 2 Arrange (Hack, Japan RC7)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vh2arj.03a" size="524288" crc="8ba248c5"/>
-		<rom name="vh2arj.04a" size="524288" crc="1f354b44"/>
+		<rom name="vh2arj.03a" size="524288" crc="93c26472"/>
+		<rom name="vh2arj.04a" size="524288" crc="2ef5de82"/>
 		<rom name="vh2ar.05" size="524288" crc="87edf306"/>
 		<rom name="vh2ar.06" size="524288" crc="94118a84"/>
 		<rom name="vh2ar.07" size="524288" crc="a324ffeb"/>
 		<rom name="vh2arj.08" size="524288" crc="1c9f891b"/>
 		<rom name="vh2ar.09" size="524288" crc="f3159a3a"/>
-		<rom name="vh2ar.10" size="524288" crc="ecd2d939"/>
-		<rom name="vh2arj.prg" size="4194304" crc="b36a212c"/>
+		<rom name="vh2ar.10" size="524288" crc="4876ee9c"/>
+		<rom name="vh2arj.prg" size="4194304" crc="279eadb2"/>
 		<rom name="vh2arj.13m" size="4194304" crc="44d9ba5a"/>
 		<rom name="vh2arj.15m" size="4194304" crc="65e1ad49"/>
 		<rom name="vh2arj.17m" size="4194304" crc="83e4da46"/>
@@ -232031,10 +232992,10 @@
 	</game>
 	<game name="nwarrexj" cloneof="nwarr" romof="nwarr" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Hunter: Darkstalkers' Revenge EX (Hack, Japan RC1)</description>
+		<description>Vampire Hunter: Darkstalkers' Revenge EX (Hack, Japan RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vphexj.03f" size="524288" crc="dfe33ad6"/>
+		<rom name="vphexj.03f" size="524288" crc="8c6951cc"/>
 		<rom name="vphexj.04c" size="524288" crc="6c6ce49c"/>
 		<rom name="vphexj.05d" size="524288" crc="53fd4b31"/>
 		<rom name="vphj.06c" size="524288" crc="ac3bd3d5"/>
@@ -232062,7 +233023,7 @@
 	</game>
 	<game name="vsav2aru" cloneof="vsav2" romof="vsav2" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Savior 2 Arrange (Hack, English RC6)</description>
+		<description>Vampire Savior 2 Arrange (Hack, English RC7)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
 		<rom name="vs2aru.03" size="524288" crc="1a7bf990"/>
@@ -232072,8 +233033,8 @@
 		<rom name="vs2j.07" merge="vs2j.07" size="524288" crc="8f885809"/>
 		<rom name="vs2aru.08" size="524288" crc="44f0ac2a"/>
 		<rom name="vs2j.09" merge="vs2j.09" size="524288" crc="fac3c217"/>
-		<rom name="vs2ar.10" size="524288" crc="1e8a3df5"/>
-		<rom name="vs2aru.prg" size="4194304" crc="2677dc31"/>
+		<rom name="vs2ar.10" size="524288" crc="50f6b5f0"/>
+		<rom name="vs2aru.prg" size="4194304" crc="d5669927"/>
 		<rom name="vs2aru.13m" size="4194304" crc="9e21a76b"/>
 		<rom name="vs2aru.15m" size="4194304" crc="4b9cb90c"/>
 		<rom name="vs2aru.17m" size="4194304" crc="ff2cae80"/>
@@ -232101,7 +233062,7 @@
 	</game>
 	<game name="vsav2arj" cloneof="vsav2" romof="vsav2" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Savior 2 Arrange (Hack, Japan RC6)</description>
+		<description>Vampire Savior 2 Arrange (Hack, Japan RC7)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
 		<rom name="vs2arj.03" size="524288" crc="dac2f7a6"/>
@@ -232111,8 +233072,8 @@
 		<rom name="vs2j.07" merge="vs2j.07" size="524288" crc="8f885809"/>
 		<rom name="vs2arj.08" size="524288" crc="712cb746"/>
 		<rom name="vs2j.09" merge="vs2j.09" size="524288" crc="fac3c217"/>
-		<rom name="vs2ar.10" size="524288" crc="1e8a3df5"/>
-		<rom name="vs2arj.prg" size="4194304" crc="03db5a26"/>
+		<rom name="vs2ar.10" size="524288" crc="50f6b5f0"/>
+		<rom name="vs2arj.prg" size="4194304" crc="f0ca1f30"/>
 		<rom name="vs2arj.13m" size="4194304" crc="9991dcde"/>
 		<rom name="vs2arj.15m" size="4194304" crc="28f657f0"/>
 		<rom name="vs2arj.17m" size="4194304" crc="cfe6c822"/>
@@ -232226,7 +233187,7 @@
 	</game>
 	<game name="vsavaru" cloneof="vsav" romof="vsav" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Savior Arrange (Hack, English RC7)</description>
+		<description>Vampire Savior Arrange (Hack, English RC8)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
 		<rom name="vm3aru.03d" size="524288" crc="33aaf198"/>
@@ -232237,7 +233198,7 @@
 		<rom name="vm3j.08a" size="524288" crc="5773e5c9"/>
 		<rom name="vm3ar.09b" size="524288" crc="6428a025"/>
 		<rom name="vm3ar.10b" size="524288" crc="4a292380"/>
-		<rom name="vm3aru.prg" size="4194304" crc="e216e8fe"/>
+		<rom name="vm3aru.prg" size="4194304" crc="f0cd0c7f"/>
 		<rom name="vm3ar.13m" size="4194304" crc="a877a9ac"/>
 		<rom name="vm3ar.15m" size="4194304" crc="3ef0220f"/>
 		<rom name="vm3ar.17m" size="4194304" crc="350d3eac"/>
@@ -232262,7 +233223,7 @@
 	</game>
 	<game name="vsavarj" cloneof="vsav" romof="vsav" sourcefile="capcom/d_cps2_custom.cpp">
 		<comment>Hack</comment>
-		<description>Vampire Savior Arrange (Hack, Japan RC7)</description>
+		<description>Vampire Savior Arrange (Hack, Japan RC8)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
 		<rom name="vm3arj.03d" size="524288" crc="05a12c78"/>
@@ -232273,7 +233234,7 @@
 		<rom name="vm3j.08a" size="524288" crc="5773e5c9"/>
 		<rom name="vm3ar.09b" size="524288" crc="6428a025"/>
 		<rom name="vm3ar.10b" size="524288" crc="4a292380"/>
-		<rom name="vm3arj.prg" size="4194304" crc="a7ff20c0"/>
+		<rom name="vm3arj.prg" size="4194304" crc="b524c441"/>
 		<rom name="vm3ar.13m" size="4194304" crc="a877a9ac"/>
 		<rom name="vm3ar.15m" size="4194304" crc="3ef0220f"/>
 		<rom name="vm3ar.17m" size="4194304" crc="350d3eac"/>
@@ -232637,17 +233598,17 @@
 	</game>
 	<game name="dstlkexj" cloneof="dstlk" romof="dstlk" sourcefile="capcom/d_cps2.cpp">
 		<comment>Hack</comment>
-		<description>Vampire: The Night Warriors EX (Hack, Japan RC1)</description>
+		<description>Vampire: The Night Warriors EX (Hack, Japan RC2)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="vamexj.03a" size="524288" crc="390fc7b4"/>
-		<rom name="vamexj.04b" size="524288" crc="88689ec0"/>
+		<rom name="vamexj.03a" size="524288" crc="a5ca9907"/>
+		<rom name="vamexj.04b" size="524288" crc="cbaaf431"/>
 		<rom name="vamex.05a" size="524288" crc="45304bd3"/>
 		<rom name="vamex.06a" size="524288" crc="23afa78b"/>
 		<rom name="vamex.07a" size="524288" crc="cc6f6d00"/>
 		<rom name="vamj.08a" size="524288" crc="4b89f41f"/>
 		<rom name="vamexj.09a" size="524288" crc="188d6ef0"/>
-		<rom name="vamexj.10a" size="524288" crc="69246ff0"/>
+		<rom name="vamexj.10a" size="524288" crc="fe08a612"/>
 		<rom name="vamexj.13m" size="4194304" crc="58da88f7"/>
 		<rom name="vamexj.15m" size="4194304" crc="804baee1"/>
 		<rom name="vamexj.17m" size="4194304" crc="02c74fd2"/>
@@ -234217,6 +235178,48 @@
 		<rom name="hustler.5h" size="2048" crc="8e062177"/>
 		<rom name="hustler.clr" size="32" crc="aa1f7f5e"/>
 		<video type="raster" orientation="vertical" width="224" height="256" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="videopin" sourcefile="atari/d_videopin.cpp">
+		<description>Video Pinball (16 PROMs version)</description>
+		<year>1979</year>
+		<manufacturer>Atari</manufacturer>
+		<rom name="34242-01.e0" size="1024" crc="c6a83795"/>
+		<rom name="34237-01.k0" size="1024" crc="9b5ef087"/>
+		<rom name="34243-01.d0" size="1024" crc="dc87d023"/>
+		<rom name="34238-01.j0" size="1024" crc="280d9e67"/>
+		<rom name="34250-01.h1" size="1024" crc="26fdd5a3"/>
+		<rom name="34249-01.h1" size="1024" crc="923b3609"/>
+		<rom name="34244-01.c0" size="1024" crc="4c12a4b1"/>
+		<rom name="34240-01.h0" size="1024" crc="d487eff5"/>
+		<rom name="34252-01.e1" size="1024" crc="4858d87a"/>
+		<rom name="34247-01.k1" size="1024" crc="d3083368"/>
+		<rom name="34246-01.a0" size="1024" crc="39ff2d49"/>
+		<rom name="34239-01.h0" size="1024" crc="692de455"/>
+		<rom name="34251-01.f1" size="1024" crc="5d416efc"/>
+		<rom name="34248-01.j1" size="1024" crc="9f120e95"/>
+		<rom name="34245-01.b0" size="1024" crc="da02c194"/>
+		<rom name="34241-01.f0" size="1024" crc="5bfb83da"/>
+		<rom name="34259-01.d5" size="512" crc="6cd98c06"/>
+		<rom name="34258-01.c5" size="512" crc="91a5f117"/>
+		<rom name="34257-01.m1" size="32" crc="50245866"/>
+		<rom name="9402-01.h4" size="256" crc="b8094b4c"/>
+		<video type="raster" orientation="vertical" width="256" height="304" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="videopina" cloneof="videopin" romof="videopin" sourcefile="atari/d_videopin.cpp">
+		<description>Video Pinball (4 ROMs version)</description>
+		<year>1979</year>
+		<manufacturer>Atari</manufacturer>
+		<rom name="034253-01.m0" size="2048" crc="981b5986"/>
+		<rom name="034254-01.h2" size="2048" crc="c3eebf23"/>
+		<rom name="034255-01.j2" size="2048" crc="5565ae42"/>
+		<rom name="034256-01.k2" size="2048" crc="9f24428c"/>
+		<rom name="34259-01.d5" merge="34259-01.d5" size="512" crc="6cd98c06"/>
+		<rom name="34258-01.c5" merge="34258-01.c5" size="512" crc="91a5f117"/>
+		<rom name="34257-01.m1" merge="34257-01.m1" size="32" crc="50245866"/>
+		<rom name="9402-01.h4" merge="9402-01.h4" size="256" crc="b8094b4c"/>
+		<video type="raster" orientation="vertical" width="256" height="304" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
 	<game name="vpool" cloneof="hustler" romof="hustler" sourcefile="galaxian/d_galaxian.cpp">
@@ -242412,6 +243415,75 @@
 		<rom name="090-v1.v1" merge="090-v1.v1" size="2097152" crc="30cf2709"/>
 		<rom name="064-v2.v2" merge="064-v2.v2" size="2097152" crc="b6527edd"/>
 		<rom name="090-v3.v3" merge="090-v3.v3" size="2097152" crc="1908a7ce"/>
+		<rom name="sp-s3.sp1" merge="sp-s3.sp1" size="131072" crc="91b64be3"/>
+		<rom name="sp-s2.sp1" merge="sp-s2.sp1" size="131072" crc="9036d879"/>
+		<rom name="sp-s.sp1" merge="sp-s.sp1" size="131072" crc="c7f2fa45"/>
+		<rom name="sp-u2.sp1" merge="sp-u2.sp1" size="131072" crc="e72943de"/>
+		<rom name="sp1-u2" merge="sp1-u2" size="131072" crc="62f021f4"/>
+		<rom name="sp-e.sp1" merge="sp-e.sp1" size="131072" crc="2723a5b5"/>
+		<rom name="sp1-u4.bin" merge="sp1-u4.bin" size="131072" crc="1179a30f"/>
+		<rom name="sp1-u3.bin" merge="sp1-u3.bin" size="131072" crc="2025b7a2"/>
+		<rom name="vs-bios.rom" merge="vs-bios.rom" size="131072" crc="f0e8f27d"/>
+		<rom name="sp-j2.sp1" merge="sp-j2.sp1" size="131072" crc="acede59c"/>
+		<rom name="sp1.jipan.1024" merge="sp1.jipan.1024" size="131072" crc="9fb0abe4"/>
+		<rom name="sp-45.sp1" merge="sp-45.sp1" size="524288" crc="03cc9f6a"/>
+		<rom name="sp-j3.sp1" merge="sp-j3.sp1" size="524288" crc="486cb450"/>
+		<rom name="japan-j3.bin" merge="japan-j3.bin" size="131072" crc="dff6d41f"/>
+		<rom name="sp1-j3.bin" merge="sp1-j3.bin" size="131072" crc="fbc6d469"/>
+		<rom name="neo-po.bin" merge="neo-po.bin" size="131072" crc="16d0c132"/>
+		<rom name="neo-epo.bin" merge="neo-epo.bin" size="131072" crc="d27a71f1"/>
+		<rom name="neodebug.bin" merge="neodebug.bin" size="131072" crc="698ebb7d"/>
+		<rom name="sp-1v1_3db8c.bin" merge="sp-1v1_3db8c.bin" size="131072" crc="162f0ebe"/>
+		<rom name="uni-bios_4_0.rom" merge="uni-bios_4_0.rom" size="131072" crc="a7aab458"/>
+		<rom name="uni-bios_3_3.rom" merge="uni-bios_3_3.rom" size="131072" crc="24858466"/>
+		<rom name="uni-bios_3_2.rom" merge="uni-bios_3_2.rom" size="131072" crc="a4e8b9b3"/>
+		<rom name="uni-bios_3_1.rom" merge="uni-bios_3_1.rom" size="131072" crc="0c58093f"/>
+		<rom name="uni-bios_3_0.rom" merge="uni-bios_3_0.rom" size="131072" crc="a97c89a9"/>
+		<rom name="uni-bios_2_3.rom" merge="uni-bios_2_3.rom" size="131072" crc="27664eb5"/>
+		<rom name="uni-bios_2_3o.rom" merge="uni-bios_2_3o.rom" size="131072" crc="601720ae"/>
+		<rom name="uni-bios_2_2.rom" merge="uni-bios_2_2.rom" size="131072" crc="2d50996a"/>
+		<rom name="uni-bios_2_1.rom" merge="uni-bios_2_1.rom" size="131072" crc="8dabf76b"/>
+		<rom name="uni-bios_2_0.rom" merge="uni-bios_2_0.rom" size="131072" crc="0c12c2ad"/>
+		<rom name="uni-bios_1_3.rom" merge="uni-bios_1_3.rom" size="131072" crc="b24b44a0"/>
+		<rom name="uni-bios_1_2.rom" merge="uni-bios_1_2.rom" size="131072" crc="4fa698e9"/>
+		<rom name="uni-bios_1_2o.rom" merge="uni-bios_1_2o.rom" size="131072" crc="e19d3ce9"/>
+		<rom name="uni-bios_1_1.rom" merge="uni-bios_1_1.rom" size="131072" crc="5dda0d84"/>
+		<rom name="uni-bios_1_0.rom" merge="uni-bios_1_0.rom" size="131072" crc="0ce453a0"/>
+		<rom name="neopen.sp1" merge="neopen.sp1" size="131072" crc="cb915e76"/>
+		<rom name="sm1.sm1" merge="sm1.sm1" size="131072" crc="94416d67"/>
+		<rom name="sfix.sfix" merge="sfix.sfix" size="131072" crc="c2ea0cfd"/>
+		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="whpdm" cloneof="whp" romof="whp" sourcefile="neogeo/d_neogeo.cpp">
+		<comment>Hack</comment>
+		<description>World Heroes Perfect R Deathmatch (Hack, v261220)</description>
+		<year>2026</year>
+		<manufacturer>Nico034</manufacturer>
+		<rom name="whpr-p1.p1" size="2097152" crc="cdd0076b"/>
+		<rom name="whpr-p2.p2" size="6291456" crc="df972c94"/>
+		<rom name="whpr-s1.s1" size="131072" crc="4a2b507a"/>
+		<rom name="whpr-c1.c1" merge="090-c1.c1" size="4194304" crc="cd30ed9b"/>
+		<rom name="whpr-c2.c2" merge="090-c2.c2" size="4194304" crc="10eed5ee"/>
+		<rom name="whpr-c3.c3" size="4194304" crc="ca904981"/>
+		<rom name="whpr-c4.c4" size="4194304" crc="6da748d9"/>
+		<rom name="whpr-c5.c5" size="4194304" crc="b009bbbf"/>
+		<rom name="whpr-c6.c6" size="4194304" crc="1fb8f781"/>
+		<rom name="whpr-c7.c7" size="4194304" crc="26749767"/>
+		<rom name="whpr-c8.c8" size="4194304" crc="4dc96b24"/>
+		<rom name="whpr-c9.c9" size="4194304" crc="88e6c759"/>
+		<rom name="whpr-c10.c10" size="4194304" crc="d463be19"/>
+		<rom name="whpr-c11.c11" size="4194304" crc="438ff3bd"/>
+		<rom name="whpr-c12.c12" size="4194304" crc="e69bf203"/>
+		<rom name="whpr-c13.c13" size="4194304" crc="1147406a"/>
+		<rom name="whpr-c14.c14" size="4194304" crc="1147406a"/>
+		<rom name="whpr-c15.c15" size="4194304" crc="1147406a"/>
+		<rom name="whpr-c16.c16" size="4194304" crc="1147406a"/>
+		<rom name="whpr-m1.m1" size="262144" crc="381336d8"/>
+		<rom name="whpr-v1.v1" merge="090-v1.v1" size="2097152" crc="30cf2709"/>
+		<rom name="whpr-v2.v2" merge="064-v2.v2" size="2097152" crc="b6527edd"/>
+		<rom name="whpr-v3.v3" merge="090-v3.v3" size="2097152" crc="1908a7ce"/>
+		<rom name="whpr-v4.v4" size="2097152" crc="c3492a4a"/>
 		<rom name="sp-s3.sp1" merge="sp-s3.sp1" size="131072" crc="91b64be3"/>
 		<rom name="sp-s2.sp1" merge="sp-s2.sp1" size="131072" crc="9036d879"/>
 		<rom name="sp-s.sp1" merge="sp-s.sp1" size="131072" crc="c7f2fa45"/>
