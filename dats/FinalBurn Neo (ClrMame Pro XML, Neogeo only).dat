@@ -23478,10 +23478,10 @@
 	</game>
 	<game name="samsh5p" cloneof="samsh5sp" romof="samsh5sp" sourcefile="neogeo/d_neogeo.cpp">
 		<comment>Hack</comment>
-		<description>Samurai Shodown V Perfect / Samurai Spirits Zero Perfect (Hack RC3b, Uncensored)</description>
+		<description>Samurai Shodown V Perfect / Samurai Spirits Zero Perfect (Hack RC4, Uncensored)</description>
 		<year>2026</year>
 		<manufacturer>PaBLoNeKeN</manufacturer>
-		<rom name="samsh5p-p1.p1" size="4194304" crc="4d95ad9e"/>
+		<rom name="samsh5p-p1.p1" size="4194304" crc="37ad6b43"/>
 		<rom name="samsh5p-p2.p2" size="4194304" crc="b9c1203d"/>
 		<rom name="samsh5p-s1.s1" size="131072" crc="5a11ae50"/>
 		<rom name="samsh5p-c1.c1" size="8388608" crc="82d1e54f"/>
@@ -39256,10 +39256,10 @@
 	</game>
 	<game name="whpdm" cloneof="whp" romof="whp" sourcefile="neogeo/d_neogeo.cpp">
 		<comment>Hack</comment>
-		<description>World Heroes Perfect R Deathmatch (Hack, v261220)</description>
+		<description>World Heroes Perfect R Deathmatch (Hack, v261228)</description>
 		<year>2026</year>
 		<manufacturer>Nico034</manufacturer>
-		<rom name="whpr-p1.p1" size="2097152" crc="cdd0076b"/>
+		<rom name="whpr-p1.p1" size="2097152" crc="aaf8adcf"/>
 		<rom name="whpr-p2.p2" size="6291456" crc="df972c94"/>
 		<rom name="whpr-s1.s1" size="131072" crc="4a2b507a"/>
 		<rom name="whpr-c1.c1" merge="090-c1.c1" size="4194304" crc="cd30ed9b"/>
@@ -39278,7 +39278,7 @@
 		<rom name="whpr-c14.c14" size="4194304" crc="1147406a"/>
 		<rom name="whpr-c15.c15" size="4194304" crc="1147406a"/>
 		<rom name="whpr-c16.c16" size="4194304" crc="1147406a"/>
-		<rom name="whpr-m1.m1" size="262144" crc="381336d8"/>
+		<rom name="whpr-m1.m1" size="262144" crc="13127a54"/>
 		<rom name="whpr-v1.v1" merge="090-v1.v1" size="2097152" crc="30cf2709"/>
 		<rom name="whpr-v2.v2" merge="064-v2.v2" size="2097152" crc="b6527edd"/>
 		<rom name="whpr-v3.v3" merge="090-v3.v3" size="2097152" crc="1908a7ce"/>

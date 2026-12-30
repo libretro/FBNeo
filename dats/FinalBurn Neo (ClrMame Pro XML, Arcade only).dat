@@ -17951,6 +17951,18 @@
 		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="bbonk" sourcefile="pre90s/d_lazercmd.cpp">
+		<description>Bigfoot Bonkers</description>
+		<year>1976</year>
+		<manufacturer>Meadows Games, Inc.</manufacturer>
+		<rom name="bbonk.e5" size="1024" crc="d032baa0"/>
+		<rom name="bbonk.f5" size="1024" crc="748e8c7f"/>
+		<rom name="bbonk.e6" size="1024" crc="71df0e25"/>
+		<rom name="bbonk.f6" size="1024" crc="5ce183ed"/>
+		<rom name="bbonk.b8" size="512" crc="5ac34260"/>
+		<video type="raster" orientation="horizontal" width="256" height="230" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="bikkuric" sourcefile="konami/d_timeplt.cpp">
 		<description>Bikkuri Card (Japan)</description>
 		<year>1987</year>
@@ -29995,6 +30007,56 @@
 		<rom name="pingpong.5h" size="256" crc="8456046a"/>
 		<rom name="pingpong.11j" size="256" crc="09d96b08"/>
 		<video type="raster" orientation="horizontal" width="256" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="catnmousa" cloneof="catnmous" romof="catnmous" sourcefile="pre90s/d_laserbat.cpp">
+		<description>Cat and Mouse (type 01 program)</description>
+		<year>1982</year>
+		<manufacturer>Zaccaria</manufacturer>
+		<rom name="cat_n_mouse_type_01_mem_n_1.7c" size="2048" crc="0bf9fc06"/>
+		<rom name="cat_n_mouse_type_01_mem_n_2.6c" size="2048" crc="b0e140a0"/>
+		<rom name="cat_n_mouse_type_01_mem_n_3.5c" size="2048" crc="7bbc0fe5"/>
+		<rom name="cat_n_mouse_type_01_mem_n_4.3c" size="2048" crc="0350531d"/>
+		<rom name="cat_n_mouse_type_01_mem_n_5.2c" size="2048" crc="4a26e963"/>
+		<rom name="cat_n_mouse_type_01_mem_n_6.7b" size="2048" crc="d8d6a029"/>
+		<rom name="cat_n_mouse_type_01_mem_n_7.6b" size="2048" crc="ccc871d9"/>
+		<rom name="cat_n_mouse_type_01_mem_n_8.5b" size="2048" crc="23783b84"/>
+		<rom name="cat_n_mouse_type_01_mem_n_9.3b" size="2048" crc="e99fce4b"/>
+		<rom name="cat_n_mouse_type_01_mem_n_10.2b" size="4096" crc="807b7109"/>
+		<rom name="cat_n_mouse_type_01_mem_n_8g.8g" merge="cat_n_mouse_type_01_mem_n_8g.8g" size="2048" crc="2b180d4a"/>
+		<rom name="cat_n_mouse_type_01_mem_n_10g.10g" merge="cat_n_mouse_type_01_mem_n_10g.10g" size="2048" crc="e5259f9b"/>
+		<rom name="cat_n_mouse_type_01_mem_n_11g.11g" merge="cat_n_mouse_type_01_mem_n_11g.11g" size="2048" crc="2999f378"/>
+		<rom name="cat_n_mouse_type_01_mem_n_14l.14l" merge="cat_n_mouse_type_01_mem_n_14l.14l" size="4096" crc="83502383"/>
+		<rom name="cnm_82s100.10m" merge="82s100.10m" size="245" crc="6b724cdb"/>
+		<rom name="cat_n_mouse_sound_01_mem_n_1f.1f" merge="cat_n_mouse_sound_01_mem_n_1f.1f" size="4096" crc="473c44de"/>
+		<rom name="cat_n_mouse_sound_01_mem_n_1d.1d" merge="cat_n_mouse_sound_01_mem_n_1d.1d" size="4096" crc="f65cb9d0"/>
+		<rom name="cat_n_mouse_sound_01_mem_n_1e.1e" merge="cat_n_mouse_sound_01_mem_n_1e.1e" size="4096" crc="1bd90c93"/>
+		<video type="raster" orientation="vertical" width="247" height="246" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="catnmous" sourcefile="pre90s/d_laserbat.cpp">
+		<description>Cat and Mouse (type 02 program)</description>
+		<year>1982</year>
+		<manufacturer>Zaccaria</manufacturer>
+		<rom name="cat_n_mouse_type_02_mem_n_1.7c" size="2048" crc="d26ec566"/>
+		<rom name="cat_n_mouse_type_02_mem_n_2.6c" size="2048" crc="02a7e36c"/>
+		<rom name="cat_n_mouse_type_02_mem_n_3.5c" size="2048" crc="ee9f90ee"/>
+		<rom name="cat_n_mouse_type_02_mem_n_4.3c" size="2048" crc="71b97af9"/>
+		<rom name="cat_n_mouse_type_02_mem_n_5.2c" size="2048" crc="887a1da2"/>
+		<rom name="cat_n_mouse_type_02_mem_n_6.7b" size="2048" crc="22e045e9"/>
+		<rom name="cat_n_mouse_type_02_mem_n_7.6b" size="2048" crc="af330ad2"/>
+		<rom name="cat_n_mouse_type_02_mem_n_8.5b" size="2048" crc="c7d38401"/>
+		<rom name="cat_n_mouse_type_02_mem_n_9.3b" size="2048" crc="c4a33f20"/>
+		<rom name="cat_n_mouse_type_02_mem_n_10-11.2b" size="4096" crc="3f7d4b89"/>
+		<rom name="cat_n_mouse_type_01_mem_n_8g.8g" size="2048" crc="2b180d4a"/>
+		<rom name="cat_n_mouse_type_01_mem_n_10g.10g" size="2048" crc="e5259f9b"/>
+		<rom name="cat_n_mouse_type_01_mem_n_11g.11g" size="2048" crc="2999f378"/>
+		<rom name="cat_n_mouse_type_01_mem_n_14l.14l" size="4096" crc="83502383"/>
+		<rom name="82s100.10m" size="245" crc="6b724cdb"/>
+		<rom name="cat_n_mouse_sound_01_mem_n_1f.1f" size="4096" crc="473c44de"/>
+		<rom name="cat_n_mouse_sound_01_mem_n_1d.1d" size="4096" crc="f65cb9d0"/>
+		<rom name="cat_n_mouse_sound_01_mem_n_1e.1e" size="4096" crc="1bd90c93"/>
+		<video type="raster" orientation="vertical" width="247" height="246" aspectx="3" aspecty="4"/>
 		<driver status="good"/>
 	</game>
 	<game name="catacomb" sourcefile="galaxian/d_galaxian.cpp">
@@ -98550,6 +98612,28 @@
 		<video type="raster" orientation="horizontal" width="368" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="laserbat" sourcefile="pre90s/d_laserbat.cpp">
+		<description>Laser Battle</description>
+		<year>1981</year>
+		<manufacturer>Zaccaria</manufacturer>
+		<rom name="lb02.7c" size="2048" crc="23a257cd"/>
+		<rom name="lb02.6c" size="2048" crc="d1d6a67a"/>
+		<rom name="lb02.5c" size="2048" crc="8116f1d3"/>
+		<rom name="lb02.3c" size="2048" crc="443ef61e"/>
+		<rom name="lb02.2c" size="2048" crc="0cb8f5f1"/>
+		<rom name="lb02.7b" size="2048" crc="bdc769d1"/>
+		<rom name="lb02.6b" size="2048" crc="2103646f"/>
+		<rom name="lb02.5b" size="2048" crc="3f8c4246"/>
+		<rom name="lb02.3b" size="2048" crc="3e557d52"/>
+		<rom name="lb02.2b" size="2048" crc="39000248"/>
+		<rom name="lb02.8g" size="2048" crc="4bb9f452"/>
+		<rom name="lb02.10g" size="2048" crc="5fec6517"/>
+		<rom name="lb02.11g" size="2048" crc="ceaf00a4"/>
+		<rom name="lb02.14l" size="2048" crc="d29962d1"/>
+		<rom name="82s100_prom" size="245" crc="c3eb562a"/>
+		<video type="raster" orientation="horizontal" width="246" height="247" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="lghostj" cloneof="lghost" romof="lghost" sourcefile="sega/d_sys18.cpp">
 		<description>Laser Ghost (Japan) (FD1094 317-0164)</description>
 		<year>1990</year>
@@ -99457,6 +99541,42 @@
 		<rom name="epr-12060.ic13" size="131072" crc="7ed382b3"/>
 		<rom name="317-0083.key" size="8192" crc="dca0b9cc"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="lazarian" cloneof="laserbat" romof="laserbat" sourcefile="pre90s/d_laserbat.cpp">
+		<description>Lazarian</description>
+		<year>1981</year>
+		<manufacturer>Zaccaria (Bally Midway license)</manufacturer>
+		<rom name="laz.7c" size="2048" crc="a2454cf2"/>
+		<rom name="laz.6c" size="2048" crc="23ee6013"/>
+		<rom name="laz.5c" size="2048" crc="4234a2ed"/>
+		<rom name="laz.3c" size="2048" crc="e901a636"/>
+		<rom name="laz.2c" size="2048" crc="657ed7c2"/>
+		<rom name="laz.7b" size="2048" crc="43135808"/>
+		<rom name="laz.6b" size="2048" crc="95701e50"/>
+		<rom name="laz.5b" size="2048" crc="685842ba"/>
+		<rom name="laz.3b" size="2048" crc="9ddbe048"/>
+		<rom name="laz10-62.2b" size="4096" crc="4ad9f7af"/>
+		<rom name="laz.8g" size="2048" crc="3cf76c01"/>
+		<rom name="laz.10g" size="2048" crc="256ae65d"/>
+		<rom name="laz.11g" size="2048" crc="fec8266a"/>
+		<rom name="laz.14l" merge="lb02.14l" size="2048" crc="d29962d1"/>
+		<rom name="lz82s100.10m" merge="82s100_prom" size="245" crc="c3eb562a"/>
+		<video type="raster" orientation="horizontal" width="246" height="247" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="lazercmd" sourcefile="pre90s/d_lazercmd.cpp">
+		<description>Lazer Command</description>
+		<year>1976</year>
+		<manufacturer>Meadows Games, Inc.</manufacturer>
+		<rom name="lc.e5" size="1024" crc="56dc7a40"/>
+		<rom name="lc.f5" size="1024" crc="fc5b38a4"/>
+		<rom name="lc.e6" size="1024" crc="b1ef0aa2"/>
+		<rom name="lc.f6" size="1024" crc="26eaee21"/>
+		<rom name="lc.e7" size="1024" crc="8e6ffc97"/>
+		<rom name="lc.f7" size="1024" crc="9ec3534d"/>
+		<rom name="lc.b8" size="512" crc="6d708edd"/>
+		<video type="raster" orientation="horizontal" width="256" height="230" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="lazybug" sourcefile="pre90s/d_pacman.cpp">
@@ -108638,6 +108758,35 @@
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="mvscre" cloneof="mvsc" romof="mvsc" sourcefile="capcom/d_cps2.cpp">
+		<comment>Hack</comment>
+		<description>Marvel Vs. Capcom: Clash of Super Heroes Restoration (Hack, USA RC1)</description>
+		<year>2026</year>
+		<manufacturer>Strygo</manufacturer>
+		<rom name="mvcre.03a" size="524288" crc="52a40b8d"/>
+		<rom name="mvcre.04a" size="524288" crc="c08f799d"/>
+		<rom name="mvc.05a" merge="mvc.05a" size="524288" crc="2d8c8e86"/>
+		<rom name="mvc.06a" merge="mvc.06a" size="524288" crc="8528e1f5"/>
+		<rom name="mvc.07" merge="mvc.07" size="524288" crc="c3baa32b"/>
+		<rom name="mvc.08" merge="mvc.08" size="524288" crc="bc002fcd"/>
+		<rom name="mvc.09" merge="mvc.09" size="524288" crc="c67b26df"/>
+		<rom name="mvcre.10" size="524288" crc="d998c5f0"/>
+		<rom name="mvcre.13m" size="4194304" crc="9aa7df22"/>
+		<rom name="mvcre.15m" size="4194304" crc="2d55e4d7"/>
+		<rom name="mvcre.17m" size="4194304" crc="1b13ab24"/>
+		<rom name="mvcre.19m" size="4194304" crc="5e341b08"/>
+		<rom name="mvc.14m" merge="mvc.14m" size="4194304" crc="7f1df4e4"/>
+		<rom name="mvc.16m" merge="mvc.16m" size="4194304" crc="90bd3203"/>
+		<rom name="mvc.18m" merge="mvc.18m" size="4194304" crc="67aaf727"/>
+		<rom name="mvc.20m" merge="mvc.20m" size="4194304" crc="8b0bade8"/>
+		<rom name="mvc.01" merge="mvc.01" size="131072" crc="41629e95"/>
+		<rom name="mvc.02" merge="mvc.02" size="131072" crc="963abf6b"/>
+		<rom name="mvc.11m" merge="mvc.11m" size="4194304" crc="850fe663"/>
+		<rom name="mvc.12m" merge="mvc.12m" size="4194304" crc="7ccb1896"/>
+		<rom name="mvscj.key" size="20" crc="9dedbcaf"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="marvins" sourcefile="pre90s/d_snk.cpp">
 		<description>Marvin's Maze</description>
 		<year>1983</year>
@@ -109316,6 +109465,24 @@
 		<rom name="bp943a-4.u64" size="524288" crc="3fc7f29a"/>
 		<rom name="mazinger_world.nv" size="128" crc="4f6225c6"/>
 		<video type="raster" orientation="vertical" width="240" height="384" aspectx="3" aspecty="4"/>
+		<driver status="good"/>
+	</game>
+	<game name="medlanes" sourcefile="pre90s/d_lazercmd.cpp">
+		<description>Meadows Lanes</description>
+		<year>1977</year>
+		<manufacturer>Meadows Games, Inc.</manufacturer>
+		<rom name="medlanes.2a" size="1024" crc="9c77566a"/>
+		<rom name="medlanes.3a" size="1024" crc="22bc56a6"/>
+		<rom name="medlanes.2b" size="1024" crc="7841b1a9"/>
+		<rom name="medlanes.3b" size="1024" crc="6616dbef"/>
+		<rom name="medlanes.2c" size="1024" crc="a359b5b8"/>
+		<rom name="medlanes.3c" size="1024" crc="b3db0f3d"/>
+		<rom name="medlanes.1a" size="1024" crc="0d57c596"/>
+		<rom name="medlanes.4a" size="1024" crc="30d495e9"/>
+		<rom name="medlanes.1b" size="1024" crc="1d451630"/>
+		<rom name="medlanes.4b" size="1024" crc="a4abb5db"/>
+		<rom name="medlanes.8b" size="512" crc="44e5de8f"/>
+		<video type="raster" orientation="horizontal" width="256" height="230" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="mechattj" cloneof="mechatt" romof="mechatt" sourcefile="pre90s/d_bbusters.cpp">
@@ -121677,51 +121844,51 @@
 	</game>
 	<game name="mk3trlgy" cloneof="umk3" romof="umk3" sourcefile="midway/d_wunit.cpp">
 		<comment>Hack</comment>
-		<description>Mortal Kombat Trilogy (Hack, Backport RC2)</description>
+		<description>Mortal Kombat Trilogy (Hack, Backport RC3)</description>
 		<year>2026</year>
 		<manufacturer>Strygo</manufacturer>
-		<rom name="mk3trlgy.u54" size="1048576" crc="b4af27b0"/>
-		<rom name="mk3trlgy.u63" size="1048576" crc="f8bc5fda"/>
-		<rom name="l2.0_mortal_kombat_3_u2_ultimate.u2" size="1048576" crc="4bcc5351"/>
+		<rom name="mk3trlgy.u54" size="1048576" crc="aecbbf21"/>
+		<rom name="mk3trlgy.u63" size="1048576" crc="51dcecee"/>
+		<rom name="l2.0_mortal_kombat_3_u2_ultimate.u2" size="1048576" crc="cdc89acc"/>
 		<rom name="l1_mortal_kombat_3_u3_music_spch.u3" merge="l1_mortal_kombat_3_u3_music_spch.u3" size="1048576" crc="856fe411"/>
 		<rom name="l1_mortal_kombat_3_u4_music_spch.u4" merge="l1_mortal_kombat_3_u4_music_spch.u4" size="1048576" crc="428a406f"/>
 		<rom name="l1_mortal_kombat_3_u5_music_spch.u5" merge="l1_mortal_kombat_3_u5_music_spch.u5" size="1048576" crc="3b98a09f"/>
-		<rom name="mk3trlgy.u6" size="1048576" crc="74450131"/>
-		<rom name="mk3trlgy.u7" size="1048576" crc="4636f7e8"/>
+		<rom name="mk3trlgy.u6" size="1048576" crc="18d87e97"/>
+		<rom name="mk3trlgy.u7" size="1048576" crc="427e7e70"/>
 		<rom name="mk3trlgy.u8" size="1048576" crc="b2df249d"/>
 		<rom name="mk3trlgy.u9" size="1048576" crc="956bac74"/>
-		<rom name="l1_mortal_kombat_3_u133_game_rom.u133" merge="l1_mortal_kombat_3_u133_game_rom.u133" size="1048576" crc="79b94667"/>
-		<rom name="l1_mortal_kombat_3_u132_game_rom.u132" merge="l1_mortal_kombat_3_u132_game_rom.u132" size="1048576" crc="13e95228"/>
-		<rom name="l1_mortal_kombat_3_u131_game_rom.u131" merge="l1_mortal_kombat_3_u131_game_rom.u131" size="1048576" crc="41001e30"/>
-		<rom name="l1_mortal_kombat_3_u130_game_rom.u130" merge="l1_mortal_kombat_3_u130_game_rom.u130" size="1048576" crc="49379dd7"/>
-		<rom name="l1_mortal_kombat_3_u129_game_rom.u129" merge="l1_mortal_kombat_3_u129_game_rom.u129" size="1048576" crc="a8b41803"/>
-		<rom name="l1_mortal_kombat_3_u128_game_rom.u128" merge="l1_mortal_kombat_3_u128_game_rom.u128" size="1048576" crc="b410d72f"/>
-		<rom name="l1_mortal_kombat_3_u127_game_rom.u127" merge="l1_mortal_kombat_3_u127_game_rom.u127" size="1048576" crc="bd985be7"/>
-		<rom name="l1_mortal_kombat_3_u126_game_rom.u126" merge="l1_mortal_kombat_3_u126_game_rom.u126" size="1048576" crc="e7c32cf4"/>
-		<rom name="l1_mortal_kombat_3_u125_game_rom.u125" merge="l1_mortal_kombat_3_u125_game_rom.u125" size="1048576" crc="9a52227e"/>
-		<rom name="l1_mortal_kombat_3_u124_game_rom.u124" merge="l1_mortal_kombat_3_u124_game_rom.u124" size="1048576" crc="5c750ebc"/>
-		<rom name="l1_mortal_kombat_3_u123_game_rom.u123" merge="l1_mortal_kombat_3_u123_game_rom.u123" size="1048576" crc="f0ab88a8"/>
-		<rom name="l1_mortal_kombat_3_u122_game_rom.u122" merge="l1_mortal_kombat_3_u122_game_rom.u122" size="1048576" crc="9b87cdac"/>
-		<rom name="umk-u121.bin" merge="umk-u121.bin" size="1048576" crc="cc4b95db"/>
-		<rom name="umk-u120.bin" merge="umk-u120.bin" size="1048576" crc="1c8144cd"/>
-		<rom name="umk-u119.bin" merge="umk-u119.bin" size="1048576" crc="5f10c543"/>
-		<rom name="umk-u118.bin" merge="umk-u118.bin" size="1048576" crc="de0c4488"/>
-		<rom name="umk-u113.bin" merge="umk-u113.bin" size="1048576" crc="99d74a1e"/>
-		<rom name="umk-u112.bin" merge="umk-u112.bin" size="1048576" crc="b5a46488"/>
-		<rom name="umk-u111.bin" merge="umk-u111.bin" size="1048576" crc="a87523c8"/>
-		<rom name="umk-u110.bin" merge="umk-u110.bin" size="1048576" crc="0038f205"/>
-		<rom name="mk3trlgy.u109" size="1048576" crc="cba21901"/>
-		<rom name="mk3trlgy.u108" size="1048576" crc="3865b501"/>
-		<rom name="mk3trlgy.u107" size="1048576" crc="ce026271"/>
-		<rom name="mk3trlgy.u106" size="1048576" crc="61b0e9da"/>
-		<rom name="mk3trlgy.u105" size="1048576" crc="bd7b9467"/>
-		<rom name="mk3trlgy.u104" size="1048576" crc="5160673f"/>
-		<rom name="mk3trlgy.u103" size="1048576" crc="16b519a5"/>
-		<rom name="mk3trlgy.u102" size="1048576" crc="389e6c48"/>
-		<rom name="mk3trlgy.u117" size="1048576" crc="685f439b"/>
-		<rom name="mk3trlgy.u116" size="1048576" crc="c01ad967"/>
-		<rom name="mk3trlgy.u115" size="1048576" crc="690c7ee9"/>
-		<rom name="mk3trlgy.u114" size="1048576" crc="03833589"/>
+		<rom name="l1_mortal_kombat_3_u133_game_rom.u133" size="1048576" crc="4ce4d39e"/>
+		<rom name="l1_mortal_kombat_3_u132_game_rom.u132" size="1048576" crc="70b1fce2"/>
+		<rom name="l1_mortal_kombat_3_u131_game_rom.u131" size="1048576" crc="a284d274"/>
+		<rom name="l1_mortal_kombat_3_u130_game_rom.u130" size="1048576" crc="2da68381"/>
+		<rom name="l1_mortal_kombat_3_u129_game_rom.u129" size="1048576" crc="00546553"/>
+		<rom name="l1_mortal_kombat_3_u128_game_rom.u128" size="1048576" crc="f72ad73f"/>
+		<rom name="l1_mortal_kombat_3_u127_game_rom.u127" size="1048576" crc="eed980b1"/>
+		<rom name="l1_mortal_kombat_3_u126_game_rom.u126" size="1048576" crc="dbadcb4d"/>
+		<rom name="l1_mortal_kombat_3_u125_game_rom.u125" size="1048576" crc="caf34a60"/>
+		<rom name="l1_mortal_kombat_3_u124_game_rom.u124" size="1048576" crc="a65beba3"/>
+		<rom name="l1_mortal_kombat_3_u123_game_rom.u123" size="1048576" crc="9da1b843"/>
+		<rom name="l1_mortal_kombat_3_u122_game_rom.u122" size="1048576" crc="d172a679"/>
+		<rom name="umk-u121.bin" size="1048576" crc="ae9e1a97"/>
+		<rom name="umk-u120.bin" size="1048576" crc="6f5e5c09"/>
+		<rom name="umk-u119.bin" size="1048576" crc="aff43a85"/>
+		<rom name="umk-u118.bin" size="1048576" crc="2d20b512"/>
+		<rom name="umk-u113.bin" size="1048576" crc="283949ee"/>
+		<rom name="umk-u112.bin" size="1048576" crc="605b769b"/>
+		<rom name="umk-u111.bin" size="1048576" crc="5d732516"/>
+		<rom name="umk-u110.bin" size="1048576" crc="830e74eb"/>
+		<rom name="mk3trlgy.u109" size="1048576" crc="9bb79bfb"/>
+		<rom name="mk3trlgy.u108" size="1048576" crc="5167657f"/>
+		<rom name="mk3trlgy.u107" size="1048576" crc="828fea11"/>
+		<rom name="mk3trlgy.u106" size="1048576" crc="1cfdac6f"/>
+		<rom name="mk3trlgy.u105" size="1048576" crc="71badbf9"/>
+		<rom name="mk3trlgy.u104" size="1048576" crc="114f5103"/>
+		<rom name="mk3trlgy.u103" size="1048576" crc="12a10d35"/>
+		<rom name="mk3trlgy.u102" size="1048576" crc="c859b76b"/>
+		<rom name="mk3trlgy.u117" size="1048576" crc="a0401327"/>
+		<rom name="mk3trlgy.u116" size="1048576" crc="2b6bcb25"/>
+		<rom name="mk3trlgy.u115" size="1048576" crc="66765b17"/>
+		<rom name="mk3trlgy.u114" size="1048576" crc="431e24c8"/>
 		<rom name="463_mk3_ultimate.u64" merge="463_mk3_ultimate.u64" size="4105" crc="4f425218"/>
 		<video type="raster" orientation="horizontal" width="400" height="254" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -131624,6 +131791,48 @@
 		<rom name="of-101-j-0224.101" size="1048576" crc="83a1f826"/>
 		<rom name="of-100-0222.99" merge="of-100-0222.99" size="1048576" crc="42b12269"/>
 		<video type="raster" orientation="horizontal" width="320" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="offtwallc" cloneof="offtwall" romof="offtwall" sourcefile="atari/d_offtwall.cpp">
+		<description>Off the Wall (2-player cocktail)</description>
+		<year>1991</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="090-2612.rom" size="131072" crc="fc891a3f"/>
+		<rom name="090-2613.rom" size="131072" crc="805d79d4"/>
+		<rom name="136090-1020.12c" merge="136090-1020.12c" size="65536" crc="488112a5"/>
+		<rom name="090-1614.rom" size="131072" crc="307ed447"/>
+		<rom name="090-1616.rom" size="131072" crc="a5bd3d9b"/>
+		<rom name="090-1618.rom" size="131072" crc="c7d9df5d"/>
+		<rom name="090-1615.rom" size="131072" crc="ac3642c7"/>
+		<rom name="090-1617.rom" size="131072" crc="15208a89"/>
+		<rom name="090-1619.rom" size="131072" crc="8a5d79b3"/>
+		<rom name="offtwall-eeprom.17l" merge="offtwall-eeprom.17l" size="2048" crc="5eaf2d5b"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="offtwall" sourcefile="atari/d_offtwall.cpp">
+		<description>Off the Wall (2/3-player upright)</description>
+		<year>1991</year>
+		<manufacturer>Atari Games</manufacturer>
+		<rom name="136090-2012.17e" size="131072" crc="d08d81eb"/>
+		<rom name="136090-2013.17j" size="131072" crc="61c2553d"/>
+		<rom name="136090-1020.12c" size="65536" crc="488112a5"/>
+		<rom name="136090-1014.14s" size="131072" crc="4d64507e"/>
+		<rom name="136090-1016.14p" size="131072" crc="f5454f3a"/>
+		<rom name="136090-1018.14m" size="131072" crc="17864231"/>
+		<rom name="136090-1015.18s" size="131072" crc="271f7856"/>
+		<rom name="136090-1017.18p" size="131072" crc="7f7f8012"/>
+		<rom name="136090-1019.18m" size="131072" crc="9efe511b"/>
+		<rom name="offtwall-eeprom.17l" size="2048" crc="5eaf2d5b"/>
+		<rom name="136085-1038.17c.bin" size="279" status="nodump"/>
+		<rom name="136085-1039.20c.bin" size="279" status="nodump"/>
+		<rom name="136090-1001.14l.bin" size="8221" status="nodump"/>
+		<rom name="136090-1002.11r.bin" size="279" status="nodump"/>
+		<rom name="136090-1003.15f.bin" size="279" crc="5e723b46"/>
+		<rom name="136090-1005.5n.bin" size="279" status="nodump"/>
+		<rom name="136090-1006.5f.bin" size="279" status="nodump"/>
+		<rom name="136090-1007.3f.bin" size="279" status="nodump"/>
+		<video type="raster" orientation="horizontal" width="336" height="240" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="offensiv" cloneof="scramble" romof="scramble" sourcefile="galaxian/d_galaxian.cpp">
@@ -163923,10 +164132,10 @@
 	</game>
 	<game name="samsh5p" cloneof="samsh5sp" romof="samsh5sp" sourcefile="neogeo/d_neogeo.cpp">
 		<comment>Hack</comment>
-		<description>Samurai Shodown V Perfect / Samurai Spirits Zero Perfect (Hack RC3b, Uncensored)</description>
+		<description>Samurai Shodown V Perfect / Samurai Spirits Zero Perfect (Hack RC4, Uncensored)</description>
 		<year>2026</year>
 		<manufacturer>PaBLoNeKeN</manufacturer>
-		<rom name="samsh5p-p1.p1" size="4194304" crc="4d95ad9e"/>
+		<rom name="samsh5p-p1.p1" size="4194304" crc="37ad6b43"/>
 		<rom name="samsh5p-p2.p2" size="4194304" crc="b9c1203d"/>
 		<rom name="samsh5p-s1.s1" size="131072" crc="5a11ae50"/>
 		<rom name="samsh5p-c1.c1" size="8388608" crc="82d1e54f"/>
@@ -243457,10 +243666,10 @@
 	</game>
 	<game name="whpdm" cloneof="whp" romof="whp" sourcefile="neogeo/d_neogeo.cpp">
 		<comment>Hack</comment>
-		<description>World Heroes Perfect R Deathmatch (Hack, v261220)</description>
+		<description>World Heroes Perfect R Deathmatch (Hack, v261228)</description>
 		<year>2026</year>
 		<manufacturer>Nico034</manufacturer>
-		<rom name="whpr-p1.p1" size="2097152" crc="cdd0076b"/>
+		<rom name="whpr-p1.p1" size="2097152" crc="aaf8adcf"/>
 		<rom name="whpr-p2.p2" size="6291456" crc="df972c94"/>
 		<rom name="whpr-s1.s1" size="131072" crc="4a2b507a"/>
 		<rom name="whpr-c1.c1" merge="090-c1.c1" size="4194304" crc="cd30ed9b"/>
@@ -243479,7 +243688,7 @@
 		<rom name="whpr-c14.c14" size="4194304" crc="1147406a"/>
 		<rom name="whpr-c15.c15" size="4194304" crc="1147406a"/>
 		<rom name="whpr-c16.c16" size="4194304" crc="1147406a"/>
-		<rom name="whpr-m1.m1" size="262144" crc="381336d8"/>
+		<rom name="whpr-m1.m1" size="262144" crc="13127a54"/>
 		<rom name="whpr-v1.v1" merge="090-v1.v1" size="2097152" crc="30cf2709"/>
 		<rom name="whpr-v2.v2" merge="064-v2.v2" size="2097152" crc="b6527edd"/>
 		<rom name="whpr-v3.v3" merge="090-v3.v3" size="2097152" crc="1908a7ce"/>
@@ -246571,6 +246780,64 @@
 		<rom name="xmn.11m" merge="xmn.11m" size="2097152" crc="c848a6bc"/>
 		<rom name="xmn.12m" merge="xmn.12m" size="2097152" crc="729c188f"/>
 		<rom name="xmcotau.key" size="20" crc="623d3357"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="xmcotaexj" cloneof="xmcota" romof="xmcota" sourcefile="capcom/d_cps2.cpp">
+		<comment>Hack</comment>
+		<description>X-Men: Children of the Atom EX (Hack, Japan RC1)</description>
+		<year>2026</year>
+		<manufacturer>Strygo</manufacturer>
+		<rom name="xmnexj.03e" size="524288" crc="9a4e0bce"/>
+		<rom name="xmnexj.04e" size="524288" crc="625305ff"/>
+		<rom name="xmnexj.05a" size="524288" crc="173ca16c"/>
+		<rom name="xmnexj.06a" size="524288" crc="f7bbf198"/>
+		<rom name="xmn.07a" merge="xmn.07a" size="524288" crc="2c142a44"/>
+		<rom name="xmn.08a" merge="xmn.08a" size="524288" crc="f712d44f"/>
+		<rom name="xmnexj.09a" size="524288" crc="eb1ad41d"/>
+		<rom name="xmnexj.10a" size="524288" crc="3d826563"/>
+		<rom name="xmnexj.13m" size="4194304" crc="e8e3356b"/>
+		<rom name="xmnexj.15m" size="4194304" crc="30446de2"/>
+		<rom name="xmnexj.17m" size="4194304" crc="a127d4e7"/>
+		<rom name="xmnexj.19m" size="4194304" crc="33ac3270"/>
+		<rom name="xmn.14m" merge="xmn.14m" size="4194304" crc="778237b7"/>
+		<rom name="xmn.16m" merge="xmn.16m" size="4194304" crc="67b36948"/>
+		<rom name="xmn.18m" merge="xmn.18m" size="4194304" crc="015a7c4c"/>
+		<rom name="xmn.20m" merge="xmn.20m" size="4194304" crc="9dde2758"/>
+		<rom name="xmnex.01a" size="131072" crc="4ac0f16f"/>
+		<rom name="xmn.02a" merge="xmn.02a" size="131072" crc="39d9b5ad"/>
+		<rom name="xmnex.11m" size="2097152" crc="24efbeee"/>
+		<rom name="xmnex.12m" size="2097152" crc="dceb97a6"/>
+		<rom name="xmcotaj.key" size="20" crc="d278b4ac"/>
+		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="xmcotaex" cloneof="xmcota" romof="xmcota" sourcefile="capcom/d_cps2.cpp">
+		<comment>Hack</comment>
+		<description>X-Men: Children of the Atom EX (Hack, USA RC1)</description>
+		<year>2026</year>
+		<manufacturer>Strygo</manufacturer>
+		<rom name="xmnex.03e" size="524288" crc="72368e1e"/>
+		<rom name="xmnex.04e" size="524288" crc="2429c3ec"/>
+		<rom name="xmnex.05a" size="524288" crc="42a4e65f"/>
+		<rom name="xmnex.06a" size="524288" crc="b24d7554"/>
+		<rom name="xmn.07a" merge="xmn.07a" size="524288" crc="2c142a44"/>
+		<rom name="xmn.08a" merge="xmn.08a" size="524288" crc="f712d44f"/>
+		<rom name="xmnex.09a" size="524288" crc="ab83746b"/>
+		<rom name="xmnex.10a" size="524288" crc="170cd7b8"/>
+		<rom name="xmnex.13m" size="4194304" crc="57a03606"/>
+		<rom name="xmnex.15m" size="4194304" crc="39037517"/>
+		<rom name="xmnex.17m" size="4194304" crc="91f193f5"/>
+		<rom name="xmnex.19m" size="4194304" crc="3b57bb65"/>
+		<rom name="xmn.14m" merge="xmn.14m" size="4194304" crc="778237b7"/>
+		<rom name="xmn.16m" merge="xmn.16m" size="4194304" crc="67b36948"/>
+		<rom name="xmn.18m" merge="xmn.18m" size="4194304" crc="015a7c4c"/>
+		<rom name="xmn.20m" merge="xmn.20m" size="4194304" crc="9dde2758"/>
+		<rom name="xmnex.01a" size="131072" crc="4ac0f16f"/>
+		<rom name="xmn.02a" merge="xmn.02a" size="131072" crc="39d9b5ad"/>
+		<rom name="xmnex.11m" size="2097152" crc="24efbeee"/>
+		<rom name="xmnex.12m" size="2097152" crc="dceb97a6"/>
+		<rom name="xmcotaj.key" size="20" crc="d278b4ac"/>
 		<video type="raster" orientation="horizontal" width="384" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
