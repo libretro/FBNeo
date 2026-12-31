@@ -25252,6 +25252,7 @@ DRV		BurnDrvCpsSfa3ur1;
 DRV		BurnDrvCpsSfa3ud;
 DRV		BurnDrvCpsSfa3u;
 DRV		BurnDrvgba_sfa3u;
+DRV		BurnDrvCpsSfa3ex;
 DRV		BurnDrvCpsSfa3max;
 DRV		BurnDrvCpsSfa3re;
 DRV		BurnDrvCpsSfa3up;
@@ -25557,6 +25558,7 @@ DRV		BurnDrvCpsSfz3jr2;
 DRV		BurnDrvCpsSfz3jr1;
 DRV		BurnDrvCpsSfz3j;
 DRV		BurnDrvCpsSfz3dup;
+DRV		BurnDrvCpsSfz3exj;
 DRV		BurnDrvCpsSfz3mix13;
 DRV		BurnDrvCpsSfz3mix;
 DRV		BurnDrvCpsSfz3rej;
@@ -26124,6 +26126,7 @@ DRV		BurnDrvSformula;
 DRV		BurnDrvSformulaa;
 DRV		BurnSpecSupergman;
 DRV		BurnDrvSuperg;
+DRV		BurnDrvCpsSgemfre;
 DRV		BurnDrvCpsSgemfa;
 DRV		BurnDrvCpsSgemfh;
 DRV		BurnDrvCpsSgemfd;
@@ -29599,6 +29602,8 @@ DRV		BurnDrvCpsVsav2d;
 DRV		BurnDrvCpsVsav2;
 DRV		BurnDrvCpsVsavaru;
 DRV		BurnDrvCpsVsavarj;
+DRV		BurnDrvCpsVsavexj;
+DRV		BurnDrvCpsVsavex;
 DRV		BurnDrvCpsVsava;
 DRV		BurnDrvCpsVsavb;
 DRV		BurnDrvCpsVsavd;
@@ -56846,9 +56851,10 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvCpsSfa3ud,			// Street Fighter Alpha 3 (USA 980904 Phoenix Edition) (bootleg)
 	&BurnDrvCpsSfa3u,			// Street Fighter Alpha 3 (USA 980904)
 	&BurnDrvgba_sfa3u,			// Street Fighter Alpha 3 (USA)
-	&BurnDrvCpsSfa3max,			// Street Fighter Alpha 3 MAX (Hack, USA RC5)
-	&BurnDrvCpsSfa3re,			// Street Fighter Alpha 3 Restoration (Hack, USA RC9)
-	&BurnDrvCpsSfa3up,			// Street Fighter Alpha 3 Upper (Hack, USA RC8)
+	&BurnDrvCpsSfa3ex,			// Street Fighter Alpha 3 EX (Hack, USA RC1)
+	&BurnDrvCpsSfa3max,			// Street Fighter Alpha 3 MAX (Hack, USA RC6)
+	&BurnDrvCpsSfa3re,			// Street Fighter Alpha 3 Restoration (Hack, USA RC10)
+	&BurnDrvCpsSfa3up,			// Street Fighter Alpha 3 Upper (Hack, USA RC9)
 	&BurnDrvCpsSfa3ce,			// Street Fighter Alpha 3: Challenger's Edition
 	&BurnDrvCpsSfa3xl,			// Street Fighter Alpha 3: Xiang Long Edition (Hack by pipi899, Ver.2009-05-10)
 	&BurnDrvCpsSfaex,			// Street Fighter Alpha EX: Warriors' Dreams (Hack, USA RC6)
@@ -57150,11 +57156,12 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvCpsSfz3jr2,			// Street Fighter Zero 3 (Japan 980629)
 	&BurnDrvCpsSfz3jr1,			// Street Fighter Zero 3 (Japan 980727)
 	&BurnDrvCpsSfz3j,			// Street Fighter Zero 3 (Japan 980904)
-	&BurnDrvCpsSfz3dup,			// Street Fighter Zero 3 Double Upper (Hack, Japan RC5)
+	&BurnDrvCpsSfz3dup,			// Street Fighter Zero 3 Double Upper (Hack, Japan RC6)
+	&BurnDrvCpsSfz3exj,			// Street Fighter Zero 3 EX (Hack, Japan RC1)
 	&BurnDrvCpsSfz3mix13,		// Street Fighter Zero 3 Mix v0.13
 	&BurnDrvCpsSfz3mix,			// Street Fighter Zero 3 Mix v0.32
-	&BurnDrvCpsSfz3rej,			// Street Fighter Zero 3 Restoration (Hack, Japan RC9)
-	&BurnDrvCpsSfz3up,			// Street Fighter Zero 3 Upper (Hack, Japan RC8)
+	&BurnDrvCpsSfz3rej,			// Street Fighter Zero 3 Restoration (Hack, Japan RC10)
+	&BurnDrvCpsSfz3up,			// Street Fighter Zero 3 Upper (Hack, Japan RC9)
 	&BurnDrvgba_sfa3j,			// Street Fighter Zero 3 Upper (Japan)
 	&BurnDrvCpsSfz3te,			// Street Fighter Zero 3: Training Edition v1.2 (Japan 980629)
 	&BurnDrvCpsSfzexa,			// Street Fighter Zero EX (Hack, Asia RC6)
@@ -57718,6 +57725,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvSformulaa,			// Super Formula (Japan, set 2)
 	&BurnSpecSupergman,			// Super G-Man (48K)
 	&BurnDrvSuperg,				// Super Galaxians (hack of 'Galaxian (Namco set 2)')
+	&BurnDrvCpsSgemfre,			// Super Gem Fighter Mini Mix Restoration (Hack, USA RC1)
 	&BurnDrvCpsSgemfa,			// Super Gem Fighter: Mini Mix (Asia 970904)
 	&BurnDrvCpsSgemfh,			// Super Gem Fighter: Mini Mix (Hispanic 970904)
 	&BurnDrvCpsSgemfd,			// Super Gem Fighter: Mini Mix (USA 970904 Phoenix Edition) (bootleg)
@@ -61193,6 +61201,8 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvCpsVsav2,			// Vampire Savior 2: The Lord of Vampire (Japan 970913)
 	&BurnDrvCpsVsavaru,			// Vampire Savior Arrange (Hack, English RC8)
 	&BurnDrvCpsVsavarj,			// Vampire Savior Arrange (Hack, Japan RC8)
+	&BurnDrvCpsVsavexj,			// Vampire Savior EX (Hack, Japan RC1)
+	&BurnDrvCpsVsavex,			// Vampire Savior EX (Hack, USA RC1)
 	&BurnDrvCpsVsava,			// Vampire Savior: The Lord of Vampire (Asia 970519)
 	&BurnDrvCpsVsavb,			// Vampire Savior: The Lord of Vampire (Brazil 970519)
 	&BurnDrvCpsVsavd,			// Vampire Savior: The Lord of Vampire (Europe 970519 Phoenix Edition) (bootleg)
@@ -88294,6 +88304,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "sfa3ud", "capcom/d_cps2.cpp"},
 	{ "sfa3u", "capcom/d_cps2.cpp"},
 	{ "gba_sfa3u", "gba/d_gba.cpp"},
+	{ "sfa3ex", "capcom/d_cps2_custom.cpp"},
 	{ "sfa3max", "capcom/d_cps2_custom.cpp"},
 	{ "sfa3re", "capcom/d_cps2.cpp"},
 	{ "sfa3up", "capcom/d_cps2_custom.cpp"},
@@ -88589,6 +88600,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "sfz3jr1", "capcom/d_cps2.cpp"},
 	{ "sfz3j", "capcom/d_cps2.cpp"},
 	{ "sfz3dup", "capcom/d_cps2_custom.cpp"},
+	{ "sfz3exj", "capcom/d_cps2_custom.cpp"},
 	{ "sfz3mix13", "capcom/d_cps2.cpp"},
 	{ "sfz3mix", "capcom/d_cps2_custom.cpp"},
 	{ "sfz3rej", "capcom/d_cps2.cpp"},
@@ -89152,6 +89164,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "sformulaa", "pre90s/d_tail2nose.cpp"},
 	{ "spec_supergman", "spectrum/d_spectrum.cpp"},
 	{ "superg", "galaxian/d_galaxian.cpp"},
+	{ "sgemfre", "capcom/d_cps2.cpp"},
 	{ "sgemfa", "capcom/d_cps2.cpp"},
 	{ "sgemfh", "capcom/d_cps2.cpp"},
 	{ "sgemfd", "capcom/d_cps2.cpp"},
@@ -92605,6 +92618,8 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "vsav2", "capcom/d_cps2.cpp"},
 	{ "vsavaru", "capcom/d_cps2_custom.cpp"},
 	{ "vsavarj", "capcom/d_cps2_custom.cpp"},
+	{ "vsavexj", "capcom/d_cps2_custom.cpp"},
+	{ "vsavex", "capcom/d_cps2_custom.cpp"},
 	{ "vsava", "capcom/d_cps2.cpp"},
 	{ "vsavb", "capcom/d_cps2.cpp"},
 	{ "vsavd", "capcom/d_cps2.cpp"},
