@@ -696,10 +696,19 @@ struct SELLINK {
 	INT32 nName;			// driver number identifying this driver's set name
 	INT32 nParent;			// same for its parent's set name, -1 = no parent (or not in the driver list)
 
+	INT32 nNextClone;		// next clone with the same parent, -1 = last
+	UINT8 nShow;			// SELSHOW_*
+
 	// for the driver identifying a set name:
-	INT32 nNode;			// nBurnDrv[] index of the parent item with this name, -1 = not in the list
+	INT32 nItem;			// driver number of the parent item which gets the clones, -1 = not in the list
+	INT32 nFirstClone;		// the clones to list below it, -1 = none
+	INT32 nLastClone;
 	bool bExpand;			// a set in the list which can be played has this name as its parent
 };
+
+#define SELSHOW_PARENT		(1 << 0)	// listed as a parent
+#define SELSHOW_CLONE		(1 << 1)	// listed as a clone
+#define SELSHOW_ADDED		(1 << 2)	// filtered, listed as a parent because it has clones in the list
 
 static UINT32 SelNameHash(const char* psz)
 {
@@ -737,8 +746,12 @@ static SELLINK* SelLinksMake()
 
 		pLink[i].nName   = pHash[h];
 		pLink[i].nParent = -1;
-		pLink[i].nNode   = -1;
-		pLink[i].bExpand = false;
+		pLink[i].nNextClone  = -1;
+		pLink[i].nShow       = 0;
+		pLink[i].nItem       = -1;
+		pLink[i].nFirstClone = -1;
+		pLink[i].nLastClone  = -1;
+		pLink[i].bExpand     = false;
 	}
 
 	for (UINT32 i = 0; i < nBurnDrvCount; i++) {
@@ -755,6 +768,32 @@ static SELLINK* SelLinksMake()
 	free(pszName);
 
 	return pLink;
+}
+
+// Add the active driver to the tree-view, after hInsertAfter
+static HTREEITEM SelListAdd(HTREEITEM hItemParent, HTREEITEM hInsertAfter, bool bIsParent, bool bExpanded)
+{
+	NODEINFO* pNode = &nBurnDrv[nTmpDrvCount++];
+	pNode->nBurnDrvNo = nBurnDrvActive;
+	pNode->pszROMName = BurnDrvGetTextA(DRV_NAME);
+	pNode->bIsParent  = bIsParent;
+
+	TV_INSERTSTRUCT TvItem;
+	memset(&TvItem, 0, sizeof(TvItem));
+	TvItem.hParent = hItemParent;
+	TvItem.hInsertAfter = hInsertAfter;
+	TvItem.item.mask = TVIF_TEXT | TVIF_PARAM;
+	TvItem.item.pszText = (nLoadMenuShowY & SHOWSHORT) ? BurnDrvGetText(DRV_NAME) : RemoveSpace(BurnDrvGetText(DRV_ASCIIONLY | DRV_FULLNAME));
+	TvItem.item.lParam = (LPARAM)pNode;
+	if (bExpanded) {
+		TvItem.item.mask |= TVIF_STATE;
+		TvItem.item.state = TVIS_EXPANDED;
+		TvItem.item.stateMask = TVIS_EXPANDED;
+	}
+
+	pNode->hTreeHandle = (HTREEITEM)SendMessage(hSelList, TVM_INSERTITEM, 0, (LPARAM)&TvItem);
+
+	return pNode->hTreeHandle;
 }
 
 // Make a tree-view control with all drivers
@@ -805,15 +844,12 @@ static int SelListMake()
 			nBurnZipListDrv[i].nBurnDrvNo = i;
 		}
 
-		// sort it in descending order (we add in descending order)
+		// sort it in descending order (it is read from the end)
 		qsort(nBurnZipListDrv, nBurnDrvCount, sizeof(NODEINFO), ZipNames_qs_cmp_desc);
 	}
 
-	// Add all the driver names to the list
-	// 1st: parents
-	for (i = nBurnDrvCount-1; i >= 0; i--) {
-		TV_INSERTSTRUCT TvItem;
-
+	// 1st: find out which drivers to list
+	for (i = 0; i < nBurnDrvCount; i++) {
 		nBurnDrvActive = i;																// Switch to driver i
 
 		// if showing zip names get active entry from our sorted list
@@ -821,10 +857,6 @@ static int SelListMake()
 
 		if (BurnDrvGetFlags() & BDF_BOARDROM) {										// bios sets aren't listed (nor counted)
 			nBoardROMCount++;
-			continue;
-		}
-
-		if (BurnDrvGetText(DRV_PARENT) != NULL && (BurnDrvGetFlags() & BDF_CLONE)) {	// Skip clones
 			continue;
 		}
 
@@ -847,112 +879,69 @@ static int SelListMake()
 
 		if (szSearchString[0] && !SelSearchMatch()) continue;
 
-		memset(&TvItem, 0, sizeof(TvItem));
-		TvItem.item.mask = TVIF_TEXT | TVIF_PARAM;
-		TvItem.hInsertAfter = TVI_FIRST;
-		TvItem.item.pszText = (nLoadMenuShowY & SHOWSHORT) ? BurnDrvGetText(DRV_NAME) : RemoveSpace(BurnDrvGetText(DRV_ASCIIONLY | DRV_FULLNAME));
-		TvItem.item.lParam = (LPARAM)&nBurnDrv[nTmpDrvCount];
-		nBurnDrv[nTmpDrvCount].hTreeHandle = (HTREEITEM)SendMessage(hSelList, TVM_INSERTITEM, 0, (LPARAM)&TvItem);
-		nBurnDrv[nTmpDrvCount].nBurnDrvNo = nBurnDrvActive;
-		nBurnDrv[nTmpDrvCount].pszROMName = BurnDrvGetTextA(DRV_NAME);
-		nBurnDrv[nTmpDrvCount].bIsParent = true;
-		if (pLink[pLink[nBurnDrvActive].nName].nNode == -1) pLink[pLink[nBurnDrvActive].nName].nNode = nTmpDrvCount;
-		nTmpDrvCount++;
-	}
+		SELLINK* pThis = &pLink[nBurnDrvActive];
 
-	// 2nd: clones
-	for (i = nBurnDrvCount-1; i >= 0; i--) {
-		TV_INSERTSTRUCT TvItem;
+		if (BurnDrvGetTextA(DRV_PARENT) != NULL && (BurnDrvGetFlags() & BDF_CLONE)) {
+			pThis->nShow |= SELSHOW_CLONE;
 
-		nBurnDrvActive = i;																// Switch to driver i
-
-		// if showing zip names get active entry from our sorted list
-		if (nLoadMenuShowY & SHOWSHORT) nBurnDrvActive = nBurnZipListDrv[nBurnDrvCount - 1 - i].nBurnDrvNo;
-
-		if (BurnDrvGetFlags() & BDF_BOARDROM) {
-			continue;
-		}
-
-		if (BurnDrvGetTextA(DRV_PARENT) == NULL || !(BurnDrvGetFlags() & BDF_CLONE)) {	// Skip parents
-			continue;
-		}
-
-		if(!gameAv[nBurnDrvActive]) nMissingDrvCount++;
-
-		UINT64 nHardware = (UINT64)1 << (((UINT32)BurnDrvGetHardwareCode() >> 24) & 0x3f);
-		if ((nHardware & MASKALL) && ((nHardware & nLoadMenuShowX) || ((nHardware & MASKALL) == 0))) {
-			continue;
-		}
-
-		if (avOk && (!(nLoadMenuShowY & UNAVAILABLE)) && !gameAv[nBurnDrvActive]) {						// Skip non-available games if needed
-			continue;
-		}
-
-		if (avOk && (!(nLoadMenuShowY & AVAILABLE)) && gameAv[nBurnDrvActive]) {						// Skip available games if needed
-			continue;
-		}
-
-		if (DoExtraFilters()) continue;
-
-		if (szSearchString[0] && !SelSearchMatch()) continue;
-
-		memset(&TvItem, 0, sizeof(TvItem));
-		TvItem.item.mask = TVIF_TEXT | TVIF_PARAM;
-		TvItem.hInsertAfter = TVI_FIRST;
-
-		// Find the parent's handle
-		const INT32 nParent = pLink[nBurnDrvActive].nParent;
-
-		if (nParent != -1) {
-			// The parent isn't in the list (filtered), add it
-			if (pLink[nParent].nNode == -1) {
-				int nTempBurnDrvSelect = nBurnDrvActive;
-				nBurnDrvActive = nParent;
-
-				TV_INSERTSTRUCT TempTvItem;
-				memset(&TempTvItem, 0, sizeof(TempTvItem));
-				TempTvItem.item.mask = TVIF_TEXT | TVIF_PARAM;
-				//TempTvItem.hInsertAfter = TVI_FIRST;
-				TempTvItem.hInsertAfter = TVI_SORT; // only use the horribly-slow TVI_SORT for missing parents!
-				TempTvItem.item.pszText = (nLoadMenuShowY & SHOWSHORT) ? BurnDrvGetText(DRV_NAME) : RemoveSpace(BurnDrvGetText(DRV_ASCIIONLY | DRV_FULLNAME));
-				TempTvItem.item.lParam = (LPARAM)&nBurnDrv[nTmpDrvCount];
-				nBurnDrv[nTmpDrvCount].hTreeHandle = (HTREEITEM)SendMessage(hSelList, TVM_INSERTITEM, 0, (LPARAM)&TempTvItem);
-				nBurnDrv[nTmpDrvCount].nBurnDrvNo = nParent;
-				nBurnDrv[nTmpDrvCount].bIsParent = true;
-				nBurnDrv[nTmpDrvCount].pszROMName = BurnDrvGetTextA(DRV_NAME);
-				pLink[nParent].nNode = nTmpDrvCount;
-				nTmpDrvCount++;
-
-				nBurnDrvActive = nTempBurnDrvSelect;
+			if (pThis->nParent != -1) {
+				SELLINK* pParent = &pLink[pThis->nParent];
+				if (pParent->nLastClone == -1) {
+					pParent->nFirstClone = nBurnDrvActive;
+				} else {
+					pLink[pParent->nLastClone].nNextClone = nBurnDrvActive;
+				}
+				pParent->nLastClone = nBurnDrvActive;
 			}
-
-			TvItem.hParent = nBurnDrv[pLink[nParent].nNode].hTreeHandle;
+		} else {
+			pThis->nShow |= SELSHOW_PARENT;
+			pLink[pThis->nName].nItem = nBurnDrvActive;
 		}
-
-		// (after adding the parent: this is a static buffer)
-		TvItem.item.pszText = (nLoadMenuShowY & SHOWSHORT) ? BurnDrvGetText(DRV_NAME) : RemoveSpace(BurnDrvGetText(DRV_ASCIIONLY | DRV_FULLNAME));
-		TvItem.item.lParam = (LPARAM)&nBurnDrv[nTmpDrvCount];
-		nBurnDrv[nTmpDrvCount].hTreeHandle = (HTREEITEM)SendMessage(hSelList, TVM_INSERTITEM, 0, (LPARAM)&TvItem);
-		nBurnDrv[nTmpDrvCount].pszROMName = BurnDrvGetTextA(DRV_NAME);
-		nBurnDrv[nTmpDrvCount].nBurnDrvNo = nBurnDrvActive;
-		nTmpDrvCount++;
 	}
 
-	// Expand a branch only if a working clone is available -or-
+	// 2nd: add the filtered parents of listed clones, and see which branches can be expanded:
+	// only if a working clone is available -or-
 	// If ROM Scanning is disabled (bSkipStartupCheck==1) and expand clones is set. -dink March 22, 2020
-	for (i = 0; i < nTmpDrvCount; i++) {
-		if (gameAv[nBurnDrv[i].nBurnDrvNo] || (bSkipStartupCheck && (nLoadMenuShowY & AUTOEXPAND))) {
-			const INT32 nParent = pLink[nBurnDrv[i].nBurnDrvNo].nParent;
-			if (nParent != -1) pLink[nParent].bExpand = true;
+	for (i = 0; i < nBurnDrvCount; i++) {
+		if (pLink[i].nFirstClone != -1 && pLink[i].nItem == -1) {
+			pLink[i].nShow |= SELSHOW_ADDED;
+			pLink[i].nItem = i;
 		}
 	}
 
-	for (i = 0; i < nTmpDrvCount; i++) {
+	for (i = 0; i < nBurnDrvCount; i++) {
+		if (pLink[i].nShow && pLink[i].nParent != -1 && (gameAv[i] || (bSkipStartupCheck && (nLoadMenuShowY & AUTOEXPAND)))) {
+			pLink[pLink[i].nParent].bExpand = true;
+		}
+	}
+
+	// 3rd: fill the list from top to bottom, each parent followed by its clones. The tree-view gets slow with
+	// this many items when adding / expanding (TVM_EXPAND) something above items which are already there.
+	HTREEITEM hLastParent = TVI_FIRST;
+
+	for (i = 0; i < nBurnDrvCount; i++) {
+		const INT32 nDrv = (nLoadMenuShowY & SHOWSHORT) ? nBurnZipListDrv[nBurnDrvCount - 1 - i].nBurnDrvNo : i;
+		const SELLINK* pName = &pLink[pLink[nDrv].nName];
+
+		nBurnDrvActive = nDrv;
+
+		if ((pLink[nDrv].nShow & SELSHOW_CLONE) && pLink[nDrv].nParent == -1) {			// clone of an unknown set
+			hLastParent = SelListAdd(NULL, hLastParent, false, false);
+		}
+
+		if ((pLink[nDrv].nShow & (SELSHOW_PARENT | SELSHOW_ADDED)) == 0) continue;
+
+		INT32 nClone = (pName->nItem == nDrv) ? pName->nFirstClone : -1;
+
 		// See if we need to expand the branch of an unavailable or non-working parent
-		if (nBurnDrv[i].bIsParent && pLink[pLink[nBurnDrv[i].nBurnDrvNo].nName].bExpand) {
-			if ((nLoadMenuShowY & AUTOEXPAND) || !gameAv[nBurnDrv[i].nBurnDrvNo] || !CheckWorkingStatus(nBurnDrv[i].nBurnDrvNo)) {
-				SendMessage(hSelList, TVM_EXPAND, TVE_EXPAND, (LPARAM)nBurnDrv[i].hTreeHandle);
-			}
+		const bool bExpanded = nClone != -1 && pName->bExpand && ((nLoadMenuShowY & AUTOEXPAND) || !gameAv[nDrv] || !CheckWorkingStatus(nDrv));
+
+		hLastParent = SelListAdd(NULL, hLastParent, true, bExpanded);
+
+		HTREEITEM hLastClone = TVI_FIRST;
+		for (; nClone != -1; nClone = pLink[nClone].nNextClone) {
+			nBurnDrvActive = nClone;
+			hLastClone = SelListAdd(hLastParent, hLastClone, false, false);
 		}
 	}
 
@@ -965,6 +954,58 @@ static int SelListMake()
 	SendDlgItemMessage(hSelDlg, IDC_DRVCOUNT, WM_SETTEXT, 0, (LPARAM)(LPCTSTR)szRomsAvailableInfo);
 
 	return 0;
+}
+
+// Destroying a tree-view with this many items can take seconds, and would freeze the main window after closing
+// the dialog. So take the game list out of the dialog before it gets destroyed, and delete the items little by little.
+#define PARKED_MAX	8
+
+static HWND hParkedList[PARKED_MAX];
+static int nParkedCount = 0;
+static UINT_PTR nParkedTimer = 0;
+
+static VOID CALLBACK ParkedListTimerProc(HWND, UINT, UINT_PTR, DWORD)
+{
+	const DWORD nStart = timeGetTime();
+	const DWORD nBudget = (bDrvOkay && !bRunPause) ? 2 : 10;	// ms, don't disturb a running game
+
+	while (nParkedCount) {
+		HWND hList = hParkedList[0];
+		HTREEITEM hItem = TreeView_GetRoot(hList);
+
+		if (hItem) {
+			HTREEITEM hClone = TreeView_GetChild(hList, hItem);
+			TreeView_DeleteItem(hList, hClone ? hClone : hItem);
+		} else {
+			DestroyWindow(hList);
+			nParkedCount--;
+			memmove(&hParkedList[0], &hParkedList[1], nParkedCount * sizeof(HWND));
+		}
+
+		if (timeGetTime() - nStart >= nBudget) break;
+	}
+
+	if (nParkedCount == 0) {
+		KillTimer(NULL, nParkedTimer);
+		nParkedTimer = 0;
+	}
+}
+
+static void SelListPark()
+{
+	if (hSelList == NULL || nParkedCount >= PARKED_MAX) return;	// (it's destroyed with the dialog)
+
+	SendMessage(hSelList, TVM_SELECTITEM, TVGN_CARET, (LPARAM)NULL);
+	ShowWindow(hSelList, SW_HIDE);
+	SendMessage(hSelList, WM_SETREDRAW, (WPARAM)FALSE, 0);
+
+	if (nParkedTimer == 0) nParkedTimer = SetTimer(NULL, 0, 15, ParkedListTimerProc);
+	if (nParkedTimer == 0) return;
+
+	if (SetParent(hSelList, HWND_MESSAGE) == NULL) return;
+
+	hParkedList[nParkedCount++] = hSelList;
+	hSelList = NULL;
 }
 
 static void HwPresetToolTipExit();
@@ -3307,6 +3348,12 @@ static INT_PTR CALLBACK DialogProc(HWND hDlg, UINT Msg, WPARAM wParam, LPARAM lP
 		nDialogSelect = nOldDlgSelected;
 		MyEndDialog();
 		DeleteObject(hWhiteBGBrush);
+		return 0;
+	}
+
+	if (Msg == WM_DESTROY) {
+		TreeBuilding = 1;
+		SelListPark();
 		return 0;
 	}
 
