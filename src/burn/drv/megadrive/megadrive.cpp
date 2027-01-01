@@ -55,7 +55,7 @@ static bool lg_has_reticle = true;
 #define TOTAL_68K_CYCLES        ((488 * 262) * 60)
 #define TOTAL_68K_CYCLES_PAL    ((488 * 312) * 50)
 
-#define MAX_CARTRIDGE_SIZE      0xf00000
+#define MAX_CARTRIDGE_SIZE      0x2000000 //32meg (32x)
 #define MAX_SRAM_SIZE           0x010000
 
 // PicoDrive Sek interface
@@ -2116,9 +2116,22 @@ static void __fastcall Ssf2BankWriteByte(UINT32 sekAddress, UINT8 byteValue)
 			memcpy(RomMain + (0x080000 * bank), OriginalRom + ((byteValue & 0x3f) * 0x080000), 0x080000);
 
 			RamMisc->MapperBank[bank] = byteValue;
+
+			if (S32XMode) S32XSetRomBank(bank, byteValue & 0x3f);
 			return;
 		}
 	}
+}
+
+static INT32 Ssf2Detect()
+{
+	return (BurnDrvGetHardwareCode() & 0x3f) == HARDWARE_SEGA_MEGADRIVE_PCB_SSF2;
+}
+
+static void Ssf2MapperInit()
+{
+	OriginalRom = (UINT8*)BurnMalloc(MAX_CARTRIDGE_SIZE);
+	memcpy(OriginalRom, RomMain, MAX_CARTRIDGE_SIZE);
 }
 
 static UINT16 __fastcall LK3ReadWord(UINT32 address)
@@ -3162,9 +3175,8 @@ static void SetupCustomCartridgeMappers()
 		SekClose();
 	}
 
-	if ((BurnDrvGetHardwareCode() & 0x3f) == HARDWARE_SEGA_MEGADRIVE_PCB_SSF2) {
-		OriginalRom = (UINT8*)BurnMalloc(MAX_CARTRIDGE_SIZE);
-		memcpy(OriginalRom, RomMain, MAX_CARTRIDGE_SIZE);
+	if (Ssf2Detect()) {
+		Ssf2MapperInit();
 
 		SekOpen(0);
 		SekMapHandler(7, 0xa130f0, 0xa130ff, MAP_WRITE);
@@ -4025,6 +4037,11 @@ static void S32XCartRemapCB()
 
 static void S32XCartWriteCB(UINT32 address, UINT8 data)
 {
+	if (address >= 0xa130f3 && address <= 0xa130ff && Ssf2Detect()) {
+		Ssf2BankWriteByte(address, data);
+		return;
+	}
+
 	if (address == 0xa130f1 && RamMisc->SRamHandlersInstalled) {
 		MegadriveSRAMToggleWriteByte(address, data);
 	}
@@ -4162,7 +4179,8 @@ INT32 MegadriveInit()
 		MegadriveSetupSRAM();
 		S32XCartRemap = S32XCartRemapCB;
 		S32XCartWrite = S32XCartWriteCB;
-		if (S32XInit(RomMain, RomSize)) return 1;
+		if (Ssf2Detect()) Ssf2MapperInit(); // the 32x handles the $a130xx writes (S32XCartWriteCB)
+		if (S32XInit(RomMain, RomSize, Ssf2Detect())) return 1;
 	} else {
 		MegadriveSetupSRAM();
 		SetupCustomCartridgeMappers();
