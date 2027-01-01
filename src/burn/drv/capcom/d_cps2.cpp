@@ -12750,6 +12750,7 @@ struct BurnDriver BurnDrvCpsXmcotabh = {
 	&CpsRecalcPal, 0x1000, 384, 224, 4, 3
 };
 
+
 // X-Men vs Street Fighter PLUS (Europe 961004, v1.5, Hack)
 
 static struct BurnRomInfo XmvsfplusRomDesc[] = {
