@@ -974,6 +974,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="aethersub" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Aether Sub (English/Spanish) (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Quatro Games</manufacturer>
+		<rom name="Aether Sub 128K (2026)(Quatro Games).tap" size="102737" crc="f4e2bfa7"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="aftrailsim" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<description>African Trail Simulator (Spanish) (48K-128K)</description>
 		<year>1990</year>
@@ -1989,6 +2000,17 @@
 		<year>1989</year>
 		<manufacturer>Domark</manufacturer>
 		<rom name="APB - All Points Bulletin 128K (1989)(Domark).tap" size="75630" crc="1d6e4ca9"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="apexdrift" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew, NB: the 'beeper sound' is buggy</comment>
+		<description>Apex Drift (English/Spanish) (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Quatro Games</manufacturer>
+		<rom name="Apex Drift 128K (2026)(Quatro Games).tzx" size="60665" crc="15ab610d"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -12355,6 +12377,28 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="fireflien" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Fireflies &amp; Co. (English) (128K) (HB)</description>
+		<year>2027</year>
+		<manufacturer>Alf &amp; Claude</manufacturer>
+		<rom name="Fireflies &amp; Co. EN 128K (2027)(Alf &amp; Claude).tap" size="66396" crc="64608789"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="fireflies" cloneof="fireflien" romof="fireflien" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Fireflies &amp; Co. (Spanish) (128K) (HB)</description>
+		<year>2027</year>
+		<manufacturer>Alf &amp; Claude</manufacturer>
+		<rom name="Fireflies &amp; Co. ES 128K (2027)(Alf &amp; Claude).tap" size="66525" crc="0bcc7ddd"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="firefly" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>NB: the pointer flows automatically, press a key to select the relevant option.</comment>
 		<description>Firefly (48K)</description>
@@ -13592,6 +13636,16 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="geomzx" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew, AY Sound supported</comment>
+		<description>Geom ZX (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Enoch72_7</manufacturer>
+		<rom name="Geom ZX 48K-AY (2026)(Enoch72_7).tap" size="41081" crc="93947d82"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="gerrygerm" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<description>Gerry the Germ Goes Body Poppin (48K)</description>
 		<year>1985</year>
@@ -14681,6 +14735,16 @@
 		<rom name="GVolcano 128K (2022)(Xavisan).tap" size="39024" crc="0b6fe4c5"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="gyzx" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew, AY Sound supported</comment>
+		<description>GY ZX (48K) (HB, v1.1.0)</description>
+		<year>2026</year>
+		<manufacturer>Enoch72_7</manufacturer>
+		<rom name="GY ZX 48K-AY v1.1.0 (2026)(Enoch72_7).tap" size="41081" crc="2581ce4a"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -17971,6 +18035,16 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="kitkwest" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Kitten Kwest (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Second Boot Software</manufacturer>
+		<rom name="Kitten Kwest 48K (2026)(Second Boot Software).tap" size="28959" crc="1faf31ef"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="kizunaen1" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew, Select '2. JOYSTICK' to use controller</comment>
 		<description>Kizuna (English) - Part 1 (128K) (HB)</description>
@@ -18308,7 +18382,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="kraal" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
-		<comment>Select '1 Keyboard' to use controller</comment>
+		<comment>Set '1 Keyboard' to use controller</comment>
 		<description>Kraal (48K)</description>
 		<year>1990</year>
 		<manufacturer>Hewson Consultants</manufacturer>
@@ -21294,6 +21368,17 @@
 		<manufacturer>Codemasters</manufacturer>
 		<rom name="MiG 29 Soviet Fighter 48K (1989)(Codemasters).tzx" size="49590" crc="070e3be9"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="mbmbjack" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Mighty Bomb Jack (128K) (HB, v1.7)</description>
+		<year>2026</year>
+		<manufacturer>Kirby2000</manufacturer>
+		<rom name="Mighty Bomb Jack v1.7 128K (2026)(Kirby2000).tap" size="38359" crc="bb8c3980"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -25131,10 +25216,10 @@
 	</game>
 	<game name="pewpew" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Homebrew</comment>
-		<description>Pew Pew Arena (48K) (HB)</description>
+		<description>Pew Pew Arena (48K) (HB, v1.2)</description>
 		<year>2026</year>
 		<manufacturer>Oleksandr Kovalchuk</manufacturer>
-		<rom name="Pew Pew Arena 48K (2026)(Oleksandr Kovalchuk).tap" size="21860" crc="2f058f54"/>
+		<rom name="Pew Pew Arena v1.2 48K (2026)(Oleksandr Kovalchuk).tzx" size="23302" crc="538cd297"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -25931,6 +26016,16 @@
 		<rom name="Prism 128K (2026)(AlColella).tap" size="101385" crc="5b445111"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="prismatic" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Prismatic: The Glazier's Trial (48K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Frogotten Software</manufacturer>
+		<rom name="Prismatic - The Glazier's Trial 48K (2026)(Frogotten Software).tap" size="14180" crc="20e9de01"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -27346,7 +27441,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="renegad2" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
-		<description>Renegade II ~ Target Renegade (128K)</description>
+		<description>Renegade II ~ Target: Renegade (128K)</description>
 		<year>1988</year>
 		<manufacturer>Imagine Software</manufacturer>
 		<rom name="Renegade II - Target Renegade 128K (1988)(Imagine Software).z80" size="108880" crc="25d57e2c"/>
@@ -27357,7 +27452,7 @@
 	</game>
 	<game name="renegad2rc" cloneof="renegad2" romof="renegad2" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>Hack</comment>
-		<description>Renegade II ~ Target Renegade Re-Imaginated (128K) (Hack)</description>
+		<description>Renegade II ~ Target: Renegade Re-Imaginated (128K) (Hack)</description>
 		<year>2015</year>
 		<manufacturer>Rafal Miazga</manufacturer>
 		<rom name="Renegade II - Target Renegade Re-Imaginated 128K (2015)(Rafal Miazga).tap" size="112085" crc="9929f978"/>
@@ -28858,6 +28953,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="samera" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Samera and the City of Thinis (128K) (HB)</description>
+		<year>2026</year>
+		<manufacturer>Heavy Spectrum</manufacturer>
+		<rom name="Samera and the City of Thinis 128K (2026)(Heavy Spectrum).tzx" size="121808" crc="7ecbdb86"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="samwarrior128k" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
 		<description>Samurai Warrior ~ Usagi Yojimbo (128K)</description>
 		<year>1988</year>
@@ -29471,7 +29577,7 @@
 		<description>Shadow Skimmer (48K)</description>
 		<year>1987</year>
 		<manufacturer>The Edge</manufacturer>
-		<rom name="Shadow Skimmer 48K (1987)(The Edge).z80" size="41483" crc="c7d0a073"/>
+		<rom name="Shadow Skimmer 48K (1987)(The Edge).tzx" size="51164" crc="7685d1af"/>
 		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
@@ -31296,6 +31402,17 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="spectroid" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Spectroid (128K) (HB, v1.2.0)</description>
+		<year>2026</year>
+		<manufacturer>Luis Tunes</manufacturer>
+		<rom name="Spectroid v1.2.0 128K (2026)(Luis Tunes).tap" size="121706" crc="370816ce"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="specross" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<comment>1: up - 9: left - 0: right</comment>
 		<description>Spectrum Cross (16K)</description>
@@ -31807,6 +31924,26 @@
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="starburnen" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>StarBurner (English) (48K) (HB, v0.03 beta)</description>
+		<year>2026</year>
+		<manufacturer>Zikimad</manufacturer>
+		<rom name="StarBurner EN v0.03 beta 48K (2026)(Zikimad).tap" size="25328" crc="3d72988a"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="starburnes" cloneof="starburnen" romof="starburnen" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>StarBurner (Spanish) (48K) (HB, v0.03 beta)</description>
+		<year>2026</year>
+		<manufacturer>Zikimad</manufacturer>
+		<rom name="StarBurner ES v0.03 beta 48K (2026)(Zikimad).tap" size="25328" crc="7f19750d"/>
+		<rom name="spectrum.rom" merge="spectrum.rom" size="16384" crc="ddee531f"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="stardust" romof="spectrum" sourcefile="spectrum/d_spectrum.cpp">
 		<description>Stardust (48K)</description>
 		<year>1987</year>
@@ -32279,6 +32416,17 @@
 		<year>1989</year>
 		<manufacturer>U.S. Gold</manufacturer>
 		<rom name="Strider 128K (1989)(U.S. Gold).tap" size="121097" crc="4e28a067"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="striderdx" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Strider DX (128K) (HB, v1.1)</description>
+		<year>2027</year>
+		<manufacturer>Guardi Rock</manufacturer>
+		<rom name="Strider DX v1.1 128K (2027)(Guardi Rock).tzx" size="109066" crc="0253a73a"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
@@ -34297,6 +34445,17 @@
 		<year>2026</year>
 		<manufacturer>SpectrumNez</manufacturer>
 		<rom name="ToboBobo Go Home 128K (2026)(SpectrumNez).tap" size="44308" crc="a0bf16cc"/>
+		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
+		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
+		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="tokizx" romof="spec128" sourcefile="spectrum/d_spectrum.cpp">
+		<comment>Homebrew</comment>
+		<description>Toki ZX (128K) (HB, v1.2)</description>
+		<year>2026</year>
+		<manufacturer>Kirby2000</manufacturer>
+		<rom name="Toki ZX v1.2 128K (2026)(Kirby2000).tap" size="377281" crc="003a4cf2"/>
 		<rom name="zx128_0.rom" merge="zx128_0.rom" size="16384" crc="e76799d2"/>
 		<rom name="zx128_1.rom" merge="zx128_1.rom" size="16384" crc="b96a36be"/>
 		<video type="raster" orientation="horizontal" width="288" height="224" aspectx="4" aspecty="3"/>

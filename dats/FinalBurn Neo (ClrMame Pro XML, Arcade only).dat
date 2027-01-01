@@ -209426,6 +209426,65 @@
 		<video type="raster" orientation="horizontal" width="304" height="224" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="kof94giga" cloneof="kof94" romof="kof94" sourcefile="neogeo/d_neogeo.cpp">
+		<comment>Hack</comment>
+		<description>The King of Fighters '94 (Giga v1.3, Hack)</description>
+		<year>2026</year>
+		<manufacturer>Gigaproto</manufacturer>
+		<rom name="055-p1.p1" size="2097152" crc="8019a41d"/>
+		<rom name="055-s1.s1" size="131072" crc="63b1acd8"/>
+		<rom name="055-c1.c1" size="2097152" crc="5cbe2e00"/>
+		<rom name="055-c2.c2" size="2097152" crc="dcf3d4f2"/>
+		<rom name="055-c3.c3" merge="055-c3.c3" size="2097152" crc="54f66254"/>
+		<rom name="055-c4.c4" merge="055-c4.c4" size="2097152" crc="0b01765f"/>
+		<rom name="055-c5.c5" merge="055-c5.c5" size="2097152" crc="ee759363"/>
+		<rom name="055-c6.c6" merge="055-c6.c6" size="2097152" crc="498da52c"/>
+		<rom name="055-c7.c7" merge="055-c7.c7" size="2097152" crc="62f66888"/>
+		<rom name="055-c8.c8" merge="055-c8.c8" size="2097152" crc="fe0a235d"/>
+		<rom name="055-m1.m1" merge="055-m1.m1" size="131072" crc="f6e77cf5"/>
+		<rom name="055-v1.v1" merge="055-v1.v1" size="2097152" crc="8889596d"/>
+		<rom name="055-v2.v2" merge="055-v2.v2" size="2097152" crc="25022b27"/>
+		<rom name="055-v3.v3" merge="055-v3.v3" size="2097152" crc="83cf32c0"/>
+		<rom name="sp-s3.sp1" merge="sp-s3.sp1" size="131072" crc="91b64be3"/>
+		<rom name="sp-s2.sp1" merge="sp-s2.sp1" size="131072" crc="9036d879"/>
+		<rom name="sp-s.sp1" merge="sp-s.sp1" size="131072" crc="c7f2fa45"/>
+		<rom name="sp-u2.sp1" merge="sp-u2.sp1" size="131072" crc="e72943de"/>
+		<rom name="sp1-u2" merge="sp1-u2" size="131072" crc="62f021f4"/>
+		<rom name="sp-e.sp1" merge="sp-e.sp1" size="131072" crc="2723a5b5"/>
+		<rom name="sp1-u4.bin" merge="sp1-u4.bin" size="131072" crc="1179a30f"/>
+		<rom name="sp1-u3.bin" merge="sp1-u3.bin" size="131072" crc="2025b7a2"/>
+		<rom name="vs-bios.rom" merge="vs-bios.rom" size="131072" crc="f0e8f27d"/>
+		<rom name="sp-j2.sp1" merge="sp-j2.sp1" size="131072" crc="acede59c"/>
+		<rom name="sp1.jipan.1024" merge="sp1.jipan.1024" size="131072" crc="9fb0abe4"/>
+		<rom name="sp-45.sp1" merge="sp-45.sp1" size="524288" crc="03cc9f6a"/>
+		<rom name="sp-j3.sp1" merge="sp-j3.sp1" size="524288" crc="486cb450"/>
+		<rom name="japan-j3.bin" merge="japan-j3.bin" size="131072" crc="dff6d41f"/>
+		<rom name="sp1-j3.bin" merge="sp1-j3.bin" size="131072" crc="fbc6d469"/>
+		<rom name="neo-po.bin" merge="neo-po.bin" size="131072" crc="16d0c132"/>
+		<rom name="neo-epo.bin" merge="neo-epo.bin" size="131072" crc="d27a71f1"/>
+		<rom name="neodebug.bin" merge="neodebug.bin" size="131072" crc="698ebb7d"/>
+		<rom name="sp-1v1_3db8c.bin" merge="sp-1v1_3db8c.bin" size="131072" crc="162f0ebe"/>
+		<rom name="uni-bios_4_0.rom" merge="uni-bios_4_0.rom" size="131072" crc="a7aab458"/>
+		<rom name="uni-bios_3_3.rom" merge="uni-bios_3_3.rom" size="131072" crc="24858466"/>
+		<rom name="uni-bios_3_2.rom" merge="uni-bios_3_2.rom" size="131072" crc="a4e8b9b3"/>
+		<rom name="uni-bios_3_1.rom" merge="uni-bios_3_1.rom" size="131072" crc="0c58093f"/>
+		<rom name="uni-bios_3_0.rom" merge="uni-bios_3_0.rom" size="131072" crc="a97c89a9"/>
+		<rom name="uni-bios_2_3.rom" merge="uni-bios_2_3.rom" size="131072" crc="27664eb5"/>
+		<rom name="uni-bios_2_3o.rom" merge="uni-bios_2_3o.rom" size="131072" crc="601720ae"/>
+		<rom name="uni-bios_2_2.rom" merge="uni-bios_2_2.rom" size="131072" crc="2d50996a"/>
+		<rom name="uni-bios_2_1.rom" merge="uni-bios_2_1.rom" size="131072" crc="8dabf76b"/>
+		<rom name="uni-bios_2_0.rom" merge="uni-bios_2_0.rom" size="131072" crc="0c12c2ad"/>
+		<rom name="uni-bios_1_3.rom" merge="uni-bios_1_3.rom" size="131072" crc="b24b44a0"/>
+		<rom name="uni-bios_1_2.rom" merge="uni-bios_1_2.rom" size="131072" crc="4fa698e9"/>
+		<rom name="uni-bios_1_2o.rom" merge="uni-bios_1_2o.rom" size="131072" crc="e19d3ce9"/>
+		<rom name="uni-bios_1_1.rom" merge="uni-bios_1_1.rom" size="131072" crc="5dda0d84"/>
+		<rom name="uni-bios_1_0.rom" merge="uni-bios_1_0.rom" size="131072" crc="0ce453a0"/>
+		<rom name="neopen.sp1" merge="neopen.sp1" size="131072" crc="cb915e76"/>
+		<rom name="sm1.sm1" merge="sm1.sm1" size="131072" crc="94416d67"/>
+		<rom name="sfix.sfix" merge="sfix.sfix" size="131072" crc="c2ea0cfd"/>
+		<video type="raster" orientation="horizontal" width="304" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="kof94rz" cloneof="kof94" romof="kof94" sourcefile="neogeo/d_neogeo.cpp">
 		<comment>Hack</comment>
 		<description>The King of Fighters '94 (Hack Boss Remixed)</description>
@@ -230018,6 +230077,525 @@
 		<rom name="opr-12306.71" size="65536" crc="e49249fd"/>
 		<rom name="317-0118.key" size="8192" crc="083d7d56"/>
 		<video type="raster" orientation="horizontal" width="320" height="224" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="turbosubb8" cloneof="turbosub" romof="turbosub" sourcefile="pre90s/d_esripsys.cpp">
+		<comment>Prototype</comment>
+		<description>Turbo Sub (prototype rev. TSB8)</description>
+		<year>1985</year>
+		<manufacturer>Entertainment Sciences</manufacturer>
+		<rom name="tsb8.u85" size="16384" crc="cd920709"/>
+		<rom name="tsb8.u82" size="16384" crc="9af7c67c"/>
+		<rom name="tsb8.u81" size="16384" crc="4ba55138"/>
+		<rom name="tsb8.u87" size="16384" crc="392c57c3"/>
+		<rom name="tsb8.u86" size="16384" crc="0bcaa52e"/>
+		<rom name="tsb8.u80" size="16384" crc="e7efa4bf"/>
+		<rom name="tsb8.u79" size="16384" crc="c74702dc"/>
+		<rom name="tsb8.u84" size="16384" crc="5af1f8fc"/>
+		<rom name="tsb8.u83" size="16384" crc="24c3877a"/>
+		<rom name="turbosub.u63" merge="turbosub.u63" size="16384" crc="35701532"/>
+		<rom name="27s29.u29" merge="27s29.u29" size="512" crc="d580672b"/>
+		<rom name="27s29.u28" merge="27s29.u28" size="512" crc="f7976b87"/>
+		<rom name="27s29.u27" merge="27s29.u27" size="512" crc="03ebd3ea"/>
+		<rom name="27s29.u21" merge="27s29.u21" size="512" crc="e232384b"/>
+		<rom name="27s29.u20" merge="27s29.u20" size="512" crc="0a8e44d8"/>
+		<rom name="27s29.u19" merge="27s29.u19" size="512" crc="de17e5f0"/>
+		<rom name="27s29.u18" merge="27s29.u18" size="512" crc="e33ed0a4"/>
+		<rom name="tsb8.u66" size="16384" crc="5091bf3d"/>
+		<rom name="tsb8.u69" size="16384" crc="6dda8721"/>
+		<rom name="tsb8.u68" size="16384" crc="db86b699"/>
+		<rom name="tsb8.u67" size="16384" crc="bff729ea"/>
+		<rom name="tsb8.u44" size="16384" crc="bc1f9dea"/>
+		<rom name="tsb8.u49" size="16384" crc="4f512477"/>
+		<rom name="tsb8.u54" size="16384" crc="6d811d60"/>
+		<rom name="tsb8.u59" size="16384" crc="0500f3d0"/>
+		<rom name="tsb8.u43" size="16384" crc="38fa7f84"/>
+		<rom name="tsb8.u48" size="16384" crc="e2b73a98"/>
+		<rom name="tsb8.u53" size="16384" crc="cb2100a8"/>
+		<rom name="tsb8.u58" size="16384" crc="255df9d9"/>
+		<rom name="tsb8.u42" size="16384" crc="00bfe74c"/>
+		<rom name="tsb8.u47" size="16384" crc="eabc8e08"/>
+		<rom name="tsb8.u52" size="16384" crc="e81f381f"/>
+		<rom name="tsb8.u57" size="16384" crc="76880da6"/>
+		<rom name="tsb8.u41" size="16384" crc="93210509"/>
+		<rom name="tsb8.u46" size="16384" crc="e8f23e3e"/>
+		<rom name="tsb8.u51" size="16384" crc="88fb898c"/>
+		<rom name="tsb8.u56" size="16384" crc="9398c41a"/>
+		<rom name="tsb8.u4" size="16384" crc="41178df4"/>
+		<rom name="tsb8.u14" size="16384" crc="7ca6ea75"/>
+		<rom name="tsb8.u24" size="16384" crc="d73de17f"/>
+		<rom name="tsb8.u34" size="16384" crc="383978eb"/>
+		<rom name="tsb8.u3" size="16384" crc="7d43d0d9"/>
+		<rom name="tsb8.u13" size="16384" crc="af47888e"/>
+		<rom name="tsb8.u23" size="16384" crc="cc6250fc"/>
+		<rom name="tsb8.u33" size="16384" crc="76352bb4"/>
+		<rom name="tsb8.u2" size="16384" crc="f379b9d6"/>
+		<rom name="tsb8.u12" size="16384" crc="781be78a"/>
+		<rom name="tsb8.u22" size="16384" crc="9665210b"/>
+		<rom name="tsb8.u32" size="16384" crc="3139bcaa"/>
+		<rom name="tsb8.u1" size="16384" crc="0f82059a"/>
+		<rom name="tsb8.u11" size="16384" crc="fb9957ea"/>
+		<rom name="tsb8.u21" size="16384" crc="2fe2dea4"/>
+		<rom name="tsb8.u31" size="16384" crc="ec2fc941"/>
+		<rom name="tsb8.u9" size="16384" crc="8efe1d3b"/>
+		<rom name="tsb8.u19" size="16384" crc="aedfadf8"/>
+		<rom name="tsb8.u29" size="16384" crc="6e33feca"/>
+		<rom name="tsb8.u39" size="16384" crc="6bd55a6e"/>
+		<rom name="tsb8.u8" size="16384" crc="0fe731d0"/>
+		<rom name="tsb8.u18" size="16384" crc="5e5dfcc6"/>
+		<rom name="tsb8.u28" size="16384" crc="a132c340"/>
+		<rom name="tsb8.u38" size="16384" crc="d6bd41ea"/>
+		<rom name="tsb8.u7" size="16384" crc="ba1cec21"/>
+		<rom name="tsb8.u17" size="16384" crc="7b0bee27"/>
+		<rom name="tsb8.u27" size="16384" crc="393ce06e"/>
+		<rom name="tsb8.u37" size="16384" crc="b3455eeb"/>
+		<rom name="tsb8.u6" size="16384" crc="11b91b26"/>
+		<rom name="tsb8.u16" size="16384" crc="1e36ac5e"/>
+		<rom name="tsb8.u26" size="16384" crc="2603a199"/>
+		<rom name="tsb8.u36" size="16384" crc="87f7cd28"/>
+		<rom name="27s29.u123" merge="27s29.u123" size="512" crc="b2e8770e"/>
+		<rom name="6331_snd.u2" merge="6331_snd.u2" size="32" crc="f1328a5e"/>
+		<rom name="6331_rom.u74" merge="6331_rom.u74" size="32" crc="7b72b34e"/>
+		<rom name="6331_vid.u155" merge="6331_vid.u155" size="32" crc="63371737"/>
+		<video type="raster" orientation="horizontal" width="512" height="384" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="turbosubc5" cloneof="turbosub" romof="turbosub" sourcefile="pre90s/d_esripsys.cpp">
+		<comment>Prototype</comment>
+		<description>Turbo Sub (prototype rev. TSC5)</description>
+		<year>1985</year>
+		<manufacturer>Entertainment Sciences</manufacturer>
+		<rom name="tsc5.u85" size="16384" crc="68fac402"/>
+		<rom name="tsc5.u82" size="16384" crc="2e46e200"/>
+		<rom name="tsc5.u81" size="16384" crc="8e8f17cf"/>
+		<rom name="tsc5.u87" size="16384" crc="dddb8d38"/>
+		<rom name="tsc5.u86" size="16384" crc="46623f0a"/>
+		<rom name="tsc5.u80" size="16384" crc="585a908b"/>
+		<rom name="tsc5.u79" size="16384" crc="23c5b31f"/>
+		<rom name="tsc5.u84" size="16384" crc="28d30203"/>
+		<rom name="tsc5.u83" size="16384" crc="081a8236"/>
+		<rom name="turbosub.u63" merge="turbosub.u63" size="16384" crc="35701532"/>
+		<rom name="27s29.u29" merge="27s29.u29" size="512" crc="d580672b"/>
+		<rom name="27s29.u28" merge="27s29.u28" size="512" crc="f7976b87"/>
+		<rom name="27s29.u27" merge="27s29.u27" size="512" crc="03ebd3ea"/>
+		<rom name="27s29.u21" merge="27s29.u21" size="512" crc="e232384b"/>
+		<rom name="27s29.u20" merge="27s29.u20" size="512" crc="0a8e44d8"/>
+		<rom name="27s29.u19" merge="27s29.u19" size="512" crc="de17e5f0"/>
+		<rom name="27s29.u18" merge="27s29.u18" size="512" crc="e33ed0a4"/>
+		<rom name="turbosub.u66" merge="turbosub.u66" size="8192" crc="8db3bcdb"/>
+		<rom name="turbosub.u69" merge="turbosub.u69" size="16384" crc="ad04193b"/>
+		<rom name="turbosub.u68" merge="turbosub.u68" size="16384" crc="72e3d09b"/>
+		<rom name="turbosub.u67" merge="turbosub.u67" size="16384" crc="f8ae82e9"/>
+		<rom name="turbosub.u44" merge="turbosub.u44" size="16384" crc="eaa05860"/>
+		<rom name="turbosub.u49" merge="turbosub.u49" size="16384" crc="b4170ac2"/>
+		<rom name="turbosub.u54" merge="turbosub.u54" size="16384" crc="bebf98d8"/>
+		<rom name="turbosub.u59" merge="turbosub.u59" size="16384" crc="9c1f4397"/>
+		<rom name="turbosub.u43" merge="turbosub.u43" size="16384" crc="5d76237c"/>
+		<rom name="turbosub.u48" merge="turbosub.u48" size="16384" crc="cea4e036"/>
+		<rom name="turbosub.u53" merge="turbosub.u53" size="16384" crc="1352d58a"/>
+		<rom name="turbosub.u58" merge="turbosub.u58" size="16384" crc="5024d83f"/>
+		<rom name="turbosub.u42" merge="turbosub.u42" size="16384" crc="057a1c72"/>
+		<rom name="turbosub.u47" merge="turbosub.u47" size="16384" crc="10def494"/>
+		<rom name="turbosub.u52" merge="turbosub.u52" size="16384" crc="070d07d6"/>
+		<rom name="turbosub.u57" merge="turbosub.u57" size="16384" crc="5ddb0458"/>
+		<rom name="turbosub.u41" merge="turbosub.u41" size="16384" crc="014bb06b"/>
+		<rom name="turbosub.u46" merge="turbosub.u46" size="16384" crc="3b866e2c"/>
+		<rom name="turbosub.u51" merge="turbosub.u51" size="16384" crc="43cdcb5c"/>
+		<rom name="turbosub.u56" merge="turbosub.u56" size="16384" crc="6d116adf"/>
+		<rom name="turbosub.u4" merge="turbosub.u4" size="16384" crc="08303604"/>
+		<rom name="turbosub.u14" merge="turbosub.u14" size="16384" crc="83b26c8d"/>
+		<rom name="turbosub.u24" merge="turbosub.u24" size="16384" crc="6bbb6cb3"/>
+		<rom name="turbosub.u34" merge="turbosub.u34" size="16384" crc="7b844f4a"/>
+		<rom name="turbosub.u3" merge="turbosub.u3" size="16384" crc="825ef29c"/>
+		<rom name="turbosub.u13" merge="turbosub.u13" size="16384" crc="350cc17a"/>
+		<rom name="turbosub.u23" merge="turbosub.u23" size="16384" crc="b1531916"/>
+		<rom name="turbosub.u33" merge="turbosub.u33" size="16384" crc="0d5130cb"/>
+		<rom name="turbosub.u2" merge="turbosub.u2" size="16384" crc="a8b8c032"/>
+		<rom name="turbosub.u12" merge="turbosub.u12" size="16384" crc="a2c4badf"/>
+		<rom name="turbosub.u22" merge="turbosub.u22" size="16384" crc="97b7cf0e"/>
+		<rom name="turbosub.u32" merge="turbosub.u32" size="16384" crc="b286710e"/>
+		<rom name="turbosub.u1" merge="turbosub.u1" size="16384" crc="88b0a7a9"/>
+		<rom name="turbosub.u11" merge="turbosub.u11" size="16384" crc="9f0ff723"/>
+		<rom name="turbosub.u21" merge="turbosub.u21" size="16384" crc="b4122fe2"/>
+		<rom name="turbosub.u31" merge="turbosub.u31" size="16384" crc="3fa15c78"/>
+		<rom name="turbosub.u9" merge="turbosub.u9" size="16384" crc="9a03eadf"/>
+		<rom name="turbosub.u19" merge="turbosub.u19" size="16384" crc="498253b8"/>
+		<rom name="turbosub.u29" merge="turbosub.u29" size="16384" crc="809c374f"/>
+		<rom name="turbosub.u39" merge="turbosub.u39" size="16384" crc="3e4e0681"/>
+		<rom name="turbosub.u8" merge="turbosub.u8" size="16384" crc="01118737"/>
+		<rom name="turbosub.u18" merge="turbosub.u18" size="16384" crc="39fd8e57"/>
+		<rom name="turbosub.u28" merge="turbosub.u28" size="16384" crc="0628586d"/>
+		<rom name="turbosub.u38" merge="turbosub.u38" size="16384" crc="7d597a7e"/>
+		<rom name="turbosub.u7" merge="turbosub.u7" size="16384" crc="50eea315"/>
+		<rom name="turbosub.u17" merge="turbosub.u17" size="16384" crc="8a9e19e6"/>
+		<rom name="turbosub.u27" merge="turbosub.u27" size="16384" crc="1c81a8d9"/>
+		<rom name="turbosub.u37" merge="turbosub.u37" size="16384" crc="59f978cb"/>
+		<rom name="turbosub.u6" merge="turbosub.u6" size="16384" crc="841e00bd"/>
+		<rom name="turbosub.u16" merge="turbosub.u16" size="16384" crc="d3b63d81"/>
+		<rom name="turbosub.u26" merge="turbosub.u26" size="16384" crc="867cfe32"/>
+		<rom name="turbosub.u36" merge="turbosub.u36" size="16384" crc="0d8ebc21"/>
+		<rom name="27s29.u123" merge="27s29.u123" size="512" crc="b2e8770e"/>
+		<rom name="6331_snd.u2" merge="6331_snd.u2" size="32" crc="f1328a5e"/>
+		<rom name="6331_rom.u74" merge="6331_rom.u74" size="32" crc="7b72b34e"/>
+		<rom name="6331_vid.u155" merge="6331_vid.u155" size="32" crc="63371737"/>
+		<video type="raster" orientation="horizontal" width="512" height="384" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="turbosubc5s" cloneof="turbosub" romof="turbosub" sourcefile="pre90s/d_esripsys.cpp">
+		<comment>Prototype</comment>
+		<description>Turbo Sub (prototype rev. TSC5*)</description>
+		<year>1985</year>
+		<manufacturer>Entertainment Sciences</manufacturer>
+		<rom name="tsc5s.u85" size="16384" crc="fac9b606"/>
+		<rom name="tsc5s.u82" size="16384" crc="fb29b769"/>
+		<rom name="tsc5s.u81" size="16384" crc="f181c64e"/>
+		<rom name="tsc5s.u87" size="16384" crc="7a0d8ea6"/>
+		<rom name="tsc5s.u86" size="16384" crc="aa6a3b01"/>
+		<rom name="tsc5s.u80" size="16384" crc="48573252"/>
+		<rom name="tsc5s.u79" size="16384" crc="456ea95d"/>
+		<rom name="tsc5s.u84" size="16384" crc="6c788f77"/>
+		<rom name="tsc5s.u83" size="16384" crc="e8419dbd"/>
+		<rom name="turbosub.u63" merge="turbosub.u63" size="16384" crc="35701532"/>
+		<rom name="27s29.u29" merge="27s29.u29" size="512" crc="d580672b"/>
+		<rom name="27s29.u28" merge="27s29.u28" size="512" crc="f7976b87"/>
+		<rom name="27s29.u27" merge="27s29.u27" size="512" crc="03ebd3ea"/>
+		<rom name="27s29.u21" merge="27s29.u21" size="512" crc="e232384b"/>
+		<rom name="27s29.u20" merge="27s29.u20" size="512" crc="0a8e44d8"/>
+		<rom name="27s29.u19" merge="27s29.u19" size="512" crc="de17e5f0"/>
+		<rom name="27s29.u18" merge="27s29.u18" size="512" crc="e33ed0a4"/>
+		<rom name="turbosub.u66" merge="turbosub.u66" size="8192" crc="8db3bcdb"/>
+		<rom name="turbosub.u69" merge="turbosub.u69" size="16384" crc="ad04193b"/>
+		<rom name="turbosub.u68" merge="turbosub.u68" size="16384" crc="72e3d09b"/>
+		<rom name="turbosub.u67" merge="turbosub.u67" size="16384" crc="f8ae82e9"/>
+		<rom name="turbosub.u44" merge="turbosub.u44" size="16384" crc="eaa05860"/>
+		<rom name="turbosub.u49" merge="turbosub.u49" size="16384" crc="b4170ac2"/>
+		<rom name="turbosub.u54" merge="turbosub.u54" size="16384" crc="bebf98d8"/>
+		<rom name="turbosub.u59" merge="turbosub.u59" size="16384" crc="9c1f4397"/>
+		<rom name="turbosub.u43" merge="turbosub.u43" size="16384" crc="5d76237c"/>
+		<rom name="turbosub.u48" merge="turbosub.u48" size="16384" crc="cea4e036"/>
+		<rom name="turbosub.u53" merge="turbosub.u53" size="16384" crc="1352d58a"/>
+		<rom name="turbosub.u58" merge="turbosub.u58" size="16384" crc="5024d83f"/>
+		<rom name="turbosub.u42" merge="turbosub.u42" size="16384" crc="057a1c72"/>
+		<rom name="turbosub.u47" merge="turbosub.u47" size="16384" crc="10def494"/>
+		<rom name="turbosub.u52" merge="turbosub.u52" size="16384" crc="070d07d6"/>
+		<rom name="turbosub.u57" merge="turbosub.u57" size="16384" crc="5ddb0458"/>
+		<rom name="turbosub.u41" merge="turbosub.u41" size="16384" crc="014bb06b"/>
+		<rom name="turbosub.u46" merge="turbosub.u46" size="16384" crc="3b866e2c"/>
+		<rom name="turbosub.u51" merge="turbosub.u51" size="16384" crc="43cdcb5c"/>
+		<rom name="turbosub.u56" merge="turbosub.u56" size="16384" crc="6d116adf"/>
+		<rom name="turbosub.u4" merge="turbosub.u4" size="16384" crc="08303604"/>
+		<rom name="turbosub.u14" merge="turbosub.u14" size="16384" crc="83b26c8d"/>
+		<rom name="turbosub.u24" merge="turbosub.u24" size="16384" crc="6bbb6cb3"/>
+		<rom name="turbosub.u34" merge="turbosub.u34" size="16384" crc="7b844f4a"/>
+		<rom name="turbosub.u3" merge="turbosub.u3" size="16384" crc="825ef29c"/>
+		<rom name="turbosub.u13" merge="turbosub.u13" size="16384" crc="350cc17a"/>
+		<rom name="turbosub.u23" merge="turbosub.u23" size="16384" crc="b1531916"/>
+		<rom name="turbosub.u33" merge="turbosub.u33" size="16384" crc="0d5130cb"/>
+		<rom name="turbosub.u2" merge="turbosub.u2" size="16384" crc="a8b8c032"/>
+		<rom name="turbosub.u12" merge="turbosub.u12" size="16384" crc="a2c4badf"/>
+		<rom name="turbosub.u22" merge="turbosub.u22" size="16384" crc="97b7cf0e"/>
+		<rom name="turbosub.u32" merge="turbosub.u32" size="16384" crc="b286710e"/>
+		<rom name="turbosub.u1" merge="turbosub.u1" size="16384" crc="88b0a7a9"/>
+		<rom name="turbosub.u11" merge="turbosub.u11" size="16384" crc="9f0ff723"/>
+		<rom name="turbosub.u21" merge="turbosub.u21" size="16384" crc="b4122fe2"/>
+		<rom name="turbosub.u31" merge="turbosub.u31" size="16384" crc="3fa15c78"/>
+		<rom name="turbosub.u9" merge="turbosub.u9" size="16384" crc="9a03eadf"/>
+		<rom name="turbosub.u19" merge="turbosub.u19" size="16384" crc="498253b8"/>
+		<rom name="turbosub.u29" merge="turbosub.u29" size="16384" crc="809c374f"/>
+		<rom name="turbosub.u39" merge="turbosub.u39" size="16384" crc="3e4e0681"/>
+		<rom name="turbosub.u8" merge="turbosub.u8" size="16384" crc="01118737"/>
+		<rom name="turbosub.u18" merge="turbosub.u18" size="16384" crc="39fd8e57"/>
+		<rom name="turbosub.u28" merge="turbosub.u28" size="16384" crc="0628586d"/>
+		<rom name="turbosub.u38" merge="turbosub.u38" size="16384" crc="7d597a7e"/>
+		<rom name="turbosub.u7" merge="turbosub.u7" size="16384" crc="50eea315"/>
+		<rom name="turbosub.u17" merge="turbosub.u17" size="16384" crc="8a9e19e6"/>
+		<rom name="turbosub.u27" merge="turbosub.u27" size="16384" crc="1c81a8d9"/>
+		<rom name="turbosub.u37" merge="turbosub.u37" size="16384" crc="59f978cb"/>
+		<rom name="turbosub.u6" merge="turbosub.u6" size="16384" crc="841e00bd"/>
+		<rom name="turbosub.u16" merge="turbosub.u16" size="16384" crc="d3b63d81"/>
+		<rom name="turbosub.u26" merge="turbosub.u26" size="16384" crc="867cfe32"/>
+		<rom name="turbosub.u36" merge="turbosub.u36" size="16384" crc="0d8ebc21"/>
+		<rom name="27s29.u123" merge="27s29.u123" size="512" crc="b2e8770e"/>
+		<rom name="6331_snd.u2" merge="6331_snd.u2" size="32" crc="f1328a5e"/>
+		<rom name="6331_rom.u74" merge="6331_rom.u74" size="32" crc="7b72b34e"/>
+		<rom name="6331_vid.u155" merge="6331_vid.u155" size="32" crc="63371737"/>
+		<video type="raster" orientation="horizontal" width="512" height="384" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="turbosubc6" cloneof="turbosub" romof="turbosub" sourcefile="pre90s/d_esripsys.cpp">
+		<comment>Prototype</comment>
+		<description>Turbo Sub (prototype rev. TSC6)</description>
+		<year>1985</year>
+		<manufacturer>Entertainment Sciences</manufacturer>
+		<rom name="u85" size="16384" crc="d37ccb06"/>
+		<rom name="u82" size="16384" crc="1596a100"/>
+		<rom name="u81" size="16384" crc="1c8e053d"/>
+		<rom name="u87" size="16384" crc="c80d0512"/>
+		<rom name="u86" size="16384" crc="8af137d3"/>
+		<rom name="u80" size="16384" crc="6f53b658"/>
+		<rom name="u79" size="16384" crc="aa6f1db6"/>
+		<rom name="u84" size="16384" crc="e856323f"/>
+		<rom name="u83" size="16384" crc="056fc173"/>
+		<rom name="u63" size="8192" crc="e85216d4"/>
+		<rom name="27s29.u29" merge="27s29.u29" size="512" crc="d580672b"/>
+		<rom name="27s29.u28" merge="27s29.u28" size="512" crc="f7976b87"/>
+		<rom name="27s29.u27" merge="27s29.u27" size="512" crc="03ebd3ea"/>
+		<rom name="27s29.u21" merge="27s29.u21" size="512" crc="e232384b"/>
+		<rom name="27s29.u20" merge="27s29.u20" size="512" crc="0a8e44d8"/>
+		<rom name="27s29.u19" merge="27s29.u19" size="512" crc="de17e5f0"/>
+		<rom name="27s29.u18" merge="27s29.u18" size="512" crc="e33ed0a4"/>
+		<rom name="turbosub.u66" merge="turbosub.u66" size="8192" crc="8db3bcdb"/>
+		<rom name="turbosub.u69" merge="turbosub.u69" size="16384" crc="ad04193b"/>
+		<rom name="turbosub.u68" merge="turbosub.u68" size="16384" crc="72e3d09b"/>
+		<rom name="turbosub.u67" merge="turbosub.u67" size="16384" crc="f8ae82e9"/>
+		<rom name="turbosub.u44" merge="turbosub.u44" size="16384" crc="eaa05860"/>
+		<rom name="turbosub.u49" merge="turbosub.u49" size="16384" crc="b4170ac2"/>
+		<rom name="turbosub.u54" merge="turbosub.u54" size="16384" crc="bebf98d8"/>
+		<rom name="turbosub.u59" merge="turbosub.u59" size="16384" crc="9c1f4397"/>
+		<rom name="turbosub.u43" merge="turbosub.u43" size="16384" crc="5d76237c"/>
+		<rom name="turbosub.u48" merge="turbosub.u48" size="16384" crc="cea4e036"/>
+		<rom name="turbosub.u53" merge="turbosub.u53" size="16384" crc="1352d58a"/>
+		<rom name="turbosub.u58" merge="turbosub.u58" size="16384" crc="5024d83f"/>
+		<rom name="turbosub.u42" merge="turbosub.u42" size="16384" crc="057a1c72"/>
+		<rom name="turbosub.u47" merge="turbosub.u47" size="16384" crc="10def494"/>
+		<rom name="turbosub.u52" merge="turbosub.u52" size="16384" crc="070d07d6"/>
+		<rom name="turbosub.u57" merge="turbosub.u57" size="16384" crc="5ddb0458"/>
+		<rom name="turbosub.u41" merge="turbosub.u41" size="16384" crc="014bb06b"/>
+		<rom name="turbosub.u46" merge="turbosub.u46" size="16384" crc="3b866e2c"/>
+		<rom name="turbosub.u51" merge="turbosub.u51" size="16384" crc="43cdcb5c"/>
+		<rom name="turbosub.u56" merge="turbosub.u56" size="16384" crc="6d116adf"/>
+		<rom name="turbosub.u4" merge="turbosub.u4" size="16384" crc="08303604"/>
+		<rom name="turbosub.u14" merge="turbosub.u14" size="16384" crc="83b26c8d"/>
+		<rom name="turbosub.u24" merge="turbosub.u24" size="16384" crc="6bbb6cb3"/>
+		<rom name="turbosub.u34" merge="turbosub.u34" size="16384" crc="7b844f4a"/>
+		<rom name="turbosub.u3" merge="turbosub.u3" size="16384" crc="825ef29c"/>
+		<rom name="turbosub.u13" merge="turbosub.u13" size="16384" crc="350cc17a"/>
+		<rom name="turbosub.u23" merge="turbosub.u23" size="16384" crc="b1531916"/>
+		<rom name="turbosub.u33" merge="turbosub.u33" size="16384" crc="0d5130cb"/>
+		<rom name="turbosub.u2" merge="turbosub.u2" size="16384" crc="a8b8c032"/>
+		<rom name="turbosub.u12" merge="turbosub.u12" size="16384" crc="a2c4badf"/>
+		<rom name="turbosub.u22" merge="turbosub.u22" size="16384" crc="97b7cf0e"/>
+		<rom name="turbosub.u32" merge="turbosub.u32" size="16384" crc="b286710e"/>
+		<rom name="turbosub.u1" merge="turbosub.u1" size="16384" crc="88b0a7a9"/>
+		<rom name="turbosub.u11" merge="turbosub.u11" size="16384" crc="9f0ff723"/>
+		<rom name="turbosub.u21" merge="turbosub.u21" size="16384" crc="b4122fe2"/>
+		<rom name="turbosub.u31" merge="turbosub.u31" size="16384" crc="3fa15c78"/>
+		<rom name="turbosub.u9" merge="turbosub.u9" size="16384" crc="9a03eadf"/>
+		<rom name="turbosub.u19" merge="turbosub.u19" size="16384" crc="498253b8"/>
+		<rom name="turbosub.u29" merge="turbosub.u29" size="16384" crc="809c374f"/>
+		<rom name="turbosub.u39" merge="turbosub.u39" size="16384" crc="3e4e0681"/>
+		<rom name="turbosub.u8" merge="turbosub.u8" size="16384" crc="01118737"/>
+		<rom name="turbosub.u18" merge="turbosub.u18" size="16384" crc="39fd8e57"/>
+		<rom name="turbosub.u28" merge="turbosub.u28" size="16384" crc="0628586d"/>
+		<rom name="turbosub.u38" merge="turbosub.u38" size="16384" crc="7d597a7e"/>
+		<rom name="turbosub.u7" merge="turbosub.u7" size="16384" crc="50eea315"/>
+		<rom name="turbosub.u17" merge="turbosub.u17" size="16384" crc="8a9e19e6"/>
+		<rom name="turbosub.u27" merge="turbosub.u27" size="16384" crc="1c81a8d9"/>
+		<rom name="turbosub.u37" merge="turbosub.u37" size="16384" crc="59f978cb"/>
+		<rom name="turbosub.u6" merge="turbosub.u6" size="16384" crc="841e00bd"/>
+		<rom name="turbosub.u16" merge="turbosub.u16" size="16384" crc="d3b63d81"/>
+		<rom name="turbosub.u26" merge="turbosub.u26" size="16384" crc="867cfe32"/>
+		<rom name="turbosub.u36" merge="turbosub.u36" size="16384" crc="0d8ebc21"/>
+		<rom name="27s29.u123" merge="27s29.u123" size="512" crc="b2e8770e"/>
+		<rom name="6331_snd.u2" merge="6331_snd.u2" size="32" crc="f1328a5e"/>
+		<rom name="6331_rom.u74" merge="6331_rom.u74" size="32" crc="7b72b34e"/>
+		<rom name="6331_vid.u155" merge="6331_vid.u155" size="32" crc="63371737"/>
+		<video type="raster" orientation="horizontal" width="512" height="384" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="turbosubc7" cloneof="turbosub" romof="turbosub" sourcefile="pre90s/d_esripsys.cpp">
+		<comment>Prototype</comment>
+		<description>Turbo Sub (prototype rev. TSC7)</description>
+		<year>1985</year>
+		<manufacturer>Entertainment Sciences</manufacturer>
+		<rom name="mem6u85.bin" size="16384" crc="30016c8b"/>
+		<rom name="mem6u82.bin" size="16384" crc="ecb01643"/>
+		<rom name="mem6u81.bin" size="16384" crc="3938bc3d"/>
+		<rom name="mem6u87.bin" size="16384" crc="3398ddfe"/>
+		<rom name="mem6u86.bin" size="16384" crc="e4835206"/>
+		<rom name="mem6u80.bin" size="16384" crc="02cffdce"/>
+		<rom name="mem6u79.bin" size="16384" crc="2a756db2"/>
+		<rom name="mem6u84.bin" size="16384" crc="51a7f19b"/>
+		<rom name="mem6u83.bin" size="16384" crc="eef7963a"/>
+		<rom name="pcb4u63.bin" merge="turbosub.u63" size="16384" crc="35701532"/>
+		<rom name="27s29.u29" merge="27s29.u29" size="512" crc="d580672b"/>
+		<rom name="27s29.u28" merge="27s29.u28" size="512" crc="f7976b87"/>
+		<rom name="27s29.u27" merge="27s29.u27" size="512" crc="03ebd3ea"/>
+		<rom name="27s29.u21" merge="27s29.u21" size="512" crc="e232384b"/>
+		<rom name="27s29.u20" merge="27s29.u20" size="512" crc="0a8e44d8"/>
+		<rom name="27s29.u19" merge="27s29.u19" size="512" crc="de17e5f0"/>
+		<rom name="27s29.u18" merge="27s29.u18" size="512" crc="e33ed0a4"/>
+		<rom name="mem6u66.bin" size="16384" crc="5091bf3d"/>
+		<rom name="mem6u69.bin" merge="turbosub.u69" size="16384" crc="ad04193b"/>
+		<rom name="mem6u68.bin" merge="turbosub.u68" size="16384" crc="72e3d09b"/>
+		<rom name="mem6u67.bin" merge="turbosub.u67" size="16384" crc="f8ae82e9"/>
+		<rom name="mem6u44.bin" size="32768" crc="0dbcf4a8"/>
+		<rom name="mem6u49.bin" size="32768" crc="68cf6096"/>
+		<rom name="mem6u54.bin" size="32768" crc="561ed51e"/>
+		<rom name="mem6u59.bin" size="32768" crc="fff98687"/>
+		<rom name="mem6u43.bin" size="32768" crc="420b5bcb"/>
+		<rom name="mem6u48.bin" size="32768" crc="03c67463"/>
+		<rom name="mem6u53.bin" size="32768" crc="5b5c4fc8"/>
+		<rom name="mem6u58.bin" size="32768" crc="3e02ef5b"/>
+		<rom name="mem6u04.bin" size="32768" crc="a42581e8"/>
+		<rom name="mem6u14.bin" size="32768" crc="52b53a20"/>
+		<rom name="mem6u24.bin" size="32768" crc="6642da40"/>
+		<rom name="mem6u34.bin" size="32768" crc="6e230a0a"/>
+		<rom name="mem6u03.bin" size="32768" crc="ed5193ce"/>
+		<rom name="mem6u13.bin" size="32768" crc="26e71525"/>
+		<rom name="mem6u23.bin" size="32768" crc="8ce207c5"/>
+		<rom name="mem6u33.bin" size="32768" crc="ad12a7ae"/>
+		<rom name="mem6u09.bin" size="32768" crc="117811ec"/>
+		<rom name="mem6u19.bin" size="32768" crc="5c9f6c06"/>
+		<rom name="mem6u29.bin" size="32768" crc="e6414c30"/>
+		<rom name="mem6u39.bin" size="32768" crc="f61c0b65"/>
+		<rom name="mem6u08.bin" size="32768" crc="b3fb8861"/>
+		<rom name="mem6u18.bin" size="32768" crc="4adff11d"/>
+		<rom name="mem6u28.bin" size="32768" crc="7702b849"/>
+		<rom name="mem6u38.bin" size="32768" crc="138dbe03"/>
+		<rom name="27s29.u123" merge="27s29.u123" size="512" crc="b2e8770e"/>
+		<rom name="6331_snd.u2" merge="6331_snd.u2" size="32" crc="f1328a5e"/>
+		<rom name="6331_rom.u74" merge="6331_rom.u74" size="32" crc="7b72b34e"/>
+		<rom name="6331_vid.u155" merge="6331_vid.u155" size="32" crc="63371737"/>
+		<video type="raster" orientation="horizontal" width="512" height="384" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="turbosubc8" cloneof="turbosub" romof="turbosub" sourcefile="pre90s/d_esripsys.cpp">
+		<comment>Prototype</comment>
+		<description>Turbo Sub (prototype rev. TSC8)</description>
+		<year>1985</year>
+		<manufacturer>Entertainment Sciences</manufacturer>
+		<rom name="tsc8.u85" size="16384" crc="f27d048e"/>
+		<rom name="tsc8.u82" size="16384" crc="059c48de"/>
+		<rom name="tsc8.u81" size="16384" crc="3676ab4e"/>
+		<rom name="tsc8.u87" size="16384" crc="1a1c4d84"/>
+		<rom name="tsc8.u86" size="16384" crc="84ed1936"/>
+		<rom name="tsc8.u80" size="16384" crc="9c24469b"/>
+		<rom name="tsc8.u79" size="16384" crc="a547128b"/>
+		<rom name="tsc8.u84" size="16384" crc="f3b5353d"/>
+		<rom name="tsc8.u83" size="16384" crc="48ae5676"/>
+		<rom name="pcb4u63.bin" merge="turbosub.u63" size="16384" crc="35701532"/>
+		<rom name="27s29.u29" merge="27s29.u29" size="512" crc="d580672b"/>
+		<rom name="27s29.u28" merge="27s29.u28" size="512" crc="f7976b87"/>
+		<rom name="27s29.u27" merge="27s29.u27" size="512" crc="03ebd3ea"/>
+		<rom name="27s29.u21" merge="27s29.u21" size="512" crc="e232384b"/>
+		<rom name="27s29.u20" merge="27s29.u20" size="512" crc="0a8e44d8"/>
+		<rom name="27s29.u19" merge="27s29.u19" size="512" crc="de17e5f0"/>
+		<rom name="27s29.u18" merge="27s29.u18" size="512" crc="e33ed0a4"/>
+		<rom name="mem6u66.bin" size="16384" crc="5091bf3d"/>
+		<rom name="mem6u69.bin" merge="turbosub.u69" size="16384" crc="ad04193b"/>
+		<rom name="mem6u68.bin" merge="turbosub.u68" size="16384" crc="72e3d09b"/>
+		<rom name="mem6u67.bin" merge="turbosub.u67" size="16384" crc="f8ae82e9"/>
+		<rom name="mem6u44.bin" size="32768" crc="0dbcf4a8"/>
+		<rom name="mem6u49.bin" size="32768" crc="68cf6096"/>
+		<rom name="mem6u54.bin" size="32768" crc="561ed51e"/>
+		<rom name="mem6u59.bin" size="32768" crc="fff98687"/>
+		<rom name="mem6u43.bin" size="32768" crc="420b5bcb"/>
+		<rom name="mem6u48.bin" size="32768" crc="03c67463"/>
+		<rom name="mem6u53.bin" size="32768" crc="5b5c4fc8"/>
+		<rom name="mem6u58.bin" size="32768" crc="3e02ef5b"/>
+		<rom name="mem6u04.bin" size="32768" crc="a42581e8"/>
+		<rom name="mem6u14.bin" size="32768" crc="52b53a20"/>
+		<rom name="mem6u24.bin" size="32768" crc="6642da40"/>
+		<rom name="mem6u34.bin" size="32768" crc="6e230a0a"/>
+		<rom name="mem6u03.bin" size="32768" crc="ed5193ce"/>
+		<rom name="mem6u13.bin" size="32768" crc="26e71525"/>
+		<rom name="mem6u23.bin" size="32768" crc="8ce207c5"/>
+		<rom name="mem6u33.bin" size="32768" crc="ad12a7ae"/>
+		<rom name="mem6u09.bin" size="32768" crc="117811ec"/>
+		<rom name="mem6u19.bin" size="32768" crc="5c9f6c06"/>
+		<rom name="mem6u29.bin" size="32768" crc="e6414c30"/>
+		<rom name="mem6u39.bin" size="32768" crc="f61c0b65"/>
+		<rom name="mem6u08.bin" size="32768" crc="b3fb8861"/>
+		<rom name="mem6u18.bin" size="32768" crc="4adff11d"/>
+		<rom name="mem6u28.bin" size="32768" crc="7702b849"/>
+		<rom name="mem6u38.bin" size="32768" crc="138dbe03"/>
+		<rom name="27s29.u123" merge="27s29.u123" size="512" crc="b2e8770e"/>
+		<rom name="6331_snd.u2" merge="6331_snd.u2" size="32" crc="f1328a5e"/>
+		<rom name="6331_rom.u74" merge="6331_rom.u74" size="32" crc="7b72b34e"/>
+		<rom name="6331_vid.u155" merge="6331_vid.u155" size="32" crc="63371737"/>
+		<video type="raster" orientation="horizontal" width="512" height="384" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="turbosub" sourcefile="pre90s/d_esripsys.cpp">
+		<comment>Prototype</comment>
+		<description>Turbo Sub (prototype rev. TSCA)</description>
+		<year>1985</year>
+		<manufacturer>Entertainment Sciences</manufacturer>
+		<rom name="turbosub.u85" size="16384" crc="eabb9509"/>
+		<rom name="turbosub.u82" size="16384" crc="de32eb6f"/>
+		<rom name="turbosub.u81" size="16384" crc="9ae09613"/>
+		<rom name="turbosub.u87" size="16384" crc="ad2284f7"/>
+		<rom name="turbosub.u86" size="16384" crc="4f51e6fd"/>
+		<rom name="turbosub.u80" size="16384" crc="ff2e2870"/>
+		<rom name="turbosub.u79" size="16384" crc="13680923"/>
+		<rom name="turbosub.u84" size="16384" crc="7059842d"/>
+		<rom name="turbosub.u83" size="16384" crc="31b86fc6"/>
+		<rom name="turbosub.u63" size="16384" crc="35701532"/>
+		<rom name="27s29.u29" size="512" crc="d580672b"/>
+		<rom name="27s29.u28" size="512" crc="f7976b87"/>
+		<rom name="27s29.u27" size="512" crc="03ebd3ea"/>
+		<rom name="27s29.u21" size="512" crc="e232384b"/>
+		<rom name="27s29.u20" size="512" crc="0a8e44d8"/>
+		<rom name="27s29.u19" size="512" crc="de17e5f0"/>
+		<rom name="27s29.u18" size="512" crc="e33ed0a4"/>
+		<rom name="turbosub.u66" size="8192" crc="8db3bcdb"/>
+		<rom name="turbosub.u69" size="16384" crc="ad04193b"/>
+		<rom name="turbosub.u68" size="16384" crc="72e3d09b"/>
+		<rom name="turbosub.u67" size="16384" crc="f8ae82e9"/>
+		<rom name="turbosub.u44" size="16384" crc="eaa05860"/>
+		<rom name="turbosub.u49" size="16384" crc="b4170ac2"/>
+		<rom name="turbosub.u54" size="16384" crc="bebf98d8"/>
+		<rom name="turbosub.u59" size="16384" crc="9c1f4397"/>
+		<rom name="turbosub.u43" size="16384" crc="5d76237c"/>
+		<rom name="turbosub.u48" size="16384" crc="cea4e036"/>
+		<rom name="turbosub.u53" size="16384" crc="1352d58a"/>
+		<rom name="turbosub.u58" size="16384" crc="5024d83f"/>
+		<rom name="turbosub.u42" size="16384" crc="057a1c72"/>
+		<rom name="turbosub.u47" size="16384" crc="10def494"/>
+		<rom name="turbosub.u52" size="16384" crc="070d07d6"/>
+		<rom name="turbosub.u57" size="16384" crc="5ddb0458"/>
+		<rom name="turbosub.u41" size="16384" crc="014bb06b"/>
+		<rom name="turbosub.u46" size="16384" crc="3b866e2c"/>
+		<rom name="turbosub.u51" size="16384" crc="43cdcb5c"/>
+		<rom name="turbosub.u56" size="16384" crc="6d116adf"/>
+		<rom name="turbosub.u4" size="16384" crc="08303604"/>
+		<rom name="turbosub.u14" size="16384" crc="83b26c8d"/>
+		<rom name="turbosub.u24" size="16384" crc="6bbb6cb3"/>
+		<rom name="turbosub.u34" size="16384" crc="7b844f4a"/>
+		<rom name="turbosub.u3" size="16384" crc="825ef29c"/>
+		<rom name="turbosub.u13" size="16384" crc="350cc17a"/>
+		<rom name="turbosub.u23" size="16384" crc="b1531916"/>
+		<rom name="turbosub.u33" size="16384" crc="0d5130cb"/>
+		<rom name="turbosub.u2" size="16384" crc="a8b8c032"/>
+		<rom name="turbosub.u12" size="16384" crc="a2c4badf"/>
+		<rom name="turbosub.u22" size="16384" crc="97b7cf0e"/>
+		<rom name="turbosub.u32" size="16384" crc="b286710e"/>
+		<rom name="turbosub.u1" size="16384" crc="88b0a7a9"/>
+		<rom name="turbosub.u11" size="16384" crc="9f0ff723"/>
+		<rom name="turbosub.u21" size="16384" crc="b4122fe2"/>
+		<rom name="turbosub.u31" size="16384" crc="3fa15c78"/>
+		<rom name="turbosub.u9" size="16384" crc="9a03eadf"/>
+		<rom name="turbosub.u19" size="16384" crc="498253b8"/>
+		<rom name="turbosub.u29" size="16384" crc="809c374f"/>
+		<rom name="turbosub.u39" size="16384" crc="3e4e0681"/>
+		<rom name="turbosub.u8" size="16384" crc="01118737"/>
+		<rom name="turbosub.u18" size="16384" crc="39fd8e57"/>
+		<rom name="turbosub.u28" size="16384" crc="0628586d"/>
+		<rom name="turbosub.u38" size="16384" crc="7d597a7e"/>
+		<rom name="turbosub.u7" size="16384" crc="50eea315"/>
+		<rom name="turbosub.u17" size="16384" crc="8a9e19e6"/>
+		<rom name="turbosub.u27" size="16384" crc="1c81a8d9"/>
+		<rom name="turbosub.u37" size="16384" crc="59f978cb"/>
+		<rom name="turbosub.u6" size="16384" crc="841e00bd"/>
+		<rom name="turbosub.u16" size="16384" crc="d3b63d81"/>
+		<rom name="turbosub.u26" size="16384" crc="867cfe32"/>
+		<rom name="turbosub.u36" size="16384" crc="0d8ebc21"/>
+		<rom name="27s29.u123" size="512" crc="b2e8770e"/>
+		<rom name="6331_snd.u2" size="32" crc="f1328a5e"/>
+		<rom name="6331_rom.u74" size="32" crc="7b72b34e"/>
+		<rom name="6331_vid.u155" size="32" crc="63371737"/>
+		<video type="raster" orientation="horizontal" width="512" height="384" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="turkhunt" sourcefile="pst90s/d_seta2.cpp">

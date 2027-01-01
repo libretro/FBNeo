@@ -687,6 +687,7 @@ DRV		BurnDrvsnes_Aerobiz2;
 DRV		BurnDrvAeroboto;
 DRV		BurnDrvAerolitos;
 DRV		BurnDrvAerolitol;
+DRV		BurnSpecAethersub;
 DRV		BurnDrvnes_aethos;
 DRV		BurnSpecAftrailsim;
 DRV		BurnSpecAfterburner;
@@ -1010,6 +1011,7 @@ DRV		BurnDrvAliensyn5;
 DRV		BurnDrvAliensynj;
 DRV		BurnDrvAliensyn7;
 DRV		BurnDrvnes_aliensyndrome;
+DRV		BurnDrvs32x_avsp3d;
 DRV		BurnDrvCpsAvspa;
 DRV		BurnDrvsnes_Alienvsprede;
 DRV		BurnDrvCpsAvspd;
@@ -1160,6 +1162,7 @@ DRV		BurnSpecAmazRock;
 DRV		BurnDrvcv_amzsnake;
 DRV		BurnDrvsnes_Amspidermante;
 DRV		BurnDrvsnes_Amspidermanj;
+DRV		BurnDrvs32x_spidwof;
 DRV		BurnDrvnes_amazorundiej;
 DRV		BurnDrvnes_amazorundie;
 DRV		BurnDrvnes_ambersa;
@@ -1343,6 +1346,7 @@ DRV		BurnDrvApb6;
 DRV		BurnDrvApb;
 DRV		BurnSpecapb;
 DRV		BurnDrvMSX_apeman;
+DRV		BurnSpecApexdrift;
 DRV		BurnSpecApozombie;
 DRV		BurnDrvAponow;
 DRV		BurnDrvsnes_Apocalypse2piko;
@@ -2956,6 +2960,7 @@ DRV		BurnDrvmd_bladeven;
 DRV		BurnDrvmd_bladevens;
 DRV		BurnDrvMSX_blaggerenh;
 DRV		BurnDrvMSX_blagger;
+DRV		BurnDrvs32x_blakestone;
 DRV		BurnSpecBlam;
 DRV		BurnDrvBlandiap;
 DRV		BurnDrvBlandia;
@@ -3607,10 +3612,10 @@ DRV		BurnSpecBruceleerx;
 DRV		BurnDrvgba_brucelee;
 DRV		BurnDrvgba_bruceleeu;
 DRV		BurnDrvsnes_Brunswickworldtoc;
-DRV		BurnDrvs32x_brutal;
 DRV		BurnDrvsnes_Brutale;
 DRV		BurnDrvsnes_Brutal;
 DRV		BurnDrvsnes_Brzombies;
+DRV		BurnDrvs32x_brutal;
 DRV		BurnDrvmd_brutal;
 DRV		BurnDrvmd_brutalu;
 DRV		BurnDrvBrutforc;
@@ -6274,6 +6279,7 @@ DRV		BurnDrvDoab;
 DRV		BurnDrvDoa;
 DRV		BurnDrvDoapp;
 DRV		BurnDrvDoappk;
+DRV		BurnDrvs32x_deadsector;
 DRV		BurnSpecDeadspace;
 DRV		BurnDrvgba_dead2rgt;
 DRV		BurnDrvgba_dead2rgtu;
@@ -7297,6 +7303,7 @@ DRV		BurnDrvsnes_doomj;
 DRV		BurnDrvs32x_doom;
 DRV		BurnDrvsnes_doom;
 DRV		BurnDrvgba_doompctc;
+DRV		BurnDrvs32x_doom32xr;
 DRV		BurnDrvsnes_doomfx3;
 DRV		BurnDrvgba_doom2;
 DRV		BurnDrvgba_doom2u;
@@ -7556,6 +7563,7 @@ DRV		BurnDrvnes_dragobal3gokdenj;
 DRV		BurnDrvnes_dragobal3gokdentp;
 DRV		BurnDrvnes_dragobal3gokdents;
 DRV		BurnDrvnes_dragobal3gokden;
+DRV		BurnDrvs32x_dragballadv;
 DRV		BurnDrvgba_dballgt;
 DRV		BurnDrvDbza;
 DRV		BurnDrvDbz;
@@ -7853,6 +7861,7 @@ DRV		BurnSpecDruid;
 DRV		BurnSpecDruid2;
 DRV		BurnDrvfds_druid;
 DRV		BurnDrvfds_druiden;
+DRV		BurnDrvs32x_drunkbowling;
 DRV		BurnDrvCdsteljn;
 DRV		BurnSpecBodyguard;
 DRV		BurnDrvsnes_dsp1b;
@@ -9392,6 +9401,8 @@ DRV		BurnDrvFiretrapa;
 DRV		BurnDrvFiretrap;
 DRV		BurnDrvMSX_fireball;
 DRV		BurnDrvFirebeas;
+DRV		BurnSpecFireflien;
+DRV		BurnSpecFireflies;
 DRV		BurnSpecFirefly;
 DRV		BurnDrvMSX_firehawk;
 DRV		BurnDrvnes_firehouserescue;
@@ -10487,6 +10498,7 @@ DRV		BurnDrvnes_genuinemonkey;
 DRV		BurnDrvGeostorm;
 DRV		BurnDrvGeostorma;
 DRV		BurnSpecGcstrongman;
+DRV		BurnSpecGeomzx;
 DRV		BurnDrvgba_geodasadv;
 DRV		BurnDrvmd_georgeko;
 DRV		BurnDrvsnes_Georgeforemane;
@@ -11431,6 +11443,7 @@ DRV		BurnDrvsg1k_guzzlert;
 DRV		BurnDrvGuzzler;
 DRV		BurnSpecGvolcano;
 DRV		BurnDrvGalap2;
+DRV		BurnSpecGyzx;
 DRV		BurnDrvgba_gyakusaia;
 DRV		BurnDrvgba_gyakusai;
 DRV		BurnDrvgba_gyakusa2;
@@ -13818,6 +13831,7 @@ DRV		BurnDrvgba_kissxkis;
 DRV		BurnDrvnes_kiterdaij;
 DRV		BurnDrvnes_kiterdai;
 DRV		BurnDrvKittenk;
+DRV		BurnSpecKitkwest;
 DRV		BurnDrvfds_kittentale;
 DRV		BurnDrvnes_kitty;
 DRV		BurnDrvnes_kittyscatch;
@@ -16100,7 +16114,6 @@ DRV		BurnDrvmd_megamanfix;
 DRV		BurnSpecMmmv2;
 DRV		BurnDrvmd_mmworld;
 DRV		BurnDrvmd_mmworld2;
-DRV		BurnDrvs32x_megamw2;
 DRV		BurnDrvmd_megameatboy;
 DRV		BurnDrvmd_mindtris;
 DRV		BurnDrvmd_megapang;
@@ -16574,6 +16587,7 @@ DRV		BurnDrvmd_mightmg3;
 DRV		BurnDrvsnes_Mightmagic3;
 DRV		BurnDrvmd_mightmag;
 DRV		BurnDrvgba_mightybz;
+DRV		BurnSpecMbmbjack;
 DRV		BurnDrvnes_mightybombjack;
 DRV		BurnSpecMightyff;
 DRV		BurnDrvnes_mightfinfigc;
@@ -17183,9 +17197,9 @@ DRV		BurnDrvgba_mkau;
 DRV		BurnDrvmd_mkae;
 DRV		BurnDrvsnes_Mkae;
 DRV		BurnDrvmd_mkaee;
+DRV		BurnDrvs32x_mk2e;
 DRV		BurnDrvsms_mk2;
 DRV		BurnDrvsnes_Mkiie;
-DRV		BurnDrvs32x_mk2e;
 DRV		BurnDrvs32x_mk2;
 DRV		BurnDrvMk2rev4;
 DRV		BurnDrvMk2r11;
@@ -17410,6 +17424,7 @@ DRV		BurnSpecMrweems;
 DRV		BurnSpecMrwimpy;
 DRV		BurnDrvMSX_mrwong;
 DRV		BurnDrvDonight;
+DRV		BurnDrvs32x_mrboom32x;
 DRV		BurnDrvMrsdyna;
 DRV		BurnDrvMspactwin;
 DRV		BurnDrvMspactwina;
@@ -17821,7 +17836,6 @@ DRV		BurnDrvsnes_Nbajam;
 DRV		BurnDrvgg_nbajam;
 DRV		BurnDrvsnes_Nbajamtee;
 DRV		BurnDrvsnes_Nbajamte;
-DRV		BurnDrvs32x_nbajamte;
 DRV		BurnDrvgba_nbajam;
 DRV		BurnDrvNbajamexa;
 DRV		BurnDrvNbajamex;
@@ -17839,6 +17853,7 @@ DRV		BurnDrvNbajamte4;
 DRV		BurnDrvNbajamte;
 DRV		BurnDrvgg_nbajamte;
 DRV		BurnDrvmd_nbajamte;
+DRV		BurnDrvs32x_nbajamte;
 DRV		BurnDrvmd_nbajamtef;
 DRV		BurnDrvsnes_Nbalive95e;
 DRV		BurnDrvmd_nbaliv95;
@@ -17990,6 +18005,7 @@ DRV		BurnDrvNeotet;
 DRV		BurnDrvNeo3ddmo;
 DRV		BurnDrvngpc_ngp;
 DRV		BurnDrvNgcdtdd0;
+DRV		BurnDrvs32x_neondrift;
 DRV		BurnDrvMSX_neonrev;
 DRV		BurnDrvgba_neonnoir;
 DRV		BurnDrvgba_neoromnca;
@@ -19784,7 +19800,6 @@ DRV		BurnDrvgba_pitfallef;
 DRV		BurnDrvgba_pitfalle;
 DRV		BurnDrvgba_pitfalleu;
 DRV		BurnDrvgba_pitfall;
-DRV		BurnDrvs32x_pitfall;
 DRV		BurnDrvmd_pitfall2600;
 DRV		BurnDrvmd_pitfall2600r;
 DRV		BurnDrvPitfall2;
@@ -19808,6 +19823,7 @@ DRV		BurnDrva26_pitfall;
 DRV		BurnDrvmd_pitfall;
 DRV		BurnDrvsnes_Pitfallmayatp;
 DRV		BurnDrvmd_pitfallu;
+DRV		BurnDrvs32x_pitfall;
 DRV		BurnDrvsnes_Pitfallmaya;
 DRV		BurnDrvsms_pitfightb;
 DRV		BurnDrvsms_pitfight;
@@ -20381,6 +20397,8 @@ DRV		BurnDrvsnes_Princepersia2;
 DRV		BurnDrvmd_ppersia2r;
 DRV		BurnDrvmd_ppersia2;
 DRV		BurnDrvmd_ppersia2s;
+DRV		BurnDrvs32x_ppersia232x;
+DRV		BurnDrvs32x_ppersia32x;
 DRV		BurnDrvsnes_Princepersiar;
 DRV		BurnSpecPrince;
 DRV		BurnDrvgg_prgarden;
@@ -20393,6 +20411,7 @@ DRV		BurnDrvcv_princessquest;
 DRV		BurnDrvnes_princtominsalki;
 DRV		BurnDrvmd_pringles;
 DRV		BurnSpecPrism;
+DRV		BurnSpecPrismatic;
 DRV		BurnSpecPrisriot;
 DRV		BurnDrvmd_prisonelamd;
 DRV		BurnDrvcv_prisonofwar;
@@ -21315,6 +21334,7 @@ DRV		BurnDrvRayforce;
 DRV		BurnDrvRayforcej;
 DRV		BurnDrvRaycrisj;
 DRV		BurnDrvRaycris;
+DRV		BurnDrvs32x_rayman32x;
 DRV		BurnDrvgba_rayman10;
 DRV		BurnDrvgba_rayman10u;
 DRV		BurnDrvgba_rayman3;
@@ -22253,6 +22273,7 @@ DRV		BurnDrvmd_manover;
 DRV		BurnDrvSsmissin;
 DRV		BurnSpecStunrun128;
 DRV		BurnSpecStunrun48;
+DRV		BurnDrvs32x_stunrunner;
 DRV		BurnDrvSvgpcb;
 DRV		BurnDrvSvghk;
 #if defined FBNEO_DEBUG
@@ -22384,6 +22405,7 @@ DRV		BurnDrvmd_samesame;
 DRV		BurnDrvSamesame;
 DRV		BurnDrvSamesamenh;
 DRV		BurnDrvSamesame2;
+DRV		BurnSpecSamera;
 DRV		BurnDrvsms_sangoku3;
 DRV		BurnDrvcv_sammylf;
 DRV		BurnDrvcv_sammylfa;
@@ -24095,7 +24117,6 @@ DRV		BurnDrvmd_sonicpir;
 DRV		BurnDrvmd_sonicp;
 DRV		BurnDrvsnes_Sonichedgehog;
 DRV		BurnDrvgg_sonicj;
-DRV		BurnDrvs32x_sonic;
 DRV		BurnDrvgg_sonicp;
 DRV		BurnDrvmd_sonictlw;
 DRV		BurnDrvmd_sonic2p11;
@@ -24118,6 +24139,7 @@ DRV		BurnDrvmd_sonic3u;
 DRV		BurnDrvmd_s3comp;
 DRV		BurnDrvmd_s3compes;
 DRV		BurnDrvmd_sonic31;
+DRV		BurnDrvs32x_sonic32x;
 DRV		BurnDrvsms_sonicc;
 DRV		BurnDrvsms_sonici131fm;
 DRV		BurnDrvsms_sspin;
@@ -24297,8 +24319,8 @@ DRV		BurnDrvSpacegunu;
 DRV		BurnDrvSpacegun;
 DRV		BurnSpecsharrier;
 DRV		BurnDrvSharrier1;
-DRV		BurnDrvsms_sharrier;
 DRV		BurnDrvs32x_sharriere;
+DRV		BurnDrvsms_sharrier;
 DRV		BurnDrvnes_spaceharrier;
 DRV		BurnDrvpce_sharrier;
 DRV		BurnDrvs32x_sharrier;
@@ -24523,6 +24545,7 @@ DRV		BurnDrvSpectarrf;
 DRV		BurnDrvSpectar;
 DRV		BurnSpecSpectipede;
 DRV		BurnDrvsnes_Spectre;
+DRV		BurnSpecSpectroid;
 DRV		BurnDrvcv_spectron;
 DRV		BurnDrvSpec2kh;
 DRV		BurnDrvSpec2k;
@@ -24945,7 +24968,6 @@ DRV		BurnDrvStartrkd;
 DRV		BurnDrvStartrks;
 DRV		BurnDrvsnes_Stcrosstimee;
 DRV		BurnDrvsnes_Stcrosstime;
-DRV		BurnDrvs32x_stfleet;
 DRV		BurnDrvsnes_Ststarfleete;
 DRV		BurnDrvsnes_Ststarfleetg;
 DRV		BurnDrvsnes_Ststarfleet;
@@ -24957,6 +24979,7 @@ DRV		BurnDrvnes_startrevfinfr;
 DRV		BurnDrvnes_startre25tann;
 DRV		BurnDrvmd_stds9;
 DRV		BurnDrvmd_stds9u;
+DRV		BurnDrvs32x_stfleet;
 DRV		BurnDrvcv_startrek;
 DRV		BurnDrvcv_startreka;
 DRV		BurnDrvnes_startrenexgen;
@@ -25021,6 +25044,8 @@ DRV		BurnDrvgba_starx;
 DRV		BurnDrvgba_starxu;
 DRV		BurnSpecStarball;
 DRV		BurnDrvMSX_starbugg;
+DRV		BurnSpecStarburnen;
+DRV		BurnSpecStarburnes;
 DRV		BurnDrvcv_starcom;
 DRV		BurnDrvnes_stardomwar;
 DRV		BurnSpecStardust;
@@ -25653,6 +25678,7 @@ DRV		BurnDrvsms_striderd;
 DRV		BurnDrvStrider2a;
 DRV		BurnDrvStrider2;
 DRV		BurnDrvStrider2u;
+DRV		BurnSpecStriderdx;
 DRV		BurnDrvCpsStriderus01;
 DRV		BurnDrvCpsStriderjr;
 DRV		BurnDrvCpsStriderj;
@@ -27483,6 +27509,7 @@ DRV		BurnDrvTempest2;
 DRV		BurnDrvTempest3;
 DRV		BurnDrvTempest;
 DRV		BurnDrva26_tempest;
+DRV		BurnDrvs32x_tempest2k;
 DRV		BurnDrvsms_tempest2k;
 DRV		BurnDrvTempall;
 DRV		BurnDrvTemptube;
@@ -27760,7 +27787,6 @@ DRV		BurnDrvgba_jimnvsjn;
 DRV		BurnDrvRobby;
 DRV		BurnDrvAlphaxz;
 DRV		BurnDrvmrflea;
-DRV		BurnDrvs32x_spidwof;
 DRV		BurnDrvAnteateruk;
 DRV		BurnDrvAstyanax;
 DRV		BurnDrvAstyanaxa;
@@ -27881,6 +27907,7 @@ DRV		BurnDrvCpsKodda;
 DRV		BurnDrvCpsKodr2;
 DRV		BurnDrvCpsKod;
 DRV		BurnDrvKof94bs;
+DRV		BurnDrvKof94giga;
 DRV		BurnDrvKof94rz;
 DRV		BurnDrvKof94nr2;
 DRV		BurnDrvKof94;
@@ -28569,6 +28596,7 @@ DRV		BurnDrvTokia;
 DRV		BurnDrvsnes_Tokiac;
 DRV		BurnDrvTokisens;
 DRV		BurnDrvTokisensa;
+DRV		BurnSpecTokizx;
 DRV		BurnDrvmd_tokis;
 DRV		BurnDrvmd_toki1;
 DRV		BurnDrvmd_toki;
@@ -29120,6 +29148,13 @@ DRV		BurnDrvmd_toutruns;
 DRV		BurnDrvmd_toutrunp;
 DRV		BurnDrvmd_toutrunch;
 DRV		BurnSpecTurboskate;
+DRV		BurnDrvTurbosubb8;
+DRV		BurnDrvTurbosubc5;
+DRV		BurnDrvTurbosubc5s;
+DRV		BurnDrvTurbosubc6;
+DRV		BurnDrvTurbosubc7;
+DRV		BurnDrvTurbosubc8;
+DRV		BurnDrvTurbosub;
 DRV		BurnSpecTurbothetortoise;
 DRV		BurnSpecTurbothetortoise30th;
 DRV		BurnDrvsnes_Turbotoons;
@@ -30484,6 +30519,7 @@ DRV		BurnDrvsnes_Wolf3d;
 DRV		BurnDrvsnes_Wolf3dj;
 DRV		BurnDrvgba_wolfn3d;
 DRV		BurnDrvmd_wolfstn3d;
+DRV		BurnDrvs32x_wolf3d32x;
 DRV		BurnDrvgba_wolfn3denh;
 DRV		BurnDrvnes_wolfling;
 DRV		BurnDrvsnes_Wolf3dh;
@@ -30822,10 +30858,10 @@ DRV		BurnSpecwwfwresmania;
 DRV		BurnDrvsms_wwfsteel;
 DRV		BurnDrvsnes_Wwfwrestlemaniaarcadee;
 DRV		BurnDrvmd_wwfag;
-DRV		BurnDrvs32x_wwfwma;
 DRV		BurnDrvsnes_Wwfwrestlemaniaarcade;
 DRV		BurnDrvmd_wwfagp;
 DRV		BurnDrvgg_wwfsteel;
+DRV		BurnDrvs32x_wwfwma;
 DRV		BurnDrvWwfmanac;
 DRV		BurnDrvWwfmaniap;
 DRV		BurnDrvWwfmaniac;
@@ -32286,6 +32322,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvAeroboto,			// Aeroboto
 	&BurnDrvAerolitos,			// Aerolitos (Spanish bootleg of Asteroids)
 	&BurnDrvAerolitol,			// Aerolitos Espaciales (Spanish bootleg of Asteroids)
+	&BurnSpecAethersub,			// Aether Sub (English/Spanish) (128K) (HB)
 	&BurnDrvnes_aethos,			// Aethos (HB, v1.1)
 	&BurnSpecAftrailsim,		// African Trail Simulator (Spanish) (48K-128K)
 	&BurnSpecAfterburner,		// After Burner (128K)
@@ -32294,7 +32331,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvAburner131,			// After Burner (VER 1.31, deluxe/upright)
 	&BurnDrvAburner,			// After Burner (VER 1.32, deluxe/upright)
 	&BurnDrvsms_aburner,		// After Burner (World)
-	&BurnDrvs32x_aburnere,		// After Burner Complete (Europe)
+	&BurnDrvs32x_aburnere,		// After Burner Complete (Euro)
 	&BurnDrvs32x_aburner,		// After Burner Complete ~ After Burner (Japan, USA)
 	&BurnDrvmd_aburner2,		// After Burner II (Euro, USA)
 	&BurnDrvAburner2g,			// After Burner II (German, VER 2.01, deluxe/upright)
@@ -32609,6 +32646,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvAliensynj,			// Alien Syndrome (set 6, Japan, new, System 16B, FD1089A 317-0033)
 	&BurnDrvAliensyn7,			// Alien Syndrome (set 7, System 16B, MC-8123B 317-00xx)
 	&BurnDrvnes_aliensyndrome,	// Alien Syndrome (USA)
+	&BurnDrvs32x_avsp3d,		// Alien vs Predator 32X (HB, v1.0.3)
 	&BurnDrvCpsAvspa,			// Alien vs. Predator (Asia 940520)
 	&BurnDrvsnes_Alienvsprede,	// Alien vs. Predator (Euro)
 	&BurnDrvCpsAvspd,			// Alien vs. Predator (Europe 940520 Phoenix Edition) (bootleg)
@@ -32759,6 +32797,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvcv_amzsnake,		// Amazing Snake (HB, v0.9)
 	&BurnDrvsnes_Amspidermante,	// Amazing Spider-Man, The: Lethal Foes (Hack, English)
 	&BurnDrvsnes_Amspidermanj,	// Amazing Spider-Man, The: Lethal Foes (Japan)
+	&BurnDrvs32x_spidwof,		// Amazing Spider-Man, The: Web of Fire (USA)
 	&BurnDrvnes_amazorundiej,	// Amazon's Running Diet (HB, Japan)
 	&BurnDrvnes_amazorundie,	// Amazon's Running Diet (HB, USA)
 	&BurnDrvnes_ambersa,		// Amber's Super Adventure (HB, v1.1)
@@ -32942,6 +32981,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvApb,				// APB - All Points Bulletin (rev 7)
 	&BurnSpecapb,				// APB: All Points Bulletin (128K)
 	&BurnDrvMSX_apeman,			// Apeman Strikes Again, The (Euro)
+	&BurnSpecApexdrift,			// Apex Drift (English/Spanish) (128K) (HB)
 	&BurnSpecApozombie,			// Apocalipsis Zombie (Spanish) (128K) (HB, v29)
 	&BurnDrvAponow,				// Apocaljpse Now (bootleg of Rescue)
 	&BurnDrvsnes_Apocalypse2piko,// Apocalypse II (Euro) (Piko)
@@ -34555,6 +34595,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvmd_bladevens,		// Blades Of Vengeance (Hack, Spanish)
 	&BurnDrvMSX_blaggerenh,		// Blagger Enhanced (Hack)
 	&BurnDrvMSX_blagger,		// Blagger MSX (Japan)
+	&BurnDrvs32x_blakestone,	// Blake Stone: Planet Strike 32X (HB)
 	&BurnSpecBlam,				// BLAM (128K)
 	&BurnDrvBlandiap,			// Blandia (prototype)
 	&BurnDrvBlandia,			// Blandia
@@ -35206,10 +35247,10 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvgba_brucelee,		// Bruce Lee: Return of the Legend (Europe, M5)
 	&BurnDrvgba_bruceleeu,		// Bruce Lee: Return of the Legend (USA)
 	&BurnDrvsnes_Brunswickworldtoc,// Brunswick World - Tournament of Champions (USA)
-	&BurnDrvs32x_brutal,		// Brutal - Above the Claw (USA)
 	&BurnDrvsnes_Brutale,		// Brutal - Paws of Fury (Euro)
 	&BurnDrvsnes_Brutal,		// Brutal - Paws of Fury (USA)
 	&BurnDrvsnes_Brzombies,		// Brutal Zombies Ate My Neighbors (Hack, v3.0)
+	&BurnDrvs32x_brutal,		// Brutal: Above the Claw (USA)
 	&BurnDrvmd_brutal,			// Brutal: Paws of Fury (Euro)
 	&BurnDrvmd_brutalu,			// Brutal: Paws of Fury (USA)
 	&BurnDrvBrutforc,			// Brute Force
@@ -37016,7 +37057,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvcv_cavenger,		// Cosmic Avenger (USA, Euro)
 	&BurnDrvCavenger,			// Cosmic Avenger
 	&BurnDrvCosmicbat,			// Cosmic Battle (Recreativos Franco bootleg of Space Invaders)
-	&BurnDrvs32x_cosmiccr,		// Cosmic Carnage (Europe)
+	&BurnDrvs32x_cosmiccr,		// Cosmic Carnage (Euro)
 	&BurnDrvCchasm,				// Cosmic Chasm (set 1)
 	&BurnDrvCchasm1,			// Cosmic Chasm (set 2)
 	&BurnDrva26_cosmicco,		// Cosmic Commuter (USA)
@@ -37796,7 +37837,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvDarwin,				// Darwin 4078 (Japan)
 	&BurnDrvmd_darwin,			// Darwin 4081 (Japan, Korea)
 	&BurnDrvmd_darwinp,			// Darwin 4081 (Prototype)
-	&BurnDrvs32x_darxide,		// Darxide (Europe)
+	&BurnDrvs32x_darxide,		// Darxide (M4) (Euro)
 	&BurnSpecDasbootca,			// Das Boot (Catalan) (128K) (HB)
 	&BurnSpecDasbooten,			// Das Boot (English) (128K) (HB)
 	&BurnSpecDasbootfr,			// Das Boot (French) (128K) (HB)
@@ -37873,6 +37914,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvDoa,				// Dead or Alive (Model 2B, Revision C)
 	&BurnDrvDoapp,				// Dead Or Alive ++ (Japan/USA/Export)
 	&BurnDrvDoappk,				// Dead Or Alive ++ (Korea)
+	&BurnDrvs32x_deadsector,	// Dead Sector (HB, official beta)
 	&BurnSpecDeadspace,			// Dead Space (48K) (HB)
 	&BurnDrvgba_dead2rgt,		// Dead to Rights (Europe)
 	&BurnDrvgba_dead2rgtu,		// Dead to Rights (USA)
@@ -38890,12 +38932,13 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvnes_doolybravoland,	// Dooly Bravo Land (Korea)
 	&BurnSpecdoomdemo,			// Doom (Demo) (128K)
 	&BurnDrvsnes_doome,			// Doom (Euro)
-	&BurnDrvs32x_doome,			// Doom (Europe)
+	&BurnDrvs32x_doome,			// Doom (Euro)
 	&BurnDrvgba_doom,			// Doom (Europe, USA)
 	&BurnDrvsnes_doomj,			// Doom (Japan)
 	&BurnDrvs32x_doom,			// Doom (Japan, USA)
 	&BurnDrvsnes_doom,			// Doom (USA)
 	&BurnDrvgba_doompctc,		// Doom - PC Total Conversion (Hack, v1.7)
+	&BurnDrvs32x_doom32xr,		// Doom 32X Resurrection (HB, v3.5)
 	&BurnDrvsnes_doomfx3,		// Doom FX3 (USA)
 	&BurnDrvgba_doom2,			// Doom II (Europe)
 	&BurnDrvgba_doom2u,			// Doom II (USA)
@@ -39155,6 +39198,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvnes_dragobal3gokdentp,// Dragon Ball 3: La Lenda de Goku (Hack, Portuguese v1.1)
 	&BurnDrvnes_dragobal3gokdents,// Dragon Ball 3: La Leyenda de Goku (Hack, Spanish v1.1)
 	&BurnDrvnes_dragobal3gokden,// Dragon Ball 3: Legend of Goku (Hack, English v1.1)
+	&BurnDrvs32x_dragballadv,	// Dragon Ball Advanced Adventure (HB, v1.0.5)
 	&BurnDrvgba_dballgt,		// Dragon Ball GT - Transformation (USA)
 	&BurnDrvDbza,				// Dragon Ball Z (rev A)
 	&BurnDrvDbz,				// Dragon Ball Z (rev B)
@@ -39452,6 +39496,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnSpecDruid2,			// Druid II: Enlightenment (48K)
 	&BurnDrvfds_druid,			// Druid: Kyoufu no Tobira (Japan)
 	&BurnDrvfds_druiden,		// Druid: The Gate of Fear (Hack, English v1.1)
+	&BurnDrvs32x_drunkbowling,	// Drunk Lanes Bowling (HB, v1.0.2)
 	&BurnDrvCdsteljn,			// DS Telejan (DECO Cassette) (Japan)
 	&BurnSpecBodyguard,			// DS.Bodyguard (48K) (HB, v1.1)
 	&BurnDrvsnes_dsp1b,			// DSP-1B [no comment, NOT WORKING]
@@ -40668,7 +40713,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvmd_fifa95k,			// FIFA Soccer 95 (Korea)
 	&BurnDrvgg_fifa96,			// FIFA Soccer 96 (Euro, USA)
 	&BurnDrvmd_fifa96,			// FIFA Soccer 96 (Euro, USA)
-	&BurnDrvs32x_fifa96,		// FIFA Soccer 96 (Europe)
+	&BurnDrvs32x_fifa96,		// FIFA Soccer 96 (M6) (Euro)
 	&BurnDrvmd_fifa97,			// FIFA Soccer 97 Gold Edition (Euro, USA)
 	&BurnDrvmd_fifa98,			// FIFA Soccer 98 - Road to World Cup (Euro)
 	&BurnDrvmd_fifa99,			// FIFA Soccer 99 (Unl)
@@ -40991,6 +41036,8 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvFiretrap,			// Fire Trap (US, rev A)
 	&BurnDrvMSX_fireball,		// Fireball (Japan)
 	&BurnDrvFirebeas,			// Firebeast (prototype)
+	&BurnSpecFireflien,			// Fireflies & Co. (English) (128K) (HB)
+	&BurnSpecFireflies,			// Fireflies & Co. (Spanish) (128K) (HB)
 	&BurnSpecFirefly,			// Firefly (48K)
 	&BurnDrvMSX_firehawk,		// Firehawk (Euro)
 	&BurnDrvnes_firehouserescue,// Firehouse Rescue (USA)
@@ -42086,6 +42133,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvGeostorm,			// Geo Storm (Japan, 014 sound CPU)
 	&BurnDrvGeostorma,			// Geo Storm (Japan, 026 sound CPU)
 	&BurnSpecGcstrongman,		// Geoff Capes Strong Man (48K)
+	&BurnSpecGeomzx,			// Geom ZX (48K) (HB)
 	&BurnDrvgba_geodasadv,		// Geometry Dash Advance (HB, v0.9 Beta)
 	&BurnDrvmd_georgeko,		// George Foreman's KO Boxing (Euro)
 	&BurnDrvsnes_Georgeforemane,// George Foreman's KO Boxing (Euro)
@@ -42507,8 +42555,8 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvMSX_golfgame,		// Golf Game (Japan)
 	&BurnDrvnes_golfgsj,		// Golf Grand Slam (Japan)
 	&BurnDrvnes_golfgs,			// Golf Grand Slam (USA)
-	&BurnDrvs32x_golfmage,		// Golf Magazine Presents - 36 Great Holes Starring Fred Couples (Europe)
-	&BurnDrvs32x_golfmag,		// Golf Magazine Presents - 36 Great Holes Starring Fred Couples (Japan, USA)
+	&BurnDrvs32x_golfmage,		// Golf Magazine: 36 Great Holes Starring Fred Couples (Euro)
+	&BurnDrvs32x_golfmag,		// Golf Magazine: 36 Great Holes Starring Fred Couples (Japan, USA)
 	&BurnSpecGolfzx,			// Golf ZX (128K) (HB)
 	&BurnDrvsms_golfaman,		// Golfamania (Euro, Brazil)
 	&BurnDrvsms_golfamanp,		// Golfamania (Prototype)
@@ -43030,6 +43078,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvGuzzler,			// Guzzler
 	&BurnSpecGvolcano,			// GVolcano (128K) (HB)
 	&BurnDrvGalap2,				// GX Part 2 (hack of Galaxian)
+	&BurnSpecGyzx,				// GY ZX (48K) (HB, v1.1.0)
 	&BurnDrvgba_gyakusaia,		// Gyakuten Saiban (Japan)
 	&BurnDrvgba_gyakusai,		// Gyakuten Saiban (Japan, Rev. 1)
 	&BurnDrvgba_gyakusa2,		// Gyakuten Saiban 2 (Japan)
@@ -45417,6 +45466,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvnes_kiterdaij,		// Kiteretsu Daihyakka (Japan)
 	&BurnDrvnes_kiterdai,		// Kiteretsu Encyclopedia (Hack, English)
 	&BurnDrvKittenk,			// Kitten Kaboodle
+	&BurnSpecKitkwest,			// Kitten Kwest (48K) (HB)
 	&BurnDrvfds_kittentale,		// Kitten's Tale, A - The Adventures of Chatran (Hack, English)
 	&BurnDrvnes_kitty,			// Kitty (HB, v1.0.4)
 	&BurnDrvnes_kittyscatch,	// Kitty's Catch (USA)
@@ -45610,7 +45660,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvKncljoea,			// Knuckle Joe (set 2)
 	&BurnDrvmd_knucklp,			// Knuckles in Sonic 2 (Prototype 0524, 19940527)
 	&BurnDrvmd_ktesonic,		// Knuckles the Echidna in Sonic the Hedgehog (Hack)
-	&BurnDrvs32x_chaotixe,		// Knuckles' Chaotix (Europe)
+	&BurnDrvs32x_chaotixe,		// Knuckles' Chaotix (Euro)
 	&BurnDrvs32x_chaotix,		// Knuckles' Chaotix (Japan, USA)
 	&BurnDrvcv_kobashi,			// Kobashi (HB)
 	&BurnDrvMSX_kobashi,		// Kobashi (HB)
@@ -45624,7 +45674,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvnes_kokoadventure,	// Koko Adventure (Korea)
 	&BurnDrvEto,				// Kokontouzai Eto Monogatari (Japan)
 	&BurnDrvEtoa,				// Kokontouzai Eto Monogatari (Japan, prototype?)
-	&BurnDrvs32x_kolibri,		// Kolibri (USA, Europe)
+	&BurnDrvs32x_kolibri,		// Kolibri (USA, Euro)
 	&BurnDrvKollonc,			// Kollon (V2.04JC 2003/11/01 12:00)
 	&BurnDrvmd_kolobok,			// Kolobok ~ Pyramid (Russia) (Unl)
 	&BurnSpecKomando2,			// Komando II (Slovak) (48K)
@@ -47699,7 +47749,6 @@ static struct BurnDriver* pDriver[] = {
 	&BurnSpecMmmv2,				// Mega Manic Mulholland (48K) (HB, v2.0)
 	&BurnDrvmd_mmworld,			// Mega Marble World (HB, v1.90)
 	&BurnDrvmd_mmworld2,		// Mega Marble World 2 (HB, v1.03)
-	&BurnDrvs32x_megamw2,		// Mega Marble World 2 (World, Prototype)
 	&BurnDrvmd_megameatboy,		// Mega Meat Boy (HB, v0.31)
 	&BurnDrvmd_mindtris,		// Mega Mindtris (HB, v1.2)
 	&BurnDrvmd_megapang,		// Mega Pang (HB, v0.4 Beta)
@@ -47841,7 +47890,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvmd_mgs,				// Metal Gear Solid (Russia) (Unl)
 	&BurnDrvMetlhawkj,			// Metal Hawk (Japan, Rev F)
 	&BurnDrvMetlhawk,			// Metal Hawk (Rev C)
-	&BurnDrvs32x_metalhede,		// Metal Head (Europe)
+	&BurnDrvs32x_metalhede,		// Metal Head (Euro)
 	&BurnDrvs32x_metalhed,		// Metal Head (Japan, USA)
 	&BurnSpecMetalman,			// Metal Man (Russian) (48K) (HB)
 	&BurnSpecMetalmanrmx,		// Metal Man Remixed (English) (48K) (HB)
@@ -48173,6 +48222,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvsnes_Mightmagic3,	// Might and Magic III: Isles of Terra (USA)
 	&BurnDrvmd_mightmag,		// Might and Magic: Gates to Another World (Euro, USA)
 	&BurnDrvgba_mightybz,		// Mighty Beanz Pocket Puzzles (USA)
+	&BurnSpecMbmbjack,			// Mighty Bomb Jack (128K) (HB, v1.7)
 	&BurnDrvnes_mightybombjack,	// Mighty Bomb Jack (USA)
 	&BurnSpecMightyff,			// Mighty Final Fight (128K) (HB, v1.2)
 	&BurnDrvnes_mightfinfigc,	// Mighty Final Fight (Hack, Spanish)
@@ -48782,9 +48832,9 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvmd_mkae,			// Mortal Kombat Arcade Edition (Hack, v1.0d)
 	&BurnDrvsnes_Mkae,			// Mortal Kombat Arcade Edition (Hack, v1.2)
 	&BurnDrvmd_mkaee,			// Mortal Kombat Arcade Edition Enhanced (Hack, v2.9)
+	&BurnDrvs32x_mk2e,			// Mortal Kombat II (Euro)
 	&BurnDrvsms_mk2,			// Mortal Kombat II (Euro, Brazil)
 	&BurnDrvsnes_Mkiie,			// Mortal Kombat II (Euro, Rev. 1)
-	&BurnDrvs32x_mk2e,			// Mortal Kombat II (Europe)
 	&BurnDrvs32x_mk2,			// Mortal Kombat II (Japan, USA)
 	&BurnDrvMk2rev4,			// Mortal Kombat II (rev 4.0)
 	&BurnDrvMk2r11,				// Mortal Kombat II (rev L1.1)
@@ -48838,7 +48888,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvsnes_Mother2pe,		// Mother 2 - Perfect Edition (Hack, v1.5)
 	&BurnDrvsnes_Mother2,		// Mother 2: Gyiyg no Gyakushuu (Japan)
 	&BurnDrvgba_mother3,		// Mother 3 (Japan)
-	&BurnDrvs32x_zaxxonmbe,		// Motherbase (Europe)
+	&BurnDrvs32x_zaxxonmbe,		// Motherbase (Euro)
 	&BurnSpecMotocrosssim,		// Moto Cross Simulator (48K-128K)
 	&BurnDrvMotofrenft,			// Moto Frenzy (Field Test Version, Jul 17, 1992)
 	&BurnDrvMotofrenfta,		// Moto Frenzy (Field Test Version, Jul 22, 1992)
@@ -48860,7 +48910,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvgba_motoxchl,		// Motocross Challenge (USA, prototype)
 	&BurnDrvnes_motoccha,		// Motocross Champion (Hack, English)
 	&BurnDrvnes_motocchaj,		// Motocross Champion (Japan)
-	&BurnDrvs32x_motoxche,		// Motocross Championship (Europe)
+	&BurnDrvs32x_motoxche,		// Motocross Championship (Euro)
 	&BurnDrvs32x_motoxch,		// Motocross Championship (USA)
 	&BurnSpecMotomncs,			// Motocross Maniacs (128K) (HB)
 	&BurnDrvgba_motoxmanj,		// Motocross Maniacs Advance (Japan)
@@ -49009,6 +49059,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnSpecMrwimpy,			// Mr. Wimpy (48K)
 	&BurnDrvMSX_mrwong,			// Mr. Wong's Loopy Laundry (Euro)
 	&BurnDrvDonight,			// Mr.Do's Nightmare (hack by Krazy Ivan)
+	&BurnDrvs32x_mrboom32x,		// MrBoom 32X (HB)
 	&BurnDrvMrsdyna,			// Mrs. Dynamite
 	&BurnDrvMspactwin,			// Ms Pac Man Twin (Argentina, set 1)
 	&BurnDrvMspactwina,			// Ms Pac Man Twin (Argentina, set 2)
@@ -49420,7 +49471,6 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvgg_nbajam,			// NBA Jam (USA, v1.1)
 	&BurnDrvsnes_Nbajamtee,		// NBA Jam - Tournament Edition (Euro)
 	&BurnDrvsnes_Nbajamte,		// NBA Jam - Tournament Edition (USA)
-	&BurnDrvs32x_nbajamte,		// NBA Jam - Tournament Edition (World)
 	&BurnDrvgba_nbajam,			// NBA Jam 2002 (Europe, USA)
 	&BurnDrvNbajamexa,			// NBA Jam Extreme (ver. 1.04)
 	&BurnDrvNbajamex,			// NBA Jam Extreme (ver. 1.10I)
@@ -49438,6 +49488,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvNbajamte,			// NBA Jam Tournament Edition (rev 4.0 3/23/94)
 	&BurnDrvgg_nbajamte,		// NBA Jam Tournament Edition (World)
 	&BurnDrvmd_nbajamte,		// NBA Jam Tournament Edition (World)
+	&BurnDrvs32x_nbajamte,		// NBA Jam Tournament Edition (World)
 	&BurnDrvmd_nbajamtef,		// NBA Jam Tournament Edition (World, 2002 Fix Release)
 	&BurnDrvsnes_Nbalive95e,	// NBA Live 95 (Euro)
 	&BurnDrvmd_nbaliv95,		// NBA Live 95 (Euro, USA)
@@ -49589,6 +49640,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvNeo3ddmo,			// NeoGeo 3D! (HB, Demo)
 	&BurnDrvngpc_ngp,			// NeoGeo Pocket (Bios) [BIOS only, NOT WORKING]
 	&BurnDrvNgcdtdd0,			// NeoGeo/CD Jump & Run Techdemo Dez 2020 (HB, ver. 20201212)
+	&BurnDrvs32x_neondrift,		// Neon Drift (HB)
 	&BurnDrvMSX_neonrev,		// Neon Revenant (HB, Final)
 	&BurnDrvgba_neonnoir,		// NEONnoir (HB)
 	&BurnDrvgba_neoromnca,		// Neoromance Game - Harukanaru Toki no Naka de (Japan)
@@ -51062,7 +51114,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvPettanp,			// Pettan Pyuu (Japan)
 	&BurnDrvgba_petz2,			// Petz - Hamsterz Life 2 (USA)
 	&BurnDrvgba_petz,			// Petz Vet (USA)
-	&BurnSpecPewpew,			// Pew Pew Arena (48K) (HB)
+	&BurnSpecPewpew,			// Pew Pew Arena (48K) (HB, v1.2)
 	&BurnDrvgba_pferpnbf,		// Pferd & Pony - Best Friends - Mein Pferd ~ Best Friends - My Horse (Germany)
 	&BurnDrvgba_pferpnlr,		// Pferd & Pony - Lass Uns Reiten 2 ~ Horse & Pony - Let's Ride 2 (Germany)
 	&BurnDrvgba_pferpnmg,		// Pferd & Pony - Mein Gestuet ~ My Stud Farm (Germany)
@@ -51383,7 +51435,6 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvgba_pitfalle,		// Pitfall - The Lost Expedition (Europe)
 	&BurnDrvgba_pitfalleu,		// Pitfall - The Lost Expedition (USA)
 	&BurnDrvgba_pitfall,		// Pitfall - The Mayan Adventure (Europe, USA)
-	&BurnDrvs32x_pitfall,		// Pitfall - The Mayan Adventure (USA)
 	&BurnDrvmd_pitfall2600,		// Pitfall 2600 (HB, v0.0.1)
 	&BurnDrvmd_pitfall2600r,	// Pitfall 2600 Remastered (HB, v0.0.1)
 	&BurnDrvPitfall2,			// Pitfall II (315-5093)
@@ -51407,6 +51458,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvmd_pitfall,			// Pitfall: The Mayan Adventure (Euro)
 	&BurnDrvsnes_Pitfallmayatp,	// Pitfall: The Mayan Adventure (Hack, Portuguese)
 	&BurnDrvmd_pitfallu,		// Pitfall: The Mayan Adventure (USA)
+	&BurnDrvs32x_pitfall,		// Pitfall: The Mayan Adventure (USA)
 	&BurnDrvsnes_Pitfallmaya,	// Pitfall: The Mayan Adventure (USA)
 	&BurnDrvsms_pitfightb,		// PitFighter: The Ultimate Challenge (Brazil)
 	&BurnDrvsms_pitfight,		// PitFighter: The Ultimate Challenge (Euro)
@@ -51937,7 +51989,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvgg_primal,			// Primal Rage (Euro, USA)
 	&BurnDrvmd_primal,			// Primal Rage (Euro, USA)
 	&BurnDrvsnes_Primalrage,	// Primal Rage (USA)
-	&BurnDrvs32x_primrage,		// Primal Rage (USA, Europe)
+	&BurnDrvs32x_primrage,		// Primal Rage (USA, Euro)
 	&BurnDrvPrimrage20,			// Primal Rage (version 2.0)
 	&BurnDrvPrimrageo,			// Primal Rage (version 2.3, Dec 1994)
 	&BurnDrvPrimrage,			// Primal Rage (version 2.3, Jan 1995)
@@ -51980,6 +52032,8 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvmd_ppersia2r,		// Prince of Persia 2 - Remastered Edition (Hack, v1.5)
 	&BurnDrvmd_ppersia2,		// Prince of Persia 2: The Shadow and the Flame (Euro, Prototype)
 	&BurnDrvmd_ppersia2s,		// Prince of Persia 2: The Shadow and the Flame (Hack, Spanish)
+	&BurnDrvs32x_ppersia232x,	// Prince of Persia 2: The Shadow and the Flame 32X (HB)
+	&BurnDrvs32x_ppersia32x,	// Prince of Persia 32X (HB)
 	&BurnDrvsnes_Princepersiar,	// Prince of Persia Restoration (Hack)
 	&BurnSpecPrince,			// Prince, The (48K)
 	&BurnDrvgg_prgarden,		// Princess Gardening (HB)
@@ -51992,6 +52046,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvnes_princtominsalki,// Princess Tomato in Salad Kingdom (USA)
 	&BurnDrvmd_pringles,		// Pringles the Game (HB)
 	&BurnSpecPrism,				// Prism (128K) (HB)
+	&BurnSpecPrismatic,			// Prismatic: The Glazier's Trial (48K) (HB)
 	&BurnSpecPrisriot,			// Prison Riot (48K-128K)
 	&BurnDrvmd_prisonelamd,		// Prisonela MD (HB)
 	&BurnDrvcv_prisonofwar,		// Prisoner of War (SGM) (HB)
@@ -52914,6 +52969,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvRayforcej,			// Ray Force (Ver 2.3J 1994/01/20)
 	&BurnDrvRaycrisj,			// RayCrisis (V2.03J 1998/11/15 15:43)
 	&BurnDrvRaycris,			// RayCrisis (V2.03O 1998/11/15 15:43)
+	&BurnDrvs32x_rayman32x,		// Rayman (HB, v1.3)
 	&BurnDrvgba_rayman10,		// Rayman - 10th Anniversary (Europe, M10)
 	&BurnDrvgba_rayman10u,		// Rayman - 10th Anniversary (USA, M5)
 	&BurnDrvgba_rayman3,		// Rayman 3 (Europe, M10)
@@ -53075,8 +53131,8 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvRenegadeb,			// Renegade (US bootleg)
 	&BurnDrvRenegade,			// Renegade (US)
 	&BurnDrvnes_renegade,		// Renegade (USA)
-	&BurnSpecrenegad2,			// Renegade II ~ Target Renegade (128K)
-	&BurnSpecRenegad2rc,		// Renegade II ~ Target Renegade Re-Imaginated (128K) (Hack)
+	&BurnSpecrenegad2,			// Renegade II ~ Target: Renegade (128K)
+	&BurnSpecRenegad2rc,		// Renegade II ~ Target: Renegade Re-Imaginated (128K) (Hack)
 	&BurnSpecRenegad3rc,		// Renegade III Re-Coloured (128K) (Hack)
 	&BurnSpecrenegad3,			// Renegade III: The Final Chapter (128K)
 	&BurnDrvMSX_renegad3,		// Renegade III: The Final Chapter (Euro)
@@ -53852,6 +53908,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvSsmissin,			// S.S. Mission
 	&BurnSpecStunrun128,		// S.T.U.N. Runner (128K)
 	&BurnSpecStunrun48,			// S.T.U.N. Runner (48K)
+	&BurnDrvs32x_stunrunner,	// S.T.U.N. Runner 32X (HB)
 	&BurnDrvSvgpcb,				// S.V.G. - Spectral vs Generation / Sheng Mo Shiji (M68k label V100JP) (ARM label V100JP, ROM 05/12/05 S.V.G V100) (Japan, JAMMA PCB)
 	&BurnDrvSvghk,				// S.V.G. - Spectral vs Generation / Sheng Mo Shiji (M68k label V101HK) (ARM label V101HK, ROM 06/20/05 S.V.G V100)
 #if defined FBNEO_DEBUG
@@ -53983,6 +54040,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvSamesame,			// Same! Same! Same! (Japan, 1P set)
 	&BurnDrvSamesamenh,			// Same! Same! Same! (Japan, 1P set, NEW VER! hack)
 	&BurnDrvSamesame2,			// Same! Same! Same! (Japan, 2P set)
+	&BurnSpecSamera,			// Samera and the City of Thinis (128K) (HB)
 	&BurnDrvsms_sangoku3,		// Samgukji III: Cheonha Jaengpae (Korea) (Unl)
 	&BurnDrvcv_sammylf,			// Sammy Lightfoot (USA)
 	&BurnDrvcv_sammylfa,		// Sammy Lightfoot (USA, Alt)
@@ -55694,7 +55752,6 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvmd_sonicp,			// Sonic the Hedgehog (Prototype)
 	&BurnDrvsnes_Sonichedgehog,	// Sonic The Hedgehog (USA) (Unl)
 	&BurnDrvgg_sonicj,			// Sonic The Hedgehog (USA, Japan, v1.0)
-	&BurnDrvs32x_sonic,			// Sonic the Hedgehog (World)
 	&BurnDrvgg_sonicp,			// Sonic The Hedgehog (World, Prototype)
 	&BurnDrvmd_sonictlw,		// Sonic the Hedgehog - The Lost Worlds (Hack)
 	&BurnDrvmd_sonic2p11,		// Sonic the Hedgehog 2 (CENSOR Prototype)
@@ -55717,6 +55774,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvmd_s3comp,			// Sonic the Hedgehog 3 Complete (Hack)
 	&BurnDrvmd_s3compes,		// Sonic the Hedgehog 3 Complete - Emerald Safari (Hack, v1.0a)
 	&BurnDrvmd_sonic31,			// Sonic the Hedgehog 3 in 1 (Hack)
+	&BurnDrvs32x_sonic32x,		// Sonic the Hedgehog 32X (HB)
 	&BurnDrvsms_sonicc,			// Sonic The Hedgehog Chaos (Euro, Brazil)
 	&BurnDrvsms_sonici131fm,	// Sonic The Hedgehog Improvement (Hack, v1.31) + (FM Mod v1.02)
 	&BurnDrvsms_sspin,			// Sonic The Hedgehog Spinball (Euro, Brazil)
@@ -55896,8 +55954,8 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvSpacegun,			// Space Gun (World)
 	&BurnSpecsharrier,			// Space Harrier (48K)
 	&BurnDrvSharrier1,			// Space Harrier (8751 315-5163)
+	&BurnDrvs32x_sharriere,		// Space Harrier (Euro)
 	&BurnDrvsms_sharrier,		// Space Harrier (Euro)
-	&BurnDrvs32x_sharriere,		// Space Harrier (Europe)
 	&BurnDrvnes_spaceharrier,	// Space Harrier (Japan)
 	&BurnDrvpce_sharrier,		// Space Harrier (Japan)
 	&BurnDrvs32x_sharrier,		// Space Harrier (Japan, USA)
@@ -56122,6 +56180,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvSpectar,			// Spectar (revision 3)
 	&BurnSpecSpectipede,		// Spectipede (16K)
 	&BurnDrvsnes_Spectre,		// Spectre (USA)
+	&BurnSpecSpectroid,			// Spectroid (128K) (HB, v1.2.0)
 	&BurnDrvcv_spectron,		// Spectron (USA)
 	&BurnDrvSpec2kh,			// Spectrum 2000 (horizontal, buggy) (Europe)
 	&BurnDrvSpec2k,				// Spectrum 2000 (vertical, Korea)
@@ -56544,7 +56603,6 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvStartrks,			// Star Trek (Head On hardware)
 	&BurnDrvsnes_Stcrosstimee,	// Star Trek - Deep Space Nine: Crossroads of Time (Euro)
 	&BurnDrvsnes_Stcrosstime,	// Star Trek - Deep Space Nine: Crossroads of Time (USA)
-	&BurnDrvs32x_stfleet,		// Star Trek - Starfleet Academy - Starship Bridge Simulator (USA)
 	&BurnDrvsnes_Ststarfleete,	// Star Trek - Starfleet Academy: Starship Bridge Simulator (Euro, English)
 	&BurnDrvsnes_Ststarfleetg,	// Star Trek - Starfleet Academy: Starship Bridge Simulator (Euro, German)
 	&BurnDrvsnes_Ststarfleet,	// Star Trek - Starfleet Academy: Starship Bridge Simulator (USA)
@@ -56556,6 +56614,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvnes_startre25tann,	// Star Trek: 25th Anniversary (USA)
 	&BurnDrvmd_stds9,			// Star Trek: Deep Space Nine - Crossroads of Time (Euro)
 	&BurnDrvmd_stds9u,			// Star Trek: Deep Space Nine - Crossroads of Time (USA)
+	&BurnDrvs32x_stfleet,		// Star Trek: Starfleet Academy - Starship Bridge Simulator (USA)
 	&BurnDrvcv_startrek,		// Star Trek: Strategic Operations Simulator (USA)
 	&BurnDrvcv_startreka,		// Star Trek: Strategic Operations Simulator (USA, Alt)
 	&BurnDrvnes_startrenexgen,	// Star Trek: The Next Generation (USA)
@@ -56594,7 +56653,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvgba_swep3,			// Star Wars - Episode III: Revenge of the Sith (Europe, M6)
 	&BurnDrvgba_swep3u,			// Star Wars - Episode III: Revenge of the Sith (USA, M3)
 	&BurnDrvnes_starwaresb,		// Star Wars - The Empire Strikes Back (USA)
-	&BurnDrvs32x_swarcadee,		// Star Wars Arcade (Europe)
+	&BurnDrvs32x_swarcadee,		// Star Wars Arcade (Euro)
 	&BurnDrvs32x_swarcadej,		// Star Wars Arcade (Japan)
 	&BurnDrvs32x_swarcade,		// Star Wars Arcade (USA)
 	&BurnSpecSwdroids,			// Star Wars Droids (128K)
@@ -56620,6 +56679,8 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvgba_starxu,			// Star X (USA)
 	&BurnSpecStarball,			// Starball (48K-128K) (HB)
 	&BurnDrvMSX_starbugg,		// Starbuggy (Euro)
+	&BurnSpecStarburnen,		// StarBurner (English) (48K) (HB, v0.03 beta)
+	&BurnSpecStarburnes,		// StarBurner (Spanish) (48K) (HB, v0.03 beta)
 	&BurnDrvcv_starcom,			// Starcom (HB)
 	&BurnDrvnes_stardomwar,		// Stardom Warriors (Hack, English)
 	&BurnSpecStardust,			// Stardust (48K)
@@ -56707,7 +56768,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnSpecStela2es,			// Stela II (Spanish) (48K) (HB)
 	&BurnDrvsms_stella,			// Stella in Adventure World (GlobalHack)
 	&BurnDrvs32x_stelaslj,		// Stellar Assault (Japan)
-	&BurnDrvs32x_stelasl,		// Stellar Assault (USA, Europe)
+	&BurnDrvs32x_stelasl,		// Stellar Assault (USA, Euro)
 	&BurnDrvMSX_stellarburrow,	// Stellar Burrow (HB)
 	&BurnDrvStellcas,			// Stellar Castle (Elettronolo)
 	&BurnDrva26_stellart,		// Stellar Track
@@ -57252,6 +57313,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvStrider2a,			// Strider 2 (Asia 991213)
 	&BurnDrvStrider2,			// Strider 2 (Europe 991213)
 	&BurnDrvStrider2u,			// Strider 2 (USA 991213)
+	&BurnSpecStriderdx,			// Strider DX (128K) (HB, v1.1)
 	&BurnDrvCpsStriderus01,		// Strider EX (USA, Backport RC1)
 	&BurnDrvCpsStriderjr,		// Strider Hiryu (Japan Resale Ver.)
 	&BurnDrvCpsStriderj,		// Strider Hiryu (Japan)
@@ -58579,7 +58641,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvnes_tc2,			// T&C 2 - Thrilla's Surfari (USA)
 	&BurnDrvnes_tcsurfdesign,	// T&C Surf Design (USA)
 	&BurnDrvmd_tgunii,			// T*GUN II (HB)
-	&BurnDrvs32x_tmek,			// T-MEK (USA, Europe)
+	&BurnDrvs32x_tmek,			// T-MEK (USA, Euro)
 	&BurnDrvTmek20,				// T-MEK (v2.0, prototype)
 	&BurnDrvTmek44,				// T-MEK (v4.4)
 	&BurnDrvTmek45,				// T-MEK (v4.5)
@@ -59082,6 +59144,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvTempest3,			// Tempest (rev 3)
 	&BurnDrvTempest,			// Tempest (rev 3, Revised Hardware)
 	&BurnDrva26_tempest,		// Tempest (USA, Prototype)
+	&BurnDrvs32x_tempest2k,		// Tempest 2000 (HB, v0.0.3)
 	&BurnDrvsms_tempest2k,		// Tempest 2K (HB, v0.0.1)
 	&BurnDrvTempall,			// Tempest All Levels
 	&BurnDrvTemptube,			// Tempest Tubes
@@ -59359,7 +59422,6 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvRobby,				// The Adventures of Robby Roto! - Roto to the Rescue!
 	&BurnDrvAlphaxz,			// The Alphax Z (Japan)
 	&BurnDrvmrflea,				// The Amazing Adventures of Mr. F. Lea
-	&BurnDrvs32x_spidwof,		// The Amazing Spider-Man - Web of Fire (USA)
 	&BurnDrvAnteateruk,			// The Anteater (UK)
 	&BurnDrvAstyanax,			// The Astyanax (EPROM version)
 	&BurnDrvAstyanaxa,			// The Astyanax (mask ROM version)
@@ -59480,6 +59542,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvCpsKodr2,			// The King of Dragons (World 910731)
 	&BurnDrvCpsKod,				// The King of Dragons (World 910805)
 	&BurnDrvKof94bs,			// The King of Fighters '94 (Boss, Hack)
+	&BurnDrvKof94giga,			// The King of Fighters '94 (Giga v1.3, Hack)
 	&BurnDrvKof94rz,			// The King of Fighters '94 (Hack Boss Remixed)
 	&BurnDrvKof94nr2,			// The King of Fighters '94 (New Remix 2018 Rev.2, Hack)
 	&BurnDrvKof94,				// The King of Fighters '94 (NGM-055 ~ NGH-055)
@@ -60168,6 +60231,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvsnes_Tokiac,		// Toki - Arcade Conversion (HB)
 	&BurnDrvTokisens,			// Toki no Senshi - Chrono Soldier (MC-8123, 317-0040)
 	&BurnDrvTokisensa,			// Toki no Senshi - Chrono Soldier (prototype?)
+	&BurnSpecTokizx,			// Toki ZX (128K) (HB, v1.2)
 	&BurnDrvmd_tokis,			// Toki: Going Ape Spit ~ JuJu Densetsu (Hack, Spanish v1.2)
 	&BurnDrvmd_toki1,			// Toki: Going Ape Spit ~ JuJu Densetsu (World)
 	&BurnDrvmd_toki,			// Toki: Going Ape Spit ~ JuJu Densetsu (World, Rev. A)
@@ -60409,7 +60473,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvTturfu,				// Tough Turf (set 1, US) (8751 317-0099)
 	&BurnDrvTturf,				// Tough Turf (set 2, Japan) (8751 317-0104)
 	&BurnDrvmd_toughman,		// Toughman Contest (Euro, USA)
-	&BurnDrvs32x_toughman,		// Toughman Contest (USA, Europe)
+	&BurnDrvs32x_toughman,		// Toughman Contest (USA, Euro)
 	&BurnDrvmd_kingcole,		// Tougiou King Colossus (Hack, English)
 	&BurnDrvmd_kingcoltsc,		// Tougiou King Colossus (Hack, Simplified Chinese)
 	&BurnDrvmd_kingcols,		// Tougiou King Colossus (Hack, Spanish)
@@ -60719,6 +60783,13 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvmd_toutrunp,		// Turbo OutRun (Prototype)
 	&BurnDrvmd_toutrunch,		// Turbo OutRun - Enhanced Colors (Hack, v3.0)
 	&BurnSpecTurboskate,		// Turbo Skate Fighter (48K)
+	&BurnDrvTurbosubb8,			// Turbo Sub (prototype rev. TSB8)
+	&BurnDrvTurbosubc5,			// Turbo Sub (prototype rev. TSC5)
+	&BurnDrvTurbosubc5s,		// Turbo Sub (prototype rev. TSC5*)
+	&BurnDrvTurbosubc6,			// Turbo Sub (prototype rev. TSC6)
+	&BurnDrvTurbosubc7,			// Turbo Sub (prototype rev. TSC7)
+	&BurnDrvTurbosubc8,			// Turbo Sub (prototype rev. TSC8)
+	&BurnDrvTurbosub,			// Turbo Sub (prototype rev. TSCA)
 	&BurnSpecTurbothetortoise,	// Turbo the Tortoise (128K)
 	&BurnSpecTurbothetortoise30th,// Turbo the Tortoise - 30th Anniversary Edition (128K)
 	&BurnDrvsnes_Turbotoons,	// Turbo Toons (Euro)
@@ -61458,7 +61529,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvVcopa,				// Virtua Cop (Revision A)
 	&BurnDrvVcop,				// Virtua Cop (Revision B)
 	&BurnDrvVcop2,				// Virtua Cop 2
-	&BurnDrvs32x_vfe,			// Virtua Fighter (Europe)
+	&BurnDrvs32x_vfe,			// Virtua Fighter (Euro)
 	&BurnDrvs32x_vf,			// Virtua Fighter (Japan, USA)
 	&BurnDrvVf2a,				// Virtua Fighter 2 (Revision A)
 	&BurnDrvVf2b,				// Virtua Fighter 2 (Revision B)
@@ -61479,7 +61550,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvmd_vr,				// Virtua Racing (Euro)
 	&BurnDrvmd_vrj,				// Virtua Racing (Japan)
 	&BurnDrvmd_vru,				// Virtua Racing (USA)
-	&BurnDrvs32x_vrdxe,			// Virtua Racing Deluxe (Europe)
+	&BurnDrvs32x_vrdxe,			// Virtua Racing Deluxe (Euro)
 	&BurnDrvs32x_vrdxj,			// Virtua Racing Deluxe (Japan)
 	&BurnDrvs32x_vrdx,			// Virtua Racing Deluxe (USA)
 	&BurnDrvVrextps2,			// Virtua Racing Extended (Hack, PS2, v0.5)
@@ -62083,6 +62154,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvsnes_Wolf3dj,		// Wolfenstein 3-D: The Claw of Eisenfaust (Japan)
 	&BurnDrvgba_wolfn3d,		// Wolfenstein 3D (Europe, USA)
 	&BurnDrvmd_wolfstn3d,		// Wolfenstein 3D (HB, fv11 fix)
+	&BurnDrvs32x_wolf3d32x,		// Wolfenstein 3D 32X (HB)
 	&BurnDrvgba_wolfn3denh,		// Wolfenstein 3D Enhanced (Hack)
 	&BurnDrvnes_wolfling,		// Wolfling (HB, v1.4)
 	&BurnDrvsnes_Wolf3dh,		// WolfSNenstein 3-D (HB)
@@ -62421,10 +62493,10 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvsms_wwfsteel,		// WWF Wrestlemania - Steel Cage Challenge (Euro)
 	&BurnDrvsnes_Wwfwrestlemaniaarcadee,// WWF WrestleMania - The Arcade Game (Euro)
 	&BurnDrvmd_wwfag,			// WWF WrestleMania - The Arcade Game (Euro, USA)
-	&BurnDrvs32x_wwfwma,		// WWF WrestleMania - The Arcade Game (USA)
 	&BurnDrvsnes_Wwfwrestlemaniaarcade,// WWF WrestleMania - The Arcade Game (USA)
 	&BurnDrvmd_wwfagp,			// WWF WrestleMania - The Arcade Game (USA, Prototype)
 	&BurnDrvgg_wwfsteel,		// WWF Wrestlemania Steel Cage Challenge (Euro, SMS Mode)
+	&BurnDrvs32x_wwfwma,		// WWF WrestleMania: The Arcade Game (USA)
 	&BurnDrvWwfmanac,			// WWF: Wrestlemania (Acid Clown Edition 2020.12.02 SP2)
 	&BurnDrvWwfmaniap,			// WWF: Wrestlemania (proto 2.01 06/07/95)
 	&BurnDrvWwfmaniac,			// WWF: Wrestlemania (rev 1.1 07/11/95)
@@ -62620,7 +62692,7 @@ static struct BurnDriver* pDriver[] = {
 	&BurnDrvgba_xplodera,		// Xploder Advance (Europe, alt)
 	&BurnSpecXpong48,			// XPong48 (48K) (HB)
 	&BurnDrvMSX_xracing,		// Xracing (HB, v1.0.4)
-	&BurnDrvs32x_xrick,			// xRick (World, v1.1)
+	&BurnDrvs32x_xrick,			// xRick (HB, v1.1)
 	&BurnDrvgba_xsmoto,			// XS Moto (USA)
 	&BurnDrvMSX_xspelunk,		// XSpelunker (HB)
 	&BurnDrvmd_xump2,			// Xump 2 (HB, Rev2017)
@@ -63883,6 +63955,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "aeroboto", "pre90s/d_aeroboto.cpp"},
 	{ "aerolitos", "pre90s/d_asteroids.cpp"},
 	{ "aerolitol", "pre90s/d_asteroids.cpp"},
+	{ "spec_aethersub", "spectrum/d_spectrum.cpp"},
 	{ "nes_aethos", "nes/d_nes.cpp"},
 	{ "spec_aftrailsim", "spectrum/d_spectrum.cpp"},
 	{ "spec_afterburner", "spectrum/d_spectrum.cpp"},
@@ -64206,6 +64279,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "aliensynj", "sega/d_sys16b.cpp"},
 	{ "aliensyn7", "sega/d_sys16b.cpp"},
 	{ "nes_aliensyndrome", "nes/d_nes.cpp"},
+	{ "s32x_avsp3d", "megadrive/d_sega32x.cpp"},
 	{ "avspa", "capcom/d_cps2.cpp"},
 	{ "snes_alienvsprede", "snes/d_snes.cpp"},
 	{ "avspd", "capcom/d_cps2.cpp"},
@@ -64352,6 +64426,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "cv_amzsnake", "coleco/d_coleco.cpp"},
 	{ "snes_amspidermante", "snes/d_snes.cpp"},
 	{ "snes_amspidermanj", "snes/d_snes.cpp"},
+	{ "s32x_spidwof", "megadrive/d_sega32x.cpp"},
 	{ "nes_amazorundiej", "nes/d_nes.cpp"},
 	{ "nes_amazorundie", "nes/d_nes.cpp"},
 	{ "nes_ambersa", "nes/d_nes.cpp"},
@@ -64533,6 +64608,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "apb", "atari/d_atarisy2.cpp"},
 	{ "spec_apb", "spectrum/d_spectrum.cpp"},
 	{ "msx_apeman", "msx/d_msx.cpp"},
+	{ "spec_apexdrift", "spectrum/d_spectrum.cpp"},
 	{ "spec_apozombie", "spectrum/d_spectrum.cpp"},
 	{ "aponow", "galaxian/d_galaxian.cpp"},
 	{ "snes_apocalypse2piko", "snes/d_snes.cpp"},
@@ -66140,6 +66216,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "md_bladevens", "megadrive/d_megadrive.cpp"},
 	{ "msx_blaggerenh", "msx/d_msx.cpp"},
 	{ "msx_blagger", "msx/d_msx.cpp"},
+	{ "s32x_blakestone", "megadrive/d_sega32x.cpp"},
 	{ "spec_blam", "spectrum/d_spectrum.cpp"},
 	{ "blandiap", "pst90s/d_seta.cpp"},
 	{ "blandia", "pst90s/d_seta.cpp"},
@@ -66789,10 +66866,10 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "gba_brucelee", "gba/d_gba.cpp"},
 	{ "gba_bruceleeu", "gba/d_gba.cpp"},
 	{ "snes_brunswickworldtoc", "snes/d_snes.cpp"},
-	{ "s32x_brutal", "megadrive/d_sega32x.cpp"},
 	{ "snes_brutale", "snes/d_snes.cpp"},
 	{ "snes_brutal", "snes/d_snes.cpp"},
 	{ "snes_brzombies", "snes/d_snes.cpp"},
+	{ "s32x_brutal", "megadrive/d_sega32x.cpp"},
 	{ "md_brutal", "megadrive/d_megadrive.cpp"},
 	{ "md_brutalu", "megadrive/d_megadrive.cpp"},
 	{ "brutforc", "pre90s/d_leland.cpp"},
@@ -69438,6 +69515,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "doa", "sega/d_model2.cpp"},
 	{ "doapp", "pst90s/d_zn.cpp"},
 	{ "doappk", "pst90s/d_zn.cpp"},
+	{ "s32x_deadsector", "megadrive/d_sega32x.cpp"},
 	{ "spec_deadspace", "spectrum/d_spectrum.cpp"},
 	{ "gba_dead2rgt", "gba/d_gba.cpp"},
 	{ "gba_dead2rgtu", "gba/d_gba.cpp"},
@@ -70453,6 +70531,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "s32x_doom", "megadrive/d_sega32x.cpp"},
 	{ "snes_doom", "snes/d_snes.cpp"},
 	{ "gba_doompctc", "gba/d_gba.cpp"},
+	{ "s32x_doom32xr", "megadrive/d_sega32x.cpp"},
 	{ "snes_doomfx3", "snes/d_snes.cpp"},
 	{ "gba_doom2", "gba/d_gba.cpp"},
 	{ "gba_doom2u", "gba/d_gba.cpp"},
@@ -70712,6 +70791,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "nes_dragobal3gokdentp", "nes/d_nes.cpp"},
 	{ "nes_dragobal3gokdents", "nes/d_nes.cpp"},
 	{ "nes_dragobal3gokden", "nes/d_nes.cpp"},
+	{ "s32x_dragballadv", "megadrive/d_sega32x.cpp"},
 	{ "gba_dballgt", "gba/d_gba.cpp"},
 	{ "dbza", "konami/d_dbz.cpp"},
 	{ "dbz", "konami/d_dbz.cpp"},
@@ -71007,6 +71087,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "spec_druid2", "spectrum/d_spectrum.cpp"},
 	{ "fds_druid", "nes/d_nes.cpp"},
 	{ "fds_druiden", "nes/d_nes.cpp"},
+	{ "s32x_drunkbowling", "megadrive/d_sega32x.cpp"},
 	{ "cdsteljn", "dataeast/d_decocass.cpp"},
 	{ "spec_bodyguard", "spectrum/d_spectrum.cpp"},
 	{ "snes_dsp1b", "snes/d_snes.cpp"},
@@ -72542,6 +72623,8 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "firetrap", "pre90s/d_firetrap.cpp"},
 	{ "msx_fireball", "msx/d_msx.cpp"},
 	{ "firebeas", "pre90s/d_cloud9.cpp"},
+	{ "spec_fireflien", "spectrum/d_spectrum.cpp"},
+	{ "spec_fireflies", "spectrum/d_spectrum.cpp"},
 	{ "spec_firefly", "spectrum/d_spectrum.cpp"},
 	{ "msx_firehawk", "msx/d_msx.cpp"},
 	{ "nes_firehouserescue", "nes/d_nes.cpp"},
@@ -73631,6 +73714,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "geostorm", "irem/d_m92.cpp"},
 	{ "geostorma", "irem/d_m92.cpp"},
 	{ "spec_gcstrongman", "spectrum/d_spectrum.cpp"},
+	{ "spec_geomzx", "spectrum/d_spectrum.cpp"},
 	{ "gba_geodasadv", "gba/d_gba.cpp"},
 	{ "md_georgeko", "megadrive/d_megadrive.cpp"},
 	{ "snes_georgeforemane", "snes/d_snes.cpp"},
@@ -74575,6 +74659,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "guzzler", "pre90s/d_cclimber.cpp"},
 	{ "spec_gvolcano", "spectrum/d_spectrum.cpp"},
 	{ "galap2", "galaxian/d_galaxian.cpp"},
+	{ "spec_gyzx", "spectrum/d_spectrum.cpp"},
 	{ "gba_gyakusaia", "gba/d_gba.cpp"},
 	{ "gba_gyakusai", "gba/d_gba.cpp"},
 	{ "gba_gyakusa2", "gba/d_gba.cpp"},
@@ -76940,6 +77025,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "nes_kiterdaij", "nes/d_nes.cpp"},
 	{ "nes_kiterdai", "nes/d_nes.cpp"},
 	{ "kittenk", "konami/d_nemesis.cpp"},
+	{ "spec_kitkwest", "spectrum/d_spectrum.cpp"},
 	{ "fds_kittentale", "nes/d_nes.cpp"},
 	{ "nes_kitty", "nes/d_nes.cpp"},
 	{ "nes_kittyscatch", "nes/d_nes.cpp"},
@@ -79208,7 +79294,6 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "spec_mmmv2", "spectrum/d_spectrum.cpp"},
 	{ "md_mmworld", "megadrive/d_megadrive.cpp"},
 	{ "md_mmworld2", "megadrive/d_megadrive.cpp"},
-	{ "s32x_megamw2", "megadrive/d_sega32x.cpp"},
 	{ "md_megameatboy", "megadrive/d_megadrive.cpp"},
 	{ "md_mindtris", "megadrive/d_megadrive.cpp"},
 	{ "md_megapang", "megadrive/d_megadrive.cpp"},
@@ -79680,6 +79765,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "snes_mightmagic3", "snes/d_snes.cpp"},
 	{ "md_mightmag", "megadrive/d_megadrive.cpp"},
 	{ "gba_mightybz", "gba/d_gba.cpp"},
+	{ "spec_mbmbjack", "spectrum/d_spectrum.cpp"},
 	{ "nes_mightybombjack", "nes/d_nes.cpp"},
 	{ "spec_mightyff", "spectrum/d_spectrum.cpp"},
 	{ "nes_mightfinfigc", "nes/d_nes.cpp"},
@@ -80285,9 +80371,9 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "md_mkae", "megadrive/d_megadrive.cpp"},
 	{ "snes_mkae", "snes/d_snes.cpp"},
 	{ "md_mkaee", "megadrive/d_megadrive.cpp"},
+	{ "s32x_mk2e", "megadrive/d_sega32x.cpp"},
 	{ "sms_mk2", "sms/d_sms.cpp"},
 	{ "snes_mkiie", "snes/d_snes.cpp"},
-	{ "s32x_mk2e", "megadrive/d_sega32x.cpp"},
 	{ "s32x_mk2", "megadrive/d_sega32x.cpp"},
 	{ "mk2rev4", "midway/d_tunit.cpp"},
 	{ "mk2r11", "midway/d_tunit.cpp"},
@@ -80510,6 +80596,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "spec_mrwimpy", "spectrum/d_spectrum.cpp"},
 	{ "msx_mrwong", "msx/d_msx.cpp"},
 	{ "donight", "galaxian/d_galaxian.cpp"},
+	{ "s32x_mrboom32x", "megadrive/d_sega32x.cpp"},
 	{ "mrsdyna", "pre90s/d_ladybug.cpp"},
 	{ "mspactwin", "pre90s/d_pacman.cpp"},
 	{ "mspactwina", "pre90s/d_pacman.cpp"},
@@ -80917,7 +81004,6 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "gg_nbajam", "sms/d_sms.cpp"},
 	{ "snes_nbajamtee", "snes/d_snes.cpp"},
 	{ "snes_nbajamte", "snes/d_snes.cpp"},
-	{ "s32x_nbajamte", "megadrive/d_sega32x.cpp"},
 	{ "gba_nbajam", "gba/d_gba.cpp"},
 	{ "nbajamexa", "pst90s/d_zn.cpp"},
 	{ "nbajamex", "pst90s/d_zn.cpp"},
@@ -80935,6 +81021,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "nbajamte", "midway/d_tunit.cpp"},
 	{ "gg_nbajamte", "sms/d_sms.cpp"},
 	{ "md_nbajamte", "megadrive/d_megadrive.cpp"},
+	{ "s32x_nbajamte", "megadrive/d_sega32x.cpp"},
 	{ "md_nbajamtef", "megadrive/d_megadrive.cpp"},
 	{ "snes_nbalive95e", "snes/d_snes.cpp"},
 	{ "md_nbaliv95", "megadrive/d_megadrive.cpp"},
@@ -81086,6 +81173,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "neo3ddmo", "neogeo/d_neogeo.cpp"},
 	{ "ngp_ngp", "pst90s/d_ngp.cpp"},
 	{ "ngcdtdd0", "neogeo/d_neogeo.cpp"},
+	{ "s32x_neondrift", "megadrive/d_sega32x.cpp"},
 	{ "msx_neonrev", "msx/d_msx.cpp"},
 	{ "gba_neonnoir", "gba/d_gba.cpp"},
 	{ "gba_neoromnca", "gba/d_gba.cpp"},
@@ -82872,7 +82960,6 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "gba_pitfalle", "gba/d_gba.cpp"},
 	{ "gba_pitfalleu", "gba/d_gba.cpp"},
 	{ "gba_pitfall", "gba/d_gba.cpp"},
-	{ "s32x_pitfall", "megadrive/d_sega32x.cpp"},
 	{ "md_pitfall2600", "megadrive/d_megadrive.cpp"},
 	{ "md_pitfall2600r", "megadrive/d_megadrive.cpp"},
 	{ "pitfall2", "sega/d_sys1.cpp"},
@@ -82896,6 +82983,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "md_pitfall", "megadrive/d_megadrive.cpp"},
 	{ "snes_pitfallmayatp", "snes/d_snes.cpp"},
 	{ "md_pitfallu", "megadrive/d_megadrive.cpp"},
+	{ "s32x_pitfall", "megadrive/d_sega32x.cpp"},
 	{ "snes_pitfallmaya", "snes/d_snes.cpp"},
 	{ "sms_pitfightb", "sms/d_sms.cpp"},
 	{ "sms_pitfight", "sms/d_sms.cpp"},
@@ -83465,6 +83553,8 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "md_ppersia2r", "megadrive/d_megadrive.cpp"},
 	{ "md_ppersia2", "megadrive/d_megadrive.cpp"},
 	{ "md_ppersia2s", "megadrive/d_megadrive.cpp"},
+	{ "s32x_ppersia232x", "megadrive/d_sega32x.cpp"},
+	{ "s32x_ppersia32x", "megadrive/d_sega32x.cpp"},
 	{ "snes_princepersiar", "snes/d_snes.cpp"},
 	{ "spec_prince", "spectrum/d_spectrum.cpp"},
 	{ "gg_prgarden", "sms/d_sms.cpp"},
@@ -83477,6 +83567,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "nes_princtominsalki", "nes/d_nes.cpp"},
 	{ "md_pringles", "megadrive/d_megadrive.cpp"},
 	{ "spec_prism", "spectrum/d_spectrum.cpp"},
+	{ "spec_prismatic", "spectrum/d_spectrum.cpp"},
 	{ "spec_prisriot", "spectrum/d_spectrum.cpp"},
 	{ "md_prisonelamd", "megadrive/d_megadrive.cpp"},
 	{ "cv_prisonofwar", "coleco/d_coleco.cpp"},
@@ -84391,6 +84482,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "rayforcej", "taito/d_taitof3.cpp"},
 	{ "raycrisj", "pst90s/d_zn.cpp"},
 	{ "raycris", "pst90s/d_zn.cpp"},
+	{ "s32x_rayman32x", "megadrive/d_sega32x.cpp"},
 	{ "gba_rayman10", "gba/d_gba.cpp"},
 	{ "gba_rayman10u", "gba/d_gba.cpp"},
 	{ "gba_rayman3", "gba/d_gba.cpp"},
@@ -85325,6 +85417,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "ssmissin", "pst90s/d_nmk16.cpp"},
 	{ "spec_stunrun128", "spectrum/d_spectrum.cpp"},
 	{ "spec_stunrun48", "spectrum/d_spectrum.cpp"},
+	{ "s32x_stunrunner", "megadrive/d_sega32x.cpp"},
 	{ "svgpcb", "pgm/d_pgm.cpp"},
 	{ "svghk", "pgm/d_pgm.cpp"},
 	{ "svgtw", "pgm/d_pgm.cpp"},
@@ -85452,6 +85545,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "samesame", "toaplan/d_toaplan1.cpp"},
 	{ "samesamenh", "toaplan/d_toaplan1.cpp"},
 	{ "samesame2", "toaplan/d_toaplan1.cpp"},
+	{ "spec_samera", "spectrum/d_spectrum.cpp"},
 	{ "sms_sangoku3", "sms/d_sms.cpp"},
 	{ "cv_sammylf", "coleco/d_coleco.cpp"},
 	{ "cv_sammylfa", "coleco/d_coleco.cpp"},
@@ -87153,7 +87247,6 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "md_sonicp", "megadrive/d_megadrive.cpp"},
 	{ "snes_sonichedgehog", "snes/d_snes.cpp"},
 	{ "gg_sonicj", "sms/d_sms.cpp"},
-	{ "s32x_sonic", "megadrive/d_sega32x.cpp"},
 	{ "gg_sonicp", "sms/d_sms.cpp"},
 	{ "md_sonictlw", "megadrive/d_megadrive.cpp"},
 	{ "md_sonic2p11", "megadrive/d_megadrive.cpp"},
@@ -87176,6 +87269,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "md_s3comp", "megadrive/d_megadrive.cpp"},
 	{ "md_s3compes", "megadrive/d_megadrive.cpp"},
 	{ "md_sonic31", "megadrive/d_megadrive.cpp"},
+	{ "s32x_sonic32x", "megadrive/d_sega32x.cpp"},
 	{ "sms_sonicc", "sms/d_sms.cpp"},
 	{ "sms_sonici131fm", "sms/d_sms.cpp"},
 	{ "sms_sspin", "sms/d_sms.cpp"},
@@ -87353,8 +87447,8 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "spacegun", "taito/d_taitoz.cpp"},
 	{ "spec_sharrier", "spectrum/d_spectrum.cpp"},
 	{ "sharrier1", "sega/d_hangon.cpp"},
-	{ "sms_sharrier", "sms/d_sms.cpp"},
 	{ "s32x_sharriere", "megadrive/d_sega32x.cpp"},
+	{ "sms_sharrier", "sms/d_sms.cpp"},
 	{ "nes_spaceharrier", "nes/d_nes.cpp"},
 	{ "pce_sharrier", "pce/d_pce.cpp"},
 	{ "s32x_sharrier", "megadrive/d_sega32x.cpp"},
@@ -87575,6 +87669,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "spectar", "pre90s/d_exidy.cpp"},
 	{ "spec_spectipede", "spectrum/d_spectrum.cpp"},
 	{ "snes_spectre", "snes/d_snes.cpp"},
+	{ "spec_spectroid", "spectrum/d_spectrum.cpp"},
 	{ "cv_spectron", "coleco/d_coleco.cpp"},
 	{ "spec2kh", "pst90s/d_nmk16.cpp"},
 	{ "spec2k", "pst90s/d_nmk16.cpp"},
@@ -87997,7 +88092,6 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "startrks", "pre90s/d_vicdual.cpp"},
 	{ "snes_stcrosstimee", "snes/d_snes.cpp"},
 	{ "snes_stcrosstime", "snes/d_snes.cpp"},
-	{ "s32x_stfleet", "megadrive/d_sega32x.cpp"},
 	{ "snes_ststarfleete", "snes/d_snes.cpp"},
 	{ "snes_ststarfleetg", "snes/d_snes.cpp"},
 	{ "snes_ststarfleet", "snes/d_snes.cpp"},
@@ -88009,6 +88103,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "nes_startre25tann", "nes/d_nes.cpp"},
 	{ "md_stds9", "megadrive/d_megadrive.cpp"},
 	{ "md_stds9u", "megadrive/d_megadrive.cpp"},
+	{ "s32x_stfleet", "megadrive/d_sega32x.cpp"},
 	{ "cv_startrek", "coleco/d_coleco.cpp"},
 	{ "cv_startreka", "coleco/d_coleco.cpp"},
 	{ "nes_startrenexgen", "nes/d_nes.cpp"},
@@ -88073,6 +88168,8 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "gba_starxu", "gba/d_gba.cpp"},
 	{ "spec_starball", "spectrum/d_spectrum.cpp"},
 	{ "msx_starbugg", "msx/d_msx.cpp"},
+	{ "spec_starburnen", "spectrum/d_spectrum.cpp"},
+	{ "spec_starburnes", "spectrum/d_spectrum.cpp"},
 	{ "cv_starcom", "coleco/d_coleco.cpp"},
 	{ "nes_stardomwar", "nes/d_nes.cpp"},
 	{ "spec_stardust", "spectrum/d_spectrum.cpp"},
@@ -88695,6 +88792,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "strider2a", "pst90s/d_zn.cpp"},
 	{ "strider2", "pst90s/d_zn.cpp"},
 	{ "strider2u", "pst90s/d_zn.cpp"},
+	{ "spec_striderdx", "spectrum/d_spectrum.cpp"},
 	{ "striderus01", "capcom/d_cps1.cpp"},
 	{ "striderjr", "capcom/d_cps1.cpp"},
 	{ "striderj", "capcom/d_cps1.cpp"},
@@ -90511,6 +90609,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "tempest3", "pre90s/d_tempest.cpp"},
 	{ "tempest", "pre90s/d_tempest.cpp"},
 	{ "a26_tempest", "atari/d_atari2600.cpp"},
+	{ "s32x_tempest2k", "megadrive/d_sega32x.cpp"},
 	{ "sms_tempest2k", "sms/d_sms.cpp"},
 	{ "tempall", "pre90s/d_tempest.cpp"},
 	{ "temptube", "pre90s/d_tempest.cpp"},
@@ -90788,7 +90887,6 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "robby", "pre90s/d_astrocde.cpp"},
 	{ "alphaxz", "pre90s/d_tsamurai.cpp"},
 	{ "mrflea", "pre90s/d_mrflea.cpp"},
-	{ "s32x_spidwof", "megadrive/d_sega32x.cpp"},
 	{ "anteateruk", "galaxian/d_galaxian.cpp"},
 	{ "astyanax", "pre90s/d_megasys1.cpp"},
 	{ "astyanaxa", "pre90s/d_megasys1.cpp"},
@@ -90909,6 +91007,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "kodr2", "capcom/d_cps1.cpp"},
 	{ "kod", "capcom/d_cps1.cpp"},
 	{ "kof94bs", "neogeo/d_neogeo.cpp"},
+	{ "kof94giga", "neogeo/d_neogeo.cpp"},
 	{ "kof94rz", "neogeo/d_neogeo.cpp"},
 	{ "kof94nr2", "neogeo/d_neogeo.cpp"},
 	{ "kof94", "neogeo/d_neogeo.cpp"},
@@ -91593,6 +91692,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "snes_tokiac", "snes/d_snes.cpp"},
 	{ "tokisens", "sega/d_sys1.cpp"},
 	{ "tokisensa", "sega/d_sys1.cpp"},
+	{ "spec_tokizx", "spectrum/d_spectrum.cpp"},
 	{ "md_tokis", "megadrive/d_megadrive.cpp"},
 	{ "md_toki1", "megadrive/d_megadrive.cpp"},
 	{ "md_toki", "megadrive/d_megadrive.cpp"},
@@ -92138,6 +92238,13 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "md_toutrunp", "megadrive/d_megadrive.cpp"},
 	{ "md_toutrunch", "megadrive/d_megadrive.cpp"},
 	{ "spec_turboskate", "spectrum/d_spectrum.cpp"},
+	{ "turbosubb8", "pre90s/d_esripsys.cpp"},
+	{ "turbosubc5", "pre90s/d_esripsys.cpp"},
+	{ "turbosubc5s", "pre90s/d_esripsys.cpp"},
+	{ "turbosubc6", "pre90s/d_esripsys.cpp"},
+	{ "turbosubc7", "pre90s/d_esripsys.cpp"},
+	{ "turbosubc8", "pre90s/d_esripsys.cpp"},
+	{ "turbosub", "pre90s/d_esripsys.cpp"},
 	{ "spec_turbothetortoise", "spectrum/d_spectrum.cpp"},
 	{ "spec_turbothetortoise30th", "spectrum/d_spectrum.cpp"},
 	{ "snes_turbotoons", "snes/d_snes.cpp"},
@@ -93492,6 +93599,7 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "snes_wolf3dj", "snes/d_snes.cpp"},
 	{ "gba_wolfn3d", "gba/d_gba.cpp"},
 	{ "md_wolfstn3d", "megadrive/d_megadrive.cpp"},
+	{ "s32x_wolf3d32x", "megadrive/d_sega32x.cpp"},
 	{ "gba_wolfn3denh", "gba/d_gba.cpp"},
 	{ "nes_wolfling", "nes/d_nes.cpp"},
 	{ "snes_wolf3dh", "snes/d_snes.cpp"},
@@ -93826,10 +93934,10 @@ static game_sourcefile_entry sourcefile_table[] = {
 	{ "sms_wwfsteel", "sms/d_sms.cpp"},
 	{ "snes_wwfwrestlemaniaarcadee", "snes/d_snes.cpp"},
 	{ "md_wwfag", "megadrive/d_megadrive.cpp"},
-	{ "s32x_wwfwma", "megadrive/d_sega32x.cpp"},
 	{ "snes_wwfwrestlemaniaarcade", "snes/d_snes.cpp"},
 	{ "md_wwfagp", "megadrive/d_megadrive.cpp"},
 	{ "gg_wwfsteel", "sms/d_sms.cpp"},
+	{ "s32x_wwfwma", "megadrive/d_sega32x.cpp"},
 	{ "wwfmanac", "midway/d_wunit.cpp"},
 	{ "wwfmaniap", "midway/d_wunit.cpp"},
 	{ "wwfmaniac", "midway/d_wunit.cpp"},
